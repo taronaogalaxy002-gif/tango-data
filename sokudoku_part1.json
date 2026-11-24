@@ -1,0 +1,2712 @@
+[
+ {
+  "id": 1,
+  "en": "be late for ～",
+  "ja": "～に遅れる"
+ },
+ {
+  "id": 2,
+  "en": "once in a while",
+  "ja": "時々"
+ },
+ {
+  "id": 3,
+  "en": "lose oneself in ～",
+  "ja": "～に没頭する ～に夢中になる"
+ },
+ {
+  "id": 4,
+  "en": "be incapable of ...ing",
+  "ja": "...することができない"
+ },
+ {
+  "id": 5,
+  "en": "at one's wit's end",
+  "ja": "途方に暮れて ほとほと困っている"
+ },
+ {
+  "id": 6,
+  "en": "be cut out for 〔to be〕 ～",
+  "ja": "～に向いている ～に適している"
+ },
+ {
+  "id": 7,
+  "en": "make a contribution to ～",
+  "ja": "～に貢献〔寄与〕する"
+ },
+ {
+  "id": 8,
+  "en": "turn to ～",
+  "ja": "～に頼る ～の方へ向く"
+ },
+ {
+  "id": 9,
+  "en": "be suitable for ～",
+  "ja": "～に適した"
+ },
+ {
+  "id": 10,
+  "en": "in the course of ～",
+  "ja": "～の間に ～の過程で"
+ },
+ {
+  "id": 11,
+  "en": "get ready for ～",
+  "ja": "～の準備をする"
+ },
+ {
+  "id": 12,
+  "en": "on the go",
+  "ja": "（常に忙しく）活動中で"
+ },
+ {
+  "id": 13,
+  "en": "in progress",
+  "ja": "進行中で"
+ },
+ {
+  "id": 14,
+  "en": "get in contact with ～",
+  "ja": "～に連絡を取る ～と接触する"
+ },
+ {
+  "id": 15,
+  "en": "lose sight of ～",
+  "ja": "～を見失う ～を見落とす"
+ },
+ {
+  "id": 16,
+  "en": "in no time",
+  "ja": "すぐに まもなく"
+ },
+ {
+  "id": 17,
+  "en": "as is often the case (with ～)",
+  "ja": "（～に）よくあることだが"
+ },
+ {
+  "id": 18,
+  "en": "act on 〔upon〕 ～",
+  "ja": "～に基づいて行動する ～に作用する"
+ },
+ {
+  "id": 19,
+  "en": "pick out ～",
+  "ja": "～を選ぶ"
+ },
+ {
+  "id": 20,
+  "en": "be similar to ～",
+  "ja": "～と似ている"
+ },
+ {
+  "id": 21,
+  "en": "single out ～",
+  "ja": "～を特に選び出す"
+ },
+ {
+  "id": 22,
+  "en": "have ～ in common (with ...)",
+  "ja": "（...と）共通の～を持つ （...と）～を共有している"
+ },
+ {
+  "id": 23,
+  "en": "be afraid to do",
+  "ja": "怖くて...できない"
+ },
+ {
+  "id": 24,
+  "en": "see A as B",
+  "ja": "AをBとみなす〔考える〕"
+ },
+ {
+  "id": 25,
+  "en": "at first glance",
+  "ja": "一見したところ 一目見ただけで"
+ },
+ {
+  "id": 26,
+  "en": "be anxious to do",
+  "ja": "...することを切望する"
+ },
+ {
+  "id": 27,
+  "en": "make haste",
+  "ja": "慌てる 急ぐ"
+ },
+ {
+  "id": 28,
+  "en": "at (one's) ease",
+  "ja": "気楽に 安心して"
+ },
+ {
+  "id": 29,
+  "en": "not possibly",
+  "ja": "どうしても...ない"
+ },
+ {
+  "id": 30,
+  "en": "would rather ～ than ...",
+  "ja": "...するよりむしろ～したい"
+ },
+ {
+  "id": 31,
+  "en": "the chances are that ...",
+  "ja": "おそらく...だろう"
+ },
+ {
+  "id": 32,
+  "en": "(just) around 〔round〕 the corner",
+  "ja": "間近に来て"
+ },
+ {
+  "id": 33,
+  "en": "come into effect",
+  "ja": "（法律･制度などが）発効する〔実施される〕"
+ },
+ {
+  "id": 34,
+  "en": "become of ～",
+  "ja": "～はどうなるのだろうか（※通例whatが主語）"
+ },
+ {
+  "id": 35,
+  "en": "at present",
+  "ja": "現在は"
+ },
+ {
+  "id": 36,
+  "en": "go a long way to 〔toward(s) ; in〕 ～",
+  "ja": "～に大いに役立つ 効果がある"
+ },
+ {
+  "id": 37,
+  "en": "participate in ～",
+  "ja": "～に参加する"
+ },
+ {
+  "id": 38,
+  "en": "such as ～",
+  "ja": "たとえば～（のような）"
+ },
+ {
+  "id": 39,
+  "en": "brush up (on) ～",
+  "ja": "～（知識・技術など）をやり直す"
+ },
+ {
+  "id": 40,
+  "en": "be content with ～",
+  "ja": "～に満足している"
+ },
+ {
+  "id": 41,
+  "en": "all of a sudden",
+  "ja": "突然"
+ },
+ {
+  "id": 42,
+  "en": "at home",
+  "ja": "家で 本国で"
+ },
+ {
+  "id": 43,
+  "en": "go by",
+  "ja": "経過する 通り過ぎる"
+ },
+ {
+  "id": 44,
+  "en": "be of no use",
+  "ja": "まったく役に立たない"
+ },
+ {
+  "id": 45,
+  "en": "by all means",
+  "ja": "何としても ぜひとも"
+ },
+ {
+  "id": 46,
+  "en": "keep 〔bear〕 ～ in mind",
+  "ja": "～のことを心に留めておく"
+ },
+ {
+  "id": 47,
+  "en": "～, when ...",
+  "ja": "～そしてその時..."
+ },
+ {
+  "id": 48,
+  "en": "it is ～ that ...",
+  "ja": "...することは～である（形式主語のIt）"
+ },
+ {
+  "id": 49,
+  "en": "go on (with ～)",
+  "ja": "～を続ける 続く"
+ },
+ {
+  "id": 50,
+  "en": "add A to B",
+  "ja": "AをBに加える"
+ },
+ {
+  "id": 51,
+  "en": "hear of ～",
+  "ja": "～のうわさを聞く"
+ },
+ {
+  "id": 52,
+  "en": "once upon a time",
+  "ja": "昔々"
+ },
+ {
+  "id": 53,
+  "en": "keep an eye 〔one's eye(s)〕 on ～",
+  "ja": "～から目を離さない ～を見張る"
+ },
+ {
+  "id": 54,
+  "en": "go off",
+  "ja": "去る 爆発する （明かりが）消える"
+ },
+ {
+  "id": 55,
+  "en": "present A with B",
+  "ja": "AにBを見せる AにBを贈る"
+ },
+ {
+  "id": 56,
+  "en": "next to ～",
+  "ja": "～に次いで ほとんど"
+ },
+ {
+  "id": 57,
+  "en": "point out that ...",
+  "ja": "...だと指摘する"
+ },
+ {
+  "id": 58,
+  "en": "account for ～",
+  "ja": "～を占める ～（の理由）を説明"
+ },
+ {
+  "id": 59,
+  "en": "pay (A) for B",
+  "ja": "Bの代金（としてA）を支払う"
+ },
+ {
+  "id": 60,
+  "en": "if S were to do",
+  "ja": "もし...することがあれば〔あっても〕"
+ },
+ {
+  "id": 61,
+  "en": "were it not 〔had it not been〕 for ～",
+  "ja": "もし～がなければ〔なかったら〕"
+ },
+ {
+  "id": 62,
+  "en": "to one's＋感情を表す名詞",
+  "ja": "...したことには"
+ },
+ {
+  "id": 63,
+  "en": "be S ～ (or ...)",
+  "ja": "Sが～であろうと（...であろうと）"
+ },
+ {
+  "id": 64,
+  "en": "not always",
+  "ja": "必ずしも...（とは限ら）ない"
+ },
+ {
+  "id": 65,
+  "en": "～, so that ...",
+  "ja": "～それで... ～その結果..."
+ },
+ {
+  "id": 66,
+  "en": "whatever (may) ...",
+  "ja": "たとえ何が〔を〕...しようと"
+ },
+ {
+  "id": 67,
+  "en": "what is called ～",
+  "ja": "いわゆる～"
+ },
+ {
+  "id": 68,
+  "en": "in detail",
+  "ja": "詳細に 詳しく"
+ },
+ {
+  "id": 69,
+  "en": "spend A on 〔for〕 B",
+  "ja": "A（金・時間）をBに費やす"
+ },
+ {
+  "id": 70,
+  "en": "give ～ a ride 〔lift〕",
+  "ja": "～を車に乗せてあげる ～を車で送る"
+ },
+ {
+  "id": 71,
+  "en": "in a hurry",
+  "ja": "急いで 慌てて"
+ },
+ {
+  "id": 72,
+  "en": "watch out (for ～)",
+  "ja": "（～に）気をつける （～に）用心する"
+ },
+ {
+  "id": 73,
+  "en": "under construction",
+  "ja": "工事〔建設〕中の"
+ },
+ {
+  "id": 74,
+  "en": "make a mistake",
+  "ja": "間違える 失敗する"
+ },
+ {
+  "id": 75,
+  "en": "have an 〔a good〕 eye for ～",
+  "ja": "～に対する鑑識眼〔見る目〕がある"
+ },
+ {
+  "id": 76,
+  "en": "a piece of＋不可算名詞",
+  "ja": "1つ １点 １件"
+ },
+ {
+  "id": 77,
+  "en": "make a 〔one's〕 living",
+  "ja": "収入を得る 生計を立てる"
+ },
+ {
+  "id": 78,
+  "en": "second to none",
+  "ja": "右に出るものはいない"
+ },
+ {
+  "id": 79,
+  "en": "take the trouble to do",
+  "ja": "わざわざ...する 労を惜しまずに...する"
+ },
+ {
+  "id": 80,
+  "en": "out of date",
+  "ja": "時代〔流行〕遅れの"
+ },
+ {
+  "id": 81,
+  "en": "for the present",
+  "ja": "差し当たり とりあえず今は"
+ },
+ {
+  "id": 82,
+  "en": "too ～ (for A) to do",
+  "ja": "（Aが）...するには～すぎる"
+ },
+ {
+  "id": 83,
+  "en": "a host of ～",
+  "ja": "たくさんの～ 多数の～"
+ },
+ {
+  "id": 84,
+  "en": "hand down ～",
+  "ja": "～を手渡す ～を後世に残す"
+ },
+ {
+  "id": 85,
+  "en": "for a while",
+  "ja": "しばらくの間"
+ },
+ {
+  "id": 86,
+  "en": "hang on (to ～)",
+  "ja": "（～を）手放さない （～に）しがみつく"
+ },
+ {
+  "id": 87,
+  "en": "in particular",
+  "ja": "特に"
+ },
+ {
+  "id": 88,
+  "en": "put ～ to use",
+  "ja": "～を利用〔使用〕する"
+ },
+ {
+  "id": 89,
+  "en": "take up ～",
+  "ja": "～（割合など）を占める ～（仕事など）を始める"
+ },
+ {
+  "id": 90,
+  "en": "put out ～",
+  "ja": "～（本など）を出版する ～（火・明かりなど）を消す"
+ },
+ {
+  "id": 91,
+  "en": "adapt A to 〔for〕 B",
+  "ja": "AをBに適応させる AをBに適合させる"
+ },
+ {
+  "id": 92,
+  "en": "take a chance 〔chances〕",
+  "ja": "思い切ってやってみる"
+ },
+ {
+  "id": 93,
+  "en": "many a 〔an〕 ～",
+  "ja": "多くの～"
+ },
+ {
+  "id": 94,
+  "en": "it appears (to ～) that ...",
+  "ja": "（Aには）...のように見〔思〕える"
+ },
+ {
+  "id": 95,
+  "en": "A as well as B",
+  "ja": "BだけでなくAも"
+ },
+ {
+  "id": 96,
+  "en": "it costs S ～ (金額) to do",
+  "ja": "S（人）が...するのに（金額）かかる"
+ },
+ {
+  "id": 97,
+  "en": "be in the habit of ...ing",
+  "ja": "...する習慣になっている"
+ },
+ {
+  "id": 98,
+  "en": "both A and B",
+  "ja": "AもBも AとBの両方"
+ },
+ {
+  "id": 99,
+  "en": "at will",
+  "ja": "意のままに"
+ },
+ {
+  "id": 100,
+  "en": "of one's own accord 〔free will〕",
+  "ja": "自発的に 自らの自由意思で"
+ },
+ {
+  "id": 101,
+  "en": "be bored with 〔of〕 ～",
+  "ja": "～に退屈している ～にうんざりしている"
+ },
+ {
+  "id": 102,
+  "en": "see (to it) that ...",
+  "ja": "...するよう取り計らう〔気をつける〕"
+ },
+ {
+  "id": 103,
+  "en": "to the fullest 〔full〕",
+  "ja": "十分に 思う存分"
+ },
+ {
+  "id": 104,
+  "en": "with all ～",
+  "ja": "～ばかりなので ～にもかかわらず"
+ },
+ {
+  "id": 105,
+  "en": "break out",
+  "ja": "（戦争・災害などが）突然起こる"
+ },
+ {
+  "id": 106,
+  "en": "be true of ～",
+  "ja": "～に当てはまる"
+ },
+ {
+  "id": 107,
+  "en": "be liable to do",
+  "ja": "...しやすい傾向にある ...する義務がある"
+ },
+ {
+  "id": 108,
+  "en": "be of interest",
+  "ja": "興味深い"
+ },
+ {
+  "id": 109,
+  "en": "remember to do",
+  "ja": "忘れずに...する ...することを覚えておく"
+ },
+ {
+  "id": 110,
+  "en": "not only A but (also) B",
+  "ja": "AだけでなくBも..."
+ },
+ {
+  "id": 111,
+  "en": "to tell (you) the truth",
+  "ja": "実を言うと"
+ },
+ {
+  "id": 112,
+  "en": "cannot (help) but do",
+  "ja": "...しないわけにはいかない どうしても...してしまう"
+ },
+ {
+  "id": 113,
+  "en": "no matter how (S) may ...",
+  "ja": "どんなに...であろうと"
+ },
+ {
+  "id": 114,
+  "en": "be absorbed in ～",
+  "ja": "～に没頭する ～に夢中になる"
+ },
+ {
+  "id": 115,
+  "en": "get tired from 〔with〕 ～",
+  "ja": "～で疲れている"
+ },
+ {
+  "id": 116,
+  "en": "put in ～",
+  "ja": "～（時間など）を費やす"
+ },
+ {
+  "id": 117,
+  "en": "be compelled to do",
+  "ja": "...せざるを得ない"
+ },
+ {
+  "id": 118,
+  "en": "go ahead",
+  "ja": "（許可などを表して）どうぞ 進んで行う"
+ },
+ {
+  "id": 119,
+  "en": "concentrate (A) on B",
+  "ja": "（Aを）Bに集中する"
+ },
+ {
+  "id": 120,
+  "en": "get on with ～",
+  "ja": "～を続ける ～をどんどん進める"
+ },
+ {
+  "id": 121,
+  "en": "limit A to B",
+  "ja": "AをBに制限する AをB内にとどめる"
+ },
+ {
+  "id": 122,
+  "en": "wake (～) up",
+  "ja": "～を起こす 目がさめる"
+ },
+ {
+  "id": 123,
+  "en": "cure A of B",
+  "ja": "AのB（病気・悪癖など）をなおす"
+ },
+ {
+  "id": 124,
+  "en": "lead to ～",
+  "ja": "～を引き起こす"
+ },
+ {
+  "id": 125,
+  "en": "go wrong (with ～)",
+  "ja": "（～が）うまくいかない"
+ },
+ {
+  "id": 126,
+  "en": "that is (to say)",
+  "ja": "つまり 言い換えれば ...ならの話だが"
+ },
+ {
+  "id": 127,
+  "en": "S wish ...",
+  "ja": "...であれば〔あったら〕よいのに"
+ },
+ {
+  "id": 128,
+  "en": "X times as ～ as ...",
+  "ja": "...のX倍～"
+ },
+ {
+  "id": 129,
+  "en": "the比較級 ～, the比較級...",
+  "ja": "～すればするほどますます..."
+ },
+ {
+  "id": 130,
+  "en": "be supposed to do",
+  "ja": "...することになっている ...するものと考えられている"
+ },
+ {
+  "id": 131,
+  "en": "make the best of ～",
+  "ja": "～（不利な条件）を最大限に活かす"
+ },
+ {
+  "id": 132,
+  "en": "try on ～",
+  "ja": "～を試着する"
+ },
+ {
+  "id": 133,
+  "en": "blow up (～)",
+  "ja": "（怒りなど）感情をぶつける 爆発する ～を爆破する"
+ },
+ {
+  "id": 134,
+  "en": "call off ～",
+  "ja": "～を中止する ～（計画など）を取りやめる"
+ },
+ {
+  "id": 135,
+  "en": "on the air",
+  "ja": "（テレビ・ラジオで）放送されて"
+ },
+ {
+  "id": 136,
+  "en": "on and on",
+  "ja": "どんどん 引き続き"
+ },
+ {
+  "id": 137,
+  "en": "(at) first hand",
+  "ja": "じかに 直接"
+ },
+ {
+  "id": 138,
+  "en": "drive at ～",
+  "ja": "～を意図する ～を言おうとする"
+ },
+ {
+  "id": 139,
+  "en": "run for ～",
+  "ja": "～に立候補する"
+ },
+ {
+  "id": 140,
+  "en": "only to do",
+  "ja": "（その結果〔結局〕）...するだけだ"
+ },
+ {
+  "id": 141,
+  "en": "intended to have＋過去分詞",
+  "ja": "...するつもりだったのに"
+ },
+ {
+  "id": 142,
+  "en": "to be honest (with you)",
+  "ja": "正直に言えば 正直なところ"
+ },
+ {
+  "id": 143,
+  "en": "over ～",
+  "ja": "～をめぐって ～を食べ〔飲み〕ながら"
+ },
+ {
+  "id": 144,
+  "en": "on earth",
+  "ja": "（疑問詞を強調して）一体全体"
+ },
+ {
+  "id": 145,
+  "en": "neither A nor B",
+  "ja": "AもBも...ない"
+ },
+ {
+  "id": 146,
+  "en": "lest S (should) ...",
+  "ja": "...しないように"
+ },
+ {
+  "id": 147,
+  "en": "be accustomed to ～ 〔...ing〕",
+  "ja": "～に〔...することに〕慣れている"
+ },
+ {
+  "id": 148,
+  "en": "be grateful (to A) for B",
+  "ja": "Bについて（Aに）感謝している"
+ },
+ {
+  "id": 149,
+  "en": "contribute to ～",
+  "ja": "～の一因となる ～に貢献する ～に寄付する"
+ },
+ {
+  "id": 150,
+  "en": "more often than not",
+  "ja": "たいてい しばしば"
+ },
+ {
+  "id": 151,
+  "en": "fall victim to ～",
+  "ja": "～の犠牲になる ～のえじきになる"
+ },
+ {
+  "id": 152,
+  "en": "come down with ～",
+  "ja": "～（風邪など）にかかる"
+ },
+ {
+  "id": 153,
+  "en": "be likely to do",
+  "ja": "...しそうである"
+ },
+ {
+  "id": 154,
+  "en": "in the company of ～",
+  "ja": "～と一緒に"
+ },
+ {
+  "id": 155,
+  "en": "A is exposed to B",
+  "ja": "AがBにさらされている"
+ },
+ {
+  "id": 156,
+  "en": "be concerned about 〔for〕 ～",
+  "ja": "～について懸念している"
+ },
+ {
+  "id": 157,
+  "en": "go out",
+  "ja": "外出する 消える"
+ },
+ {
+  "id": 158,
+  "en": "go for a walk",
+  "ja": "散歩に出かける"
+ },
+ {
+  "id": 159,
+  "en": "generally speaking",
+  "ja": "一般的に言って"
+ },
+ {
+  "id": 160,
+  "en": "no less than ～",
+  "ja": "～も"
+ },
+ {
+  "id": 161,
+  "en": "what is worse",
+  "ja": "さらに悪いことには"
+ },
+ {
+  "id": 162,
+  "en": "may want to do",
+  "ja": "～するとよいでしょう"
+ },
+ {
+  "id": 163,
+  "en": "weather permitting",
+  "ja": "天気が許せば〔よければ〕"
+ },
+ {
+  "id": 164,
+  "en": "because of ～",
+  "ja": "～のために"
+ },
+ {
+  "id": 165,
+  "en": "part with ～",
+  "ja": "～を手放す ～を売り〔譲り〕渡す"
+ },
+ {
+  "id": 166,
+  "en": "for good 〔ever〕",
+  "ja": "永久に これっきり"
+ },
+ {
+  "id": 167,
+  "en": "～ and so on 〔forth〕",
+  "ja": "～など"
+ },
+ {
+  "id": 168,
+  "en": "view A as B",
+  "ja": "AをBとみなす〔考える〕"
+ },
+ {
+  "id": 169,
+  "en": "relieve A of B",
+  "ja": "AからB（苦痛・困難など）を取り除く"
+ },
+ {
+  "id": 170,
+  "en": "let go of ～",
+  "ja": "～を手放す ～をあきらめる ～を考えないようにする"
+ },
+ {
+  "id": 171,
+  "en": "hold back ～",
+  "ja": "～（感情など）を抑える ～を隠す"
+ },
+ {
+  "id": 172,
+  "en": "bring ～ to light",
+  "ja": "～を明るみに出す"
+ },
+ {
+  "id": 173,
+  "en": "except for ～",
+  "ja": "～を除けば"
+ },
+ {
+  "id": 174,
+  "en": "carry on (～)",
+  "ja": "～し続ける 継続する"
+ },
+ {
+  "id": 175,
+  "en": "hold on to ～",
+  "ja": "～を手離さないでいる がんばる"
+ },
+ {
+  "id": 176,
+  "en": "from time to time",
+  "ja": "時々"
+ },
+ {
+  "id": 177,
+  "en": "mistake A for B",
+  "ja": "AをBと間違える"
+ },
+ {
+  "id": 178,
+  "en": "would (often) do",
+  "ja": "（よく）...したものだ"
+ },
+ {
+  "id": 179,
+  "en": "think over ～",
+  "ja": "（決断する前に）～をよく考える"
+ },
+ {
+  "id": 180,
+  "en": "turn into ～",
+  "ja": "～に変わる ～になる"
+ },
+ {
+  "id": 181,
+  "en": "short of ～",
+  "ja": "～が不足している ～に達していない"
+ },
+ {
+  "id": 182,
+  "en": "at times",
+  "ja": "時々 たまには"
+ },
+ {
+  "id": 183,
+  "en": "at all",
+  "ja": "《否定文で》少しも（...ない）"
+ },
+ {
+  "id": 184,
+  "en": "make certain (that... 〔of ～ ; wh-...〕)",
+  "ja": "確実に...であるようにする"
+ },
+ {
+  "id": 185,
+  "en": "remind A of B",
+  "ja": "AにBを思い出させる"
+ },
+ {
+  "id": 186,
+  "en": "as such",
+  "ja": "そういうものとして それ自体"
+ },
+ {
+  "id": 187,
+  "en": "take A as B",
+  "ja": "AをBとみなす〔受け取る〕"
+ },
+ {
+  "id": 188,
+  "en": "at hand",
+  "ja": "（時間・空間的に）すぐ近くに"
+ },
+ {
+  "id": 189,
+  "en": "prepare for ～",
+  "ja": "～に備える ～の準備をする"
+ },
+ {
+  "id": 190,
+  "en": "dispense with ～",
+  "ja": "～なしで済ませる ～を省く"
+ },
+ {
+  "id": 191,
+  "en": "keep off ～",
+  "ja": "～に近寄らない ～を避ける"
+ },
+ {
+  "id": 192,
+  "en": "put on ～",
+  "ja": "～（CDなど）をかけ ～（服など）を身につける ～（体重）を増やす"
+ },
+ {
+  "id": 193,
+  "en": "What ... for?",
+  "ja": "何のために...？"
+ },
+ {
+  "id": 194,
+  "en": "so as to do",
+  "ja": "...するために"
+ },
+ {
+  "id": 195,
+  "en": "try ...ing",
+  "ja": "試しに...してみる"
+ },
+ {
+  "id": 196,
+  "en": "be full of ～",
+  "ja": "～に満ちている"
+ },
+ {
+  "id": 197,
+  "en": "calm down (～)",
+  "ja": "静まる ～を静める"
+ },
+ {
+  "id": 198,
+  "en": "indulge in ～",
+  "ja": "～にふける"
+ },
+ {
+  "id": 199,
+  "en": "be faced with 〔by〕 ～",
+  "ja": "～に直面している"
+ },
+ {
+  "id": 200,
+  "en": "deal with ～",
+  "ja": "～を処理する ～に対処する"
+ },
+ {
+  "id": 201,
+  "en": "get through ～",
+  "ja": "～（困難など）を乗り切る ～を切り抜ける"
+ },
+ {
+  "id": 202,
+  "en": "be of use",
+  "ja": "役に立つ 有用な"
+ },
+ {
+  "id": 203,
+  "en": "in terms of ～",
+  "ja": "～の点から ～の立場で"
+ },
+ {
+  "id": 204,
+  "en": "end up ～ 〔...ing〕",
+  "ja": "結局～〔...すること〕になる"
+ },
+ {
+  "id": 205,
+  "en": "beyond question",
+  "ja": "疑いの余地がない"
+ },
+ {
+  "id": 206,
+  "en": "take care of ～",
+  "ja": "～の世話をする"
+ },
+ {
+  "id": 207,
+  "en": "in the end",
+  "ja": "結局は 最後には"
+ },
+ {
+  "id": 208,
+  "en": "take it easy",
+  "ja": "気楽にやる 休養を取る"
+ },
+ {
+  "id": 209,
+  "en": "had better do",
+  "ja": "～した方がいい"
+ },
+ {
+  "id": 210,
+  "en": "be expected to do",
+  "ja": "...することになっている〔を期待されている〕"
+ },
+ {
+  "id": 211,
+  "en": "enable O to do",
+  "ja": "Ｏが...できるようにする"
+ },
+ {
+  "id": 212,
+  "en": "yearn 〔long〕 for ～",
+  "ja": "～を熱望〔切望〕する"
+ },
+ {
+  "id": 213,
+  "en": "at the expense of ～",
+  "ja": "～を犠牲にして"
+ },
+ {
+  "id": 214,
+  "en": "How come ...?",
+  "ja": "どうして〔なぜ〕...なのか。"
+ },
+ {
+  "id": 215,
+  "en": "all the way",
+  "ja": "ずっと"
+ },
+ {
+  "id": 216,
+  "en": "in order",
+  "ja": "正常な状態で 整然と"
+ },
+ {
+  "id": 217,
+  "en": "come into being 〔existence〕",
+  "ja": "生まれる 出現する"
+ },
+ {
+  "id": 218,
+  "en": "in a sense 〔way〕",
+  "ja": "ある意味で"
+ },
+ {
+  "id": 219,
+  "en": "hold on",
+  "ja": "持続する 電話を切らないでおく"
+ },
+ {
+  "id": 220,
+  "en": "lie in ～",
+  "ja": "～にある ～に存在する"
+ },
+ {
+  "id": 221,
+  "en": "come to one's senses 〔oneself〕",
+  "ja": "正気を取り戻す 意識を取り戻す"
+ },
+ {
+  "id": 222,
+  "en": "be sure 〔certain〕 to do",
+  "ja": "必ず...する"
+ },
+ {
+  "id": 223,
+  "en": "look after ～",
+  "ja": "気を配る ～の世話をする"
+ },
+ {
+  "id": 224,
+  "en": "never fail to do",
+  "ja": "必ず...する"
+ },
+ {
+  "id": 225,
+  "en": "having＋過去分詞",
+  "ja": "...したので（完了分詞構文）"
+ },
+ {
+  "id": 226,
+  "en": "plenty of ～",
+  "ja": "多くの～ 十分な～"
+ },
+ {
+  "id": 227,
+  "en": "in contrast (to 〔with〕 ～)",
+  "ja": "（～とは）対照的に"
+ },
+ {
+  "id": 228,
+  "en": "out of breath",
+  "ja": "息切れして"
+ },
+ {
+  "id": 229,
+  "en": "be equipped with ～",
+  "ja": "～を備えている ～を装備している"
+ },
+ {
+  "id": 230,
+  "en": "hold one's breath",
+  "ja": "息を止める （期待・心配などで）固唾を飲んで見守る"
+ },
+ {
+  "id": 231,
+  "en": "take in ～",
+  "ja": "～を理解する ～を取り入れる"
+ },
+ {
+  "id": 232,
+  "en": "think about 〔of〕 ～",
+  "ja": "～を思いつく ～のことを考える"
+ },
+ {
+  "id": 233,
+  "en": "back and forth",
+  "ja": "行ったり来たり 前後〔左右〕に"
+ },
+ {
+  "id": 234,
+  "en": "aside from ～",
+  "ja": "～は別にして〔除いて〕 ～に加えて"
+ },
+ {
+  "id": 235,
+  "en": "be all ears",
+  "ja": "一心に耳を傾けている"
+ },
+ {
+  "id": 236,
+  "en": "as soon as ...",
+  "ja": "...するやいなや"
+ },
+ {
+  "id": 237,
+  "en": "pay attention to ～",
+  "ja": "～に注意を払う"
+ },
+ {
+  "id": 238,
+  "en": "be sensitive to ～",
+  "ja": "～に敏感である"
+ },
+ {
+  "id": 239,
+  "en": "be free from ～",
+  "ja": "～（嫌なこと）を免れている ～がない"
+ },
+ {
+  "id": 240,
+  "en": "confine A to B",
+  "ja": "AをB内にとどめる AをBに限定する"
+ },
+ {
+  "id": 241,
+  "en": "it follows that ...",
+  "ja": "（当然）...ということになる"
+ },
+ {
+  "id": 242,
+  "en": "by the way",
+  "ja": "ところで"
+ },
+ {
+  "id": 243,
+  "en": "first of all",
+  "ja": "第一に まず"
+ },
+ {
+  "id": 244,
+  "en": "do＋動詞",
+  "ja": "（強調のdo） 本当に...する"
+ },
+ {
+  "id": 245,
+  "en": "strike A as B",
+  "ja": "AにBという感じ〔印象〕を与える"
+ },
+ {
+  "id": 246,
+  "en": "complain (to A) about 〔of〕 B",
+  "ja": "（Aに）Bについて不平を言う"
+ },
+ {
+  "id": 247,
+  "en": "as often as not",
+  "ja": "たいてい しばしば"
+ },
+ {
+  "id": 248,
+  "en": "come to think of it",
+  "ja": "考えてみると"
+ },
+ {
+  "id": 249,
+  "en": "be fed up with ～",
+  "ja": "～にうんざりしている"
+ },
+ {
+  "id": 250,
+  "en": "give A credit for B",
+  "ja": "BをAの功績とする AのBを正しく評価する"
+ },
+ {
+  "id": 251,
+  "en": "apart from ～",
+  "ja": "～は別として ～の他は"
+ },
+ {
+  "id": 252,
+  "en": "tell A from B",
+  "ja": "AとBを区別する"
+ },
+ {
+  "id": 253,
+  "en": "look on 〔upon〕 A as B",
+  "ja": "AをBであるとみなす"
+ },
+ {
+  "id": 254,
+  "en": "up to ～",
+  "ja": "～まで"
+ },
+ {
+  "id": 255,
+  "en": "help oneself to ～",
+  "ja": "～を自由にとって食べる〔飲む〕"
+ },
+ {
+  "id": 256,
+  "en": "break off (～)",
+  "ja": "～をもぎ取る ～（話など）を急にやめる 別れる"
+ },
+ {
+  "id": 257,
+  "en": "accuse A of B",
+  "ja": "AをBしたとして非難する AをBの罪で告発する"
+ },
+ {
+  "id": 258,
+  "en": "watch＋O＋...ing",
+  "ja": "Oが...しているのを見る（知覚動詞）"
+ },
+ {
+  "id": 259,
+  "en": "比較級＋than any other ～",
+  "ja": "他のどの～よりも..."
+ },
+ {
+  "id": 260,
+  "en": "that 〔those〕 of ～",
+  "ja": "～のそれ"
+ },
+ {
+  "id": 261,
+  "en": "so that S will 〔can；may〕 ...",
+  "ja": "Sが...するために"
+ },
+ {
+  "id": 262,
+  "en": "in some ways",
+  "ja": "ある意味で"
+ },
+ {
+  "id": 263,
+  "en": "at the mercy of ～ 〔＝at one's mercy〕",
+  "ja": "～のなす〔言う〕がままに"
+ },
+ {
+  "id": 264,
+  "en": "admit to ～",
+  "ja": "～（事実・罪など）を認める"
+ },
+ {
+  "id": 265,
+  "en": "come to terms with ～",
+  "ja": "～と折り合いをつける"
+ },
+ {
+  "id": 266,
+  "en": "at issue",
+  "ja": "論争中の 懸案となっている"
+ },
+ {
+  "id": 267,
+  "en": "find one's way ((in)to ～)",
+  "ja": "（～に）やっとたどり着く"
+ },
+ {
+  "id": 268,
+  "en": "break up (～)",
+  "ja": "～をばらばらにする 解散する"
+ },
+ {
+  "id": 269,
+  "en": "transform A into B",
+  "ja": "AをBへと変化させる 変形させる"
+ },
+ {
+  "id": 270,
+  "en": "turn up",
+  "ja": "現れる"
+ },
+ {
+  "id": 271,
+  "en": "beyond description",
+  "ja": "言葉で言い表せないほど"
+ },
+ {
+  "id": 272,
+  "en": "cling to ～",
+  "ja": "～にしがみつく ～に固執する"
+ },
+ {
+  "id": 273,
+  "en": "take over ～",
+  "ja": "～を支配する ～を引き継ぐ"
+ },
+ {
+  "id": 274,
+  "en": "impose A on B",
+  "ja": "AをBに課す 押し付ける"
+ },
+ {
+  "id": 275,
+  "en": "be guilty of ～",
+  "ja": "～の罪で有罪である"
+ },
+ {
+  "id": 276,
+  "en": "be willing to do",
+  "ja": "～するのをいとわない"
+ },
+ {
+  "id": 277,
+  "en": "it is (about) time (that) ....",
+  "ja": "そろそろ...してもよい頃だ"
+ },
+ {
+  "id": 278,
+  "en": "by ～",
+  "ja": "～までには"
+ },
+ {
+  "id": 279,
+  "en": "have yet to do",
+  "ja": "まだ...し（てい）ない"
+ },
+ {
+  "id": 280,
+  "en": "there is nothing for it but to do",
+  "ja": "...するより仕方がない"
+ },
+ {
+  "id": 281,
+  "en": "be familiar with ～",
+  "ja": "～（物事）をよく知っている"
+ },
+ {
+  "id": 282,
+  "en": "as a (general) rule",
+  "ja": "概して 普通は"
+ },
+ {
+  "id": 283,
+  "en": "at odds with ～",
+  "ja": "～と争って ～と反目して"
+ },
+ {
+  "id": 284,
+  "en": "on the whole",
+  "ja": "概して 大体は"
+ },
+ {
+  "id": 285,
+  "en": "carry out ～",
+  "ja": "～を実行する ～を果たす"
+ },
+ {
+  "id": 286,
+  "en": "burn down (～)",
+  "ja": "～を全焼させる 焼け落ちる"
+ },
+ {
+  "id": 287,
+  "en": "set off (～)",
+  "ja": "～を点火させる 出発する"
+ },
+ {
+  "id": 288,
+  "en": "with 〔in〕 regard to ～",
+  "ja": "～に関して"
+ },
+ {
+  "id": 289,
+  "en": "look out (for～)",
+  "ja": "（～に）気をつける 用心する"
+ },
+ {
+  "id": 290,
+  "en": "inform A of 〔about〕 B",
+  "ja": "AにBを知らせる"
+ },
+ {
+  "id": 291,
+  "en": "prior to ～",
+  "ja": "～より前に ～に先立って"
+ },
+ {
+  "id": 292,
+  "en": "quite a few",
+  "ja": "かなり多くの"
+ },
+ {
+  "id": 293,
+  "en": "get rid of ～",
+  "ja": "～を取り除く"
+ },
+ {
+  "id": 294,
+  "en": "allow for ～",
+  "ja": "～を考慮に入れる ～を可能にする"
+ },
+ {
+  "id": 295,
+  "en": "as ～ as one can",
+  "ja": "できるだけ～"
+ },
+ {
+  "id": 296,
+  "en": "on the face of it",
+  "ja": "一見したところでは"
+ },
+ {
+  "id": 297,
+  "en": "be composed of ～",
+  "ja": "～から成り立っている"
+ },
+ {
+  "id": 298,
+  "en": "distinguish A from B",
+  "ja": "AとBを区別する"
+ },
+ {
+  "id": 299,
+  "en": "come into view 〔sight〕",
+  "ja": "見えるようになる 目に入る"
+ },
+ {
+  "id": 300,
+  "en": "in honor of ～",
+  "ja": "～に敬意を表して ～を祝って"
+ },
+ {
+  "id": 301,
+  "en": "look for ～",
+  "ja": "～を探す"
+ },
+ {
+  "id": 302,
+  "en": "refer to ～",
+  "ja": "～に言及する ～を参照する"
+ },
+ {
+  "id": 303,
+  "en": "amount to ～",
+  "ja": "（総計）～に達する ～に等しい"
+ },
+ {
+  "id": 304,
+  "en": "in the way 〔in one's way〕",
+  "ja": "邪魔になって"
+ },
+ {
+  "id": 305,
+  "en": "be anxious for ～",
+  "ja": "～を切望している"
+ },
+ {
+  "id": 306,
+  "en": "catch up (with ～)",
+  "ja": "（～に）追いつく"
+ },
+ {
+  "id": 307,
+  "en": "never ～ without ...ing",
+  "ja": "～すれば必ず...する"
+ },
+ {
+  "id": 308,
+  "en": "must have＋過去分詞",
+  "ja": "...したに違いない"
+ },
+ {
+  "id": 309,
+  "en": "every time ...",
+  "ja": "...するたびに"
+ },
+ {
+  "id": 310,
+  "en": "such (a 〔an〕) 形容詞＋名詞＋that ...",
+  "ja": "大変～なので... ...するくらい～"
+ },
+ {
+  "id": 311,
+  "en": "be associated with ～",
+  "ja": "～と関係がある"
+ },
+ {
+  "id": 312,
+  "en": "as it were",
+  "ja": "いわば"
+ },
+ {
+  "id": 313,
+  "en": "tend to do",
+  "ja": "...する傾向がある"
+ },
+ {
+  "id": 314,
+  "en": "be superior to ～",
+  "ja": "～より優れている"
+ },
+ {
+  "id": 315,
+  "en": "in proportion (to ～)",
+  "ja": "（～に）比例して つり合って"
+ },
+ {
+  "id": 316,
+  "en": "on (the 〔an〕) average",
+  "ja": "平均して 概して"
+ },
+ {
+  "id": 317,
+  "en": "in spite of ～",
+  "ja": "～にもかかわらず"
+ },
+ {
+  "id": 318,
+  "en": "be connected with 〔to〕 ～",
+  "ja": "～とつながっている ～と関係がある"
+ },
+ {
+  "id": 319,
+  "en": "for the most part",
+  "ja": "たいてい 大部分は"
+ },
+ {
+  "id": 320,
+  "en": "all in all",
+  "ja": "概して 全体として"
+ },
+ {
+  "id": 321,
+  "en": "as for ～",
+  "ja": "～に関して ～について（言うと）"
+ },
+ {
+  "id": 322,
+  "en": "far from ～",
+  "ja": "決して～ではない"
+ },
+ {
+  "id": 323,
+  "en": "(on (the) one hand ～,) on the other hand ...",
+  "ja": "（一方では～）他方では..."
+ },
+ {
+  "id": 324,
+  "en": "not necessarily",
+  "ja": "必ずしも...（とは限ら）ない"
+ },
+ {
+  "id": 325,
+  "en": "it doesn't matter whether ...",
+  "ja": "...かどうかは問題〔重要」ではない"
+ },
+ {
+  "id": 326,
+  "en": "keep in touch with ～",
+  "ja": "～と連絡を取る ～と接触を保つ"
+ },
+ {
+  "id": 327,
+  "en": "all the 比較級 (...)",
+  "ja": "それだけいっそう〔ますます〕（...）"
+ },
+ {
+  "id": 328,
+  "en": "～ one thing, ... another",
+  "ja": "～と...は別のことである"
+ },
+ {
+  "id": 329,
+  "en": "on the move",
+  "ja": "移動中で せわしなく動き回って"
+ },
+ {
+  "id": 330,
+  "en": "at risk",
+  "ja": "危険にさらされた"
+ },
+ {
+  "id": 331,
+  "en": "on one's 〔the〕 way (to ～)",
+  "ja": "（～への）途中で"
+ },
+ {
+  "id": 332,
+  "en": "right now 〔away；off〕",
+  "ja": "現在 今すぐ"
+ },
+ {
+  "id": 333,
+  "en": "at random",
+  "ja": "無作為に 雑然と でたらめに"
+ },
+ {
+  "id": 334,
+  "en": "abide by ～",
+  "ja": "～（規則・約束などを）忠実に守る"
+ },
+ {
+  "id": 335,
+  "en": "put down ～",
+  "ja": "～を下に置く ～を書き留める"
+ },
+ {
+  "id": 336,
+  "en": "as a matter of course",
+  "ja": "当然のことながら"
+ },
+ {
+  "id": 337,
+  "en": "be all eyes",
+  "ja": "一心に見る"
+ },
+ {
+  "id": 338,
+  "en": "commit 〔make〕 an error",
+  "ja": "過ちを犯す 間違える"
+ },
+ {
+  "id": 339,
+  "en": "fail to do",
+  "ja": "...できない ...しない"
+ },
+ {
+  "id": 340,
+  "en": "it goes without saying that ...",
+  "ja": "...は言うまでもない"
+ },
+ {
+  "id": 341,
+  "en": "cannot 〔can't〕 help ...ing",
+  "ja": "...せずにはいられない"
+ },
+ {
+  "id": 342,
+  "en": "see O ...ing",
+  "ja": "Ｏが...しているのを見る（知覚動詞）"
+ },
+ {
+  "id": 343,
+  "en": "regret ...ing",
+  "ja": "...したことを後悔する"
+ },
+ {
+  "id": 344,
+  "en": "be familiar to ～",
+  "ja": "～になじみがある ～によく知られている"
+ },
+ {
+  "id": 345,
+  "en": "dependent on 〔upon〕 ～",
+  "ja": "～に依存している ～に頼っている"
+ },
+ {
+  "id": 346,
+  "en": "be based on 〔upon〕 ～",
+  "ja": "～に基づいている"
+ },
+ {
+  "id": 347,
+  "en": "become aware of ～",
+  "ja": "～に気づく ～を認識する"
+ },
+ {
+  "id": 348,
+  "en": "according to ～",
+  "ja": "～によると ～に従って"
+ },
+ {
+  "id": 349,
+  "en": "in charge of ～",
+  "ja": "～を担当して ～の責任者で"
+ },
+ {
+  "id": 350,
+  "en": "be responsible for ～",
+  "ja": "～の原因である ～に責任がある"
+ },
+ {
+  "id": 351,
+  "en": "be good at ～",
+  "ja": "～が得意である"
+ },
+ {
+  "id": 352,
+  "en": "～ as well",
+  "ja": "同様に～ ～もまた"
+ },
+ {
+  "id": 353,
+  "en": "suffer from ～",
+  "ja": "～を患う ～で苦しむ"
+ },
+ {
+  "id": 354,
+  "en": "(every) now and then 〔again〕",
+  "ja": "時々"
+ },
+ {
+  "id": 355,
+  "en": "be conscious of ～",
+  "ja": "～を意識している ～に気づいている"
+ },
+ {
+  "id": 356,
+  "en": "The reason is that ...",
+  "ja": "その理由は...だからだ"
+ },
+ {
+  "id": 357,
+  "en": "the same ～ as ...",
+  "ja": "...と同じ（ような）～"
+ },
+ {
+  "id": 358,
+  "en": "provided 〔providing〕 (that) ...",
+  "ja": "もし...なら"
+ },
+ {
+  "id": 359,
+  "en": "by the time ...",
+  "ja": "...までには"
+ },
+ {
+  "id": 360,
+  "en": "come about",
+  "ja": "起こる 生じる"
+ },
+ {
+  "id": 361,
+  "en": "in the first place",
+  "ja": "まず 第一に"
+ },
+ {
+  "id": 362,
+  "en": "date back to ～",
+  "ja": "～にさかのぼる"
+ },
+ {
+  "id": 363,
+  "en": "pride oneself on ～",
+  "ja": "～を誇りに思う ～が自慢である"
+ },
+ {
+  "id": 364,
+  "en": "make A from B",
+  "ja": "B(原料）からAを作る"
+ },
+ {
+  "id": 365,
+  "en": "fall apart",
+  "ja": "ばらばらに壊れる 崩壊する"
+ },
+ {
+  "id": 366,
+  "en": "deal in ～",
+  "ja": "～（商品）を扱う"
+ },
+ {
+  "id": 367,
+  "en": "break in",
+  "ja": "侵入する 押し入る"
+ },
+ {
+  "id": 368,
+  "en": "in the presence of ～",
+  "ja": "～の（面）前で ～がいる前で"
+ },
+ {
+  "id": 369,
+  "en": "succeed in ～",
+  "ja": "～に成功する"
+ },
+ {
+  "id": 370,
+  "en": "be free of ～",
+  "ja": "～（有害物）を含まない ～（料金・税金など）が免除されている"
+ },
+ {
+  "id": 371,
+  "en": "make for ～",
+  "ja": "～を生み出す ～に役立つ ～へ向かって行く"
+ },
+ {
+  "id": 372,
+  "en": "no longer ...",
+  "ja": "もはや...ない"
+ },
+ {
+  "id": 373,
+  "en": "fill out ～",
+  "ja": "～に（必要事項などを）記入する 記入する"
+ },
+ {
+  "id": 374,
+  "en": "make a reservation",
+  "ja": "予約する"
+ },
+ {
+  "id": 375,
+  "en": "have a good time (...ing)",
+  "ja": "（...して）楽しい時を過ごす"
+ },
+ {
+  "id": 376,
+  "en": "not A but B",
+  "ja": "AではなくBである"
+ },
+ {
+  "id": 377,
+  "en": "believe in ～",
+  "ja": "～（の存在・人格）を信じる ～の正当性を信じる"
+ },
+ {
+  "id": 378,
+  "en": "lay out ～",
+  "ja": "～（考えなど）を述べる ～の設計をする"
+ },
+ {
+  "id": 379,
+  "en": "object to ～",
+  "ja": "～に反対する"
+ },
+ {
+  "id": 380,
+  "en": "feel free to do",
+  "ja": "自由に...する 遠慮なく...する"
+ },
+ {
+  "id": 381,
+  "en": "live for ～",
+  "ja": "～のために生きる"
+ },
+ {
+  "id": 382,
+  "en": "make good (on ～)",
+  "ja": "(～(目的・約束など）を）果たす ～（損失など）を償う 成功する"
+ },
+ {
+  "id": 383,
+  "en": "come to an end",
+  "ja": "終わる"
+ },
+ {
+  "id": 384,
+  "en": "in private",
+  "ja": "個人的〔私的〕に"
+ },
+ {
+  "id": 385,
+  "en": "by chance",
+  "ja": "たまたま 偶然"
+ },
+ {
+  "id": 386,
+  "en": "ask for ～",
+  "ja": "～（助け・物）を求める ～（人）との（面会・話すこと）を求める"
+ },
+ {
+  "id": 387,
+  "en": "come true",
+  "ja": "実現する"
+ },
+ {
+  "id": 388,
+  "en": "all the time",
+  "ja": "いつも その間ずっと"
+ },
+ {
+  "id": 389,
+  "en": "prefer A to B",
+  "ja": "BよりAを好む"
+ },
+ {
+  "id": 390,
+  "en": "if ... at all",
+  "ja": "いやしくも〔仮にも〕...したなら"
+ },
+ {
+  "id": 391,
+  "en": "none the 比較級 because ...",
+  "ja": "...にもかかわらず それでもなお"
+ },
+ {
+  "id": 392,
+  "en": "in general",
+  "ja": "一般に"
+ },
+ {
+  "id": 393,
+  "en": "be characteristic of ～",
+  "ja": "～の特徴〔に特有のもの〕である"
+ },
+ {
+  "id": 394,
+  "en": "be certain 〔sure〕 of 〔about〕 ～",
+  "ja": "～を確信している"
+ },
+ {
+  "id": 395,
+  "en": "out of place",
+  "ja": "場違いな 間違った場所の〔に〕"
+ },
+ {
+  "id": 396,
+  "en": "in comparison with 〔to〕 ～",
+  "ja": "～と比較すると"
+ },
+ {
+  "id": 397,
+  "en": "something of a ～",
+  "ja": "ちょっとした～ かなりの～"
+ },
+ {
+  "id": 398,
+  "en": "at a loss",
+  "ja": "途方に暮れて"
+ },
+ {
+  "id": 399,
+  "en": "under repair",
+  "ja": "修理中で"
+ },
+ {
+  "id": 400,
+  "en": "in the future",
+  "ja": "将来（に） 今後"
+ },
+ {
+  "id": 401,
+  "en": "scores of ～",
+  "ja": "多数の～"
+ },
+ {
+  "id": 402,
+  "en": "make sense of ～",
+  "ja": "～を理解する"
+ },
+ {
+  "id": 403,
+  "en": "insist that ...",
+  "ja": "...だと言い張る"
+ },
+ {
+  "id": 404,
+  "en": "have 〔take〕 a look at ～",
+  "ja": "～を見る"
+ },
+ {
+  "id": 405,
+  "en": "come by ～",
+  "ja": "立ち寄る （偶然）手に入れる 通りすぎる"
+ },
+ {
+  "id": 406,
+  "en": "feel obliged to do",
+  "ja": "...せざるを得ないと感じる"
+ },
+ {
+  "id": 407,
+  "en": "a sheet of ～",
+  "ja": "1枚の～"
+ },
+ {
+  "id": 408,
+  "en": "yield to ～",
+  "ja": "～に屈服する ～に敗れる"
+ },
+ {
+  "id": 409,
+  "en": "on purpose",
+  "ja": "故意に"
+ },
+ {
+  "id": 410,
+  "en": "catch on （to ～)",
+  "ja": "～（意味など）をつかむ 広まる"
+ },
+ {
+  "id": 411,
+  "en": "in favor of ～",
+  "ja": "～に賛成して ～の利益となるように"
+ },
+ {
+  "id": 412,
+  "en": "fall back on 〔upon〕 ～",
+  "ja": "（困ったときに）～に頼る"
+ },
+ {
+  "id": 413,
+  "en": "get the better of ～",
+  "ja": "～に打ち勝つ"
+ },
+ {
+  "id": 414,
+  "en": "give in (to ～)",
+  "ja": "（～に）屈する ～に従う"
+ },
+ {
+  "id": 415,
+  "en": "make up one's mind (to do)",
+  "ja": "（...する）決心をする"
+ },
+ {
+  "id": 416,
+  "en": "on one's own",
+  "ja": "1人で 独力で"
+ },
+ {
+  "id": 417,
+  "en": "～ where ...",
+  "ja": "...する（ところの）～"
+ },
+ {
+  "id": 418,
+  "en": "even if 〔though〕 ...",
+  "ja": "たとえ...であっても"
+ },
+ {
+  "id": 419,
+  "en": "have＋O＋原形",
+  "ja": "Ｏに...してもらう〔させる〕"
+ },
+ {
+  "id": 420,
+  "en": "either A or B",
+  "ja": "AかBのどちらか AまたはB"
+ },
+ {
+  "id": 421,
+  "en": "go into effect",
+  "ja": "（法律などが）発効する 実施される"
+ },
+ {
+  "id": 422,
+  "en": "come of age",
+  "ja": "成人に達する 大人になる"
+ },
+ {
+  "id": 423,
+  "en": "be free to do",
+  "ja": "自由に...する 好きなように...できる"
+ },
+ {
+  "id": 424,
+  "en": "for the time being",
+  "ja": "差し当たり しばらくの間"
+ },
+ {
+  "id": 425,
+  "en": "agree with ～",
+  "ja": "～（人・意見）に賛成する"
+ },
+ {
+  "id": 426,
+  "en": "bar A from B",
+  "ja": "AにBを禁止する AをBから締め出す"
+ },
+ {
+  "id": 427,
+  "en": "approve of ～",
+  "ja": "～をよいと認める ～に賛成する"
+ },
+ {
+  "id": 428,
+  "en": "on 〔in〕 one's behalf",
+  "ja": "～に代わって ～のために"
+ },
+ {
+  "id": 429,
+  "en": "at heart",
+  "ja": "心の底では 根は"
+ },
+ {
+  "id": 430,
+  "en": "get involved in 〔with〕 ～",
+  "ja": "～に巻き込まれる ～に関わる"
+ },
+ {
+  "id": 431,
+  "en": "on the part of ～ 〔on one's part〕",
+  "ja": "～の方〔側〕では"
+ },
+ {
+  "id": 432,
+  "en": "give way (to ～)",
+  "ja": "（～に）降参〔屈服〕する （～に）道を譲る"
+ },
+ {
+  "id": 433,
+  "en": "be to do",
+  "ja": "...することになっている"
+ },
+ {
+  "id": 434,
+  "en": "to be frank (with ～)",
+  "ja": "（～に）率直に言って"
+ },
+ {
+  "id": 435,
+  "en": "there is no ...ing",
+  "ja": "...することができない"
+ },
+ {
+  "id": 436,
+  "en": "on ...ing",
+  "ja": "...するとすぐに"
+ },
+ {
+  "id": 437,
+  "en": "get O to do",
+  "ja": "Ｏに...してもらう〔させる〕"
+ },
+ {
+  "id": 438,
+  "en": "to say the least (of it)",
+  "ja": "控えめに言っても"
+ },
+ {
+  "id": 439,
+  "en": "as a whole",
+  "ja": "全体として"
+ },
+ {
+  "id": 440,
+  "en": "stand out",
+  "ja": "目立つ 際立つ"
+ },
+ {
+  "id": 441,
+  "en": "what is more",
+  "ja": "そのうえ さらに"
+ },
+ {
+  "id": 442,
+  "en": "to say nothing of ～",
+  "ja": "～は言うまでもない"
+ },
+ {
+  "id": 443,
+  "en": "dwell on 〔upon〕 ～",
+  "ja": "～のことをくよくよ考える 話す"
+ },
+ {
+  "id": 444,
+  "en": "speak out",
+  "ja": "思い切って意見を述べる"
+ },
+ {
+  "id": 445,
+  "en": "all at once",
+  "ja": "突然"
+ },
+ {
+  "id": 446,
+  "en": "have ～ in mind",
+  "ja": "～のことを思って〔意図して〕いる"
+ },
+ {
+  "id": 447,
+  "en": "be satisfied with ～",
+  "ja": "～に満足している"
+ },
+ {
+  "id": 448,
+  "en": "at any rate",
+  "ja": "とにかく いずれにせよ"
+ },
+ {
+  "id": 449,
+  "en": "it occurs (to 人) that ...",
+  "ja": "（人に）...が思い浮かぶ"
+ },
+ {
+  "id": 450,
+  "en": "roughly speaking",
+  "ja": "大ざっぱに言って"
+ },
+ {
+  "id": 451,
+  "en": "speaking 〔talking〕 of ～",
+  "ja": "～と言えば"
+ },
+ {
+  "id": 452,
+  "en": "not ... in the least",
+  "ja": "まったく～ない"
+ },
+ {
+  "id": 453,
+  "en": "show A around B",
+  "ja": "AにBを案内して回る"
+ },
+ {
+  "id": 454,
+  "en": "take pride in ～",
+  "ja": "～に誇りを持つ"
+ },
+ {
+  "id": 455,
+  "en": "with pleasure",
+  "ja": "喜んで"
+ },
+ {
+  "id": 456,
+  "en": "show up",
+  "ja": "現れる"
+ },
+ {
+  "id": 457,
+  "en": "come out",
+  "ja": "表明する 現れる 明らかになる"
+ },
+ {
+  "id": 458,
+  "en": "read between the lines",
+  "ja": "行間を読む 言外の意味を読み取る"
+ },
+ {
+  "id": 459,
+  "en": "wear out ～",
+  "ja": "～が尽きる ～を疲れさせる"
+ },
+ {
+  "id": 460,
+  "en": "on time",
+  "ja": "時間通りに"
+ },
+ {
+  "id": 461,
+  "en": "on board",
+  "ja": "（船・飛行機などに）搭乗して"
+ },
+ {
+  "id": 462,
+  "en": "leave ～ alone",
+  "ja": "～を放っておく ～を1人にしておく"
+ },
+ {
+  "id": 463,
+  "en": "sit up",
+  "ja": "寝ないでいる きちんと座る"
+ },
+ {
+  "id": 464,
+  "en": "in time (for ～)",
+  "ja": "（～に）間に合って"
+ },
+ {
+  "id": 465,
+  "en": "pull up (～)",
+  "ja": "～（車）を止める 車が止まる"
+ },
+ {
+  "id": 466,
+  "en": "the first time ...",
+  "ja": "初めて...する時"
+ },
+ {
+  "id": 467,
+  "en": "should have＋過去分詞",
+  "ja": "...すべきだったのに ...したはずだ"
+ },
+ {
+  "id": 468,
+  "en": "call at ～",
+  "ja": "～（場所）にちょっと立ち寄る"
+ },
+ {
+  "id": 469,
+  "en": "rain cats and dogs",
+  "ja": "土砂降りに降る"
+ },
+ {
+  "id": 470,
+  "en": "send for ～",
+  "ja": "～を呼びにやる"
+ },
+ {
+  "id": 471,
+  "en": "more or less",
+  "ja": "多少 多かれ少なかれ およそ"
+ },
+ {
+  "id": 472,
+  "en": "watch one's step",
+  "ja": "足元に気を付ける"
+ },
+ {
+  "id": 473,
+  "en": "（just） in case （...）",
+  "ja": "...の場合に備えて （通例文末で）万一のために"
+ },
+ {
+  "id": 474,
+  "en": "by far",
+  "ja": "ずばぬけて ずっと"
+ },
+ {
+  "id": 475,
+  "en": "look up to ～",
+  "ja": "～を尊敬する"
+ },
+ {
+  "id": 476,
+  "en": "speak well of ～",
+  "ja": "～のことをよく言う ～をほめる"
+ },
+ {
+  "id": 477,
+  "en": "make A (out) of B",
+  "ja": "BでAを作る"
+ },
+ {
+  "id": 478,
+  "en": "hear from ～",
+  "ja": "～から便り〔連絡・電話〕がある"
+ },
+ {
+  "id": 479,
+  "en": "give ～ a call 〔a ring〕",
+  "ja": "～に電話をかける"
+ },
+ {
+  "id": 480,
+  "en": "let down ～",
+  "ja": "～の期待を裏切る ～をがっかりさせる"
+ },
+ {
+  "id": 481,
+  "en": "get married (to ～)",
+  "ja": "（～と）結婚する"
+ },
+ {
+  "id": 482,
+  "en": "adhere to ～",
+  "ja": "（規則・主義など）を忠実に守る ～を固守する"
+ },
+ {
+  "id": 483,
+  "en": "keep to ～",
+  "ja": "～から外れない ～を守る"
+ },
+ {
+  "id": 484,
+  "en": "one of these days",
+  "ja": "そのうち 近いうちに"
+ },
+ {
+  "id": 485,
+  "en": "owe A to B",
+  "ja": "AはBのおかげである AをBに借りている"
+ },
+ {
+  "id": 486,
+  "en": "come home to ～",
+  "ja": "痛切に感じられる ～に理解される"
+ },
+ {
+  "id": 487,
+  "en": "～ (名詞)＋that ...",
+  "ja": "...という～（同格のthat）"
+ },
+ {
+  "id": 488,
+  "en": "it is no use 〔good〕 ...ing",
+  "ja": "...しても無駄だ"
+ },
+ {
+  "id": 489,
+  "en": "grow up to do",
+  "ja": "成長して...になる"
+ },
+ {
+  "id": 490,
+  "en": "ought to have＋過去分詞",
+  "ja": "...すべきだったのに ...したはずだ"
+ },
+ {
+  "id": 491,
+  "en": "without fail",
+  "ja": "必ず 間違いなく"
+ },
+ {
+  "id": 492,
+  "en": "with ease",
+  "ja": "容易に 楽々と"
+ },
+ {
+  "id": 493,
+  "en": "attribute A to B",
+  "ja": "AがBに起因すると考える AをBのせいにする"
+ },
+ {
+  "id": 494,
+  "en": "be equivalent to ～",
+  "ja": "～に相当する ～に等しい"
+ },
+ {
+  "id": 495,
+  "en": "call for ～",
+  "ja": "～を呼び求める ～を必要とする"
+ },
+ {
+  "id": 496,
+  "en": "the number of ～ （複数形）",
+  "ja": "～の数"
+ },
+ {
+  "id": 497,
+  "en": "at a time",
+  "ja": "1度に 同時に"
+ },
+ {
+  "id": 498,
+  "en": "at (the) most",
+  "ja": "せいぜい 多くて"
+ },
+ {
+  "id": 499,
+  "en": "be worthy of ～",
+  "ja": "～に値する"
+ },
+ {
+  "id": 500,
+  "en": "be essential to ～",
+  "ja": "～にとって不可欠である"
+ },
+ {
+  "id": 501,
+  "en": "write down ～",
+  "ja": "～を書き留める ～をメモする"
+ },
+ {
+  "id": 502,
+  "en": "go over ～",
+  "ja": "～を見直す ～を繰り返す ～を調べる"
+ },
+ {
+  "id": 503,
+  "en": "the moment 〔instant； minute; second〕 ...",
+  "ja": "...するとすぐに ...した瞬間に"
+ },
+ {
+  "id": 504,
+  "en": "What is S like?",
+  "ja": "Sはどのようなものか。"
+ },
+ {
+  "id": 505,
+  "en": "go for a drive",
+  "ja": "ドライブに出掛ける"
+ },
+ {
+  "id": 506,
+  "en": "spend ～ (in) ...ing",
+  "ja": "～（時）を...して過ごす"
+ },
+ {
+  "id": 507,
+  "en": "give out （～）",
+  "ja": "（体力・忍耐・貯えなどが）尽きる ～を配布する"
+ },
+ {
+  "id": 508,
+  "en": "run out of ～",
+  "ja": "～を切らす ～がなくなる"
+ },
+ {
+  "id": 509,
+  "en": "take the place of ～",
+  "ja": "～に取って代わる"
+ },
+ {
+  "id": 510,
+  "en": "by degrees",
+  "ja": "次第に 徐々に"
+ },
+ {
+  "id": 511,
+  "en": "attend to ～",
+  "ja": "～の世話をする （～の言うことを注意して聞く）"
+ },
+ {
+  "id": 512,
+  "en": "have ～ on one's mind",
+  "ja": "～のことを気にかける ～を心配している"
+ },
+ {
+  "id": 513,
+  "en": "in need (of ～)",
+  "ja": "（～を）必要として"
+ },
+ {
+  "id": 514,
+  "en": "care for ～",
+  "ja": "～の世話をする"
+ },
+ {
+  "id": 515,
+  "en": "break into ～",
+  "ja": "急に～し始める ～に押し入る"
+ },
+ {
+  "id": 516,
+  "en": "take 〔have〕 pity on ～",
+  "ja": "～をかわいそうに思って手を貸す ～に情けをかける"
+ },
+ {
+  "id": 517,
+  "en": "be anxious about ～",
+  "ja": "～を心配〔憂慮〕している"
+ },
+ {
+  "id": 518,
+  "en": "do without ～",
+  "ja": "～なしですます"
+ },
+ {
+  "id": 519,
+  "en": "A is not ～ any more than B is ...",
+  "ja": "Bが...でないのと同様にAは～ない"
+ },
+ {
+  "id": 520,
+  "en": "nothing is as 〔so〕 ～ as A",
+  "ja": "Aほど～なものはない"
+ },
+ {
+  "id": 521,
+  "en": "What do you say to ...ing?",
+  "ja": "...するのはどうか。"
+ },
+ {
+  "id": 522,
+  "en": "a great 〔good〕 deal (of ～)",
+  "ja": "かなりたくさん（の～）"
+ },
+ {
+  "id": 523,
+  "en": "result from ～",
+  "ja": "～から（結果として）生じる"
+ },
+ {
+  "id": 524,
+  "en": "be filled with ～",
+  "ja": "～でいっぱいである"
+ },
+ {
+  "id": 525,
+  "en": "be devoid of ～",
+  "ja": "～がない ～を欠いている"
+ },
+ {
+  "id": 526,
+  "en": "do ～ harm 〔damage〕 ／do harm 〔damage〕 to ～",
+  "ja": "～に害を与える"
+ },
+ {
+  "id": 527,
+  "en": "turn on ～",
+  "ja": "～（火・明かり・スイッチなど）をつける"
+ },
+ {
+  "id": 528,
+  "en": "as a result 〔consequence〕 (of ～)",
+  "ja": "（～の）結果として"
+ },
+ {
+  "id": 529,
+  "en": "deprive A of B",
+  "ja": "AからBを奪う"
+ },
+ {
+  "id": 530,
+  "en": "rely on 〔upon〕 ～ (for ...)",
+  "ja": "（...について）～に頼る"
+ },
+ {
+  "id": 531,
+  "en": "go astray",
+  "ja": "道に迷う （ものが）なくなる"
+ },
+ {
+  "id": 532,
+  "en": "comply with ～",
+  "ja": "～（規則・命令など）に従う 応じる"
+ },
+ {
+  "id": 533,
+  "en": "turn off ～",
+  "ja": "～（火・明かりなど）を消す"
+ },
+ {
+  "id": 534,
+  "en": "out of sight",
+  "ja": "見えないところに〔の〕"
+ },
+ {
+  "id": 535,
+  "en": "cause O to do",
+  "ja": "Ｏに...させる"
+ },
+ {
+  "id": 536,
+  "en": "come to light",
+  "ja": "明らかになる 明るみに出る"
+ },
+ {
+  "id": 537,
+  "en": "as many 〔much〕 as ～",
+  "ja": "～ほど多数〔多量〕の"
+ },
+ {
+  "id": 538,
+  "en": "be worried about ～",
+  "ja": "～を心配する ～を気にする"
+ },
+ {
+  "id": 539,
+  "en": "take notice of ～",
+  "ja": "～に注意を払う ～を気に留める"
+ },
+ {
+  "id": 540,
+  "en": "a lot of ～",
+  "ja": "多数の～ 多量の～"
+ },
+ {
+  "id": 541,
+  "en": "depend on 〔upon〕 ～",
+  "ja": "～次第である ～を頼りにする"
+ },
+ {
+  "id": 542,
+  "en": "to be sure",
+  "ja": "確かに なるほど"
+ }
+]
