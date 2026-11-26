@@ -1,0 +1,672 @@
+[
+ {
+  "id": 1,
+  "en": "Sounds good.",
+  "ja": "いいね。"
+ },
+ {
+  "id": 2,
+  "en": "Got it.",
+  "ja": "了解。"
+ },
+ {
+  "id": 3,
+  "en": "No worries.",
+  "ja": "気にしないで。"
+ },
+ {
+  "id": 4,
+  "en": "Of course.",
+  "ja": "もちろん。"
+ },
+ {
+  "id": 5,
+  "en": "That's fine.",
+  "ja": "それで大丈夫。"
+ },
+ {
+  "id": 6,
+  "en": "I see.",
+  "ja": "なるほど。"
+ },
+ {
+  "id": 7,
+  "en": "Really?",
+  "ja": "本当？"
+ },
+ {
+  "id": 8,
+  "en": "Here you go.",
+  "ja": "はい、どうぞ。"
+ },
+ {
+  "id": 9,
+  "en": "Hang on.",
+  "ja": "ちょっと待って。"
+ },
+ {
+  "id": 10,
+  "en": "I'm on my way.",
+  "ja": "今向かってるよ。"
+ },
+ {
+  "id": 11,
+  "en": "Same here.",
+  "ja": "私も。"
+ },
+ {
+  "id": 12,
+  "en": "My bad.",
+  "ja": "ごめん、私のミス。"
+ },
+ {
+  "id": 13,
+  "en": "Thanks a lot.",
+  "ja": "本当にありがとう。"
+ },
+ {
+  "id": 14,
+  "en": "Could you help me?",
+  "ja": "手伝ってもらえますか？"
+ },
+ {
+  "id": 15,
+  "en": "What does this mean?",
+  "ja": "これはどういう意味？"
+ },
+ {
+  "id": 16,
+  "en": "Good morning!",
+  "ja": "おはよう！"
+ },
+ {
+  "id": 17,
+  "en": "Did you sleep well?",
+  "ja": "よく眠れた？"
+ },
+ {
+  "id": 18,
+  "en": "I overslept!",
+  "ja": "寝坊した！"
+ },
+ {
+  "id": 19,
+  "en": "What's for breakfast?",
+  "ja": "朝ごはん何？"
+ },
+ {
+  "id": 20,
+  "en": "I'm running late.",
+  "ja": "遅れそう。"
+ },
+ {
+  "id": 21,
+  "en": "What's the plan for today?",
+  "ja": "今日の予定は？"
+ },
+ {
+  "id": 22,
+  "en": "Don't forget your umbrella.",
+  "ja": "傘を忘れないでね。"
+ },
+ {
+  "id": 23,
+  "en": "I'm heading out.",
+  "ja": "行ってきます。"
+ },
+ {
+  "id": 24,
+  "en": "Have a good day!",
+  "ja": "いってらっしゃい、良い一日を！"
+ },
+ {
+  "id": 25,
+  "en": "How are you?",
+  "ja": "元気？"
+ },
+ {
+  "id": 26,
+  "en": "How's it going?",
+  "ja": "調子どう？"
+ },
+ {
+  "id": 27,
+  "en": "What's up?",
+  "ja": "最近どう？"
+ },
+ {
+  "id": 28,
+  "en": "Long time no see.",
+  "ja": "久しぶり！"
+ },
+ {
+  "id": 29,
+  "en": "How have you been?",
+  "ja": "最近どうしてた？"
+ },
+ {
+  "id": 30,
+  "en": "Nice to see you.",
+  "ja": "会えてうれしい。"
+ },
+ {
+  "id": 31,
+  "en": "How was your day?",
+  "ja": "今日はどうだった？"
+ },
+ {
+  "id": 32,
+  "en": "See you later!",
+  "ja": "またね！"
+ },
+ {
+  "id": 33,
+  "en": "I'm home!",
+  "ja": "ただいま！"
+ },
+ {
+  "id": 34,
+  "en": "Welcome home!",
+  "ja": "おかえり！"
+ },
+ {
+  "id": 35,
+  "en": "Dinner's ready!",
+  "ja": "ごはんできたよ！"
+ },
+ {
+  "id": 36,
+  "en": "I'm starving.",
+  "ja": "お腹ペコペコ。"
+ },
+ {
+  "id": 37,
+  "en": "Can you pass me the salt?",
+  "ja": "塩とってくれる？"
+ },
+ {
+  "id": 38,
+  "en": "It's your turn to do the dishes.",
+  "ja": "今日はあなたが皿洗いの番だよ。"
+ },
+ {
+  "id": 39,
+  "en": "Can you take out the trash?",
+  "ja": "ゴミ出してくれる？"
+ },
+ {
+  "id": 40,
+  "en": "I'm going to take a shower.",
+  "ja": "シャワー浴びてくるね。"
+ },
+ {
+  "id": 41,
+  "en": "I'm beat.",
+  "ja": "もうくたくた。"
+ },
+ {
+  "id": 42,
+  "en": "Good night. Sleep well.",
+  "ja": "おやすみ。ぐっすり寝てね。"
+ },
+ {
+  "id": 43,
+  "en": "Let's get started.",
+  "ja": "始めましょう。"
+ },
+ {
+  "id": 44,
+  "en": "I have a question.",
+  "ja": "質問があります。"
+ },
+ {
+  "id": 45,
+  "en": "Could you say that again?",
+  "ja": "もう一度言ってもらえますか？"
+ },
+ {
+  "id": 46,
+  "en": "Could you speak more slowly?",
+  "ja": "もう少しゆっくり話してもらえますか？"
+ },
+ {
+  "id": 47,
+  "en": "I'm not sure I understand.",
+  "ja": "ちょっとよくわかっていないかもしれません。"
+ },
+ {
+  "id": 48,
+  "en": "I'll do my best.",
+  "ja": "頑張ります。"
+ },
+ {
+  "id": 49,
+  "en": "I'm almost done.",
+  "ja": "もうすぐ終わります。"
+ },
+ {
+  "id": 50,
+  "en": "Thanks for your help today.",
+  "ja": "今日は助けてくれてありがとう。"
+ },
+ {
+  "id": 51,
+  "en": "See you tomorrow.",
+  "ja": "また明日。"
+ },
+ {
+  "id": 52,
+  "en": "I'm just looking, thanks.",
+  "ja": "見ているだけです、ありがとう。"
+ },
+ {
+  "id": 53,
+  "en": "How much is this?",
+  "ja": "これはいくらですか？"
+ },
+ {
+  "id": 54,
+  "en": "Do you have this in a smaller size?",
+  "ja": "これの小さいサイズはありますか？"
+ },
+ {
+  "id": 55,
+  "en": "I'll take this one.",
+  "ja": "これにします。"
+ },
+ {
+  "id": 56,
+  "en": "Can I pay by card?",
+  "ja": "カードで払えますか？"
+ },
+ {
+  "id": 57,
+  "en": "Where's the restroom?",
+  "ja": "トイレはどこですか？"
+ },
+ {
+  "id": 58,
+  "en": "How do I get to the station?",
+  "ja": "駅へはどう行けばいいですか？"
+ },
+ {
+  "id": 59,
+  "en": "Is it within walking distance?",
+  "ja": "歩いて行ける距離ですか？"
+ },
+ {
+  "id": 60,
+  "en": "Does this bus go to the airport?",
+  "ja": "このバスは空港に行きますか？"
+ },
+ {
+  "id": 61,
+  "en": "Can you give me a hand?",
+  "ja": "ちょっと手を貸してくれる？"
+ },
+ {
+  "id": 62,
+  "en": "Is it okay if I sit here?",
+  "ja": "ここに座ってもいいですか？"
+ },
+ {
+  "id": 63,
+  "en": "Do you mind if I open the window?",
+  "ja": "窓を開けてもいい？"
+ },
+ {
+  "id": 64,
+  "en": "How about going for a walk?",
+  "ja": "散歩に行くのはどう？"
+ },
+ {
+  "id": 65,
+  "en": "Why don't we order pizza?",
+  "ja": "ピザ頼まない？"
+ },
+ {
+  "id": 66,
+  "en": "Do you want to grab lunch?",
+  "ja": "お昼食べに行かない？"
+ },
+ {
+  "id": 67,
+  "en": "Maybe we could meet on Sunday.",
+  "ja": "日曜日に会うのはどうかな。"
+ },
+ {
+  "id": 68,
+  "en": "I think we should leave now.",
+  "ja": "もう出たほうがいいと思う。"
+ },
+ {
+  "id": 69,
+  "en": "New week, fresh start.",
+  "ja": "新しい週、心機一転。"
+ },
+ {
+  "id": 70,
+  "en": "I'm running a bit late.",
+  "ja": "ちょっと遅れそう。"
+ },
+ {
+  "id": 71,
+  "en": "We're halfway there.",
+  "ja": "半分まで来たね。"
+ },
+ {
+  "id": 72,
+  "en": "Can I get back to you on that?",
+  "ja": "その件、あとで返事してもいい？"
+ },
+ {
+  "id": 73,
+  "en": "Have a great weekend!",
+  "ja": "いい週末を！"
+ },
+ {
+  "id": 74,
+  "en": "Let's take it easy today.",
+  "ja": "今日はのんびりしよう。"
+ },
+ {
+  "id": 75,
+  "en": "I'm ready for next week.",
+  "ja": "来週の準備はできた。"
+ },
+ {
+  "id": 76,
+  "en": "Good to see you.",
+  "ja": "会えて嬉しいです"
+ },
+ {
+  "id": 77,
+  "en": "That makes sense.",
+  "ja": "なるほど、納得です"
+ },
+ {
+  "id": 78,
+  "en": "I see what you mean.",
+  "ja": "おっしゃる意味が分かります"
+ },
+ {
+  "id": 79,
+  "en": "Let me see...",
+  "ja": "ええと、そうですね…"
+ },
+ {
+  "id": 80,
+  "en": "I appreciate it.",
+  "ja": "感謝します・助かります"
+ },
+ {
+  "id": 81,
+  "en": "Catch you later.",
+  "ja": "また後でね"
+ },
+ {
+  "id": 82,
+  "en": "Nice to meet you.",
+  "ja": "はじめまして・お会いできて嬉しいです"
+ },
+ {
+  "id": 83,
+  "en": "It's a pleasure to meet you.",
+  "ja": "お会いできて光栄です"
+ },
+ {
+  "id": 84,
+  "en": "I've heard a lot about you.",
+  "ja": "お噂はかねがね伺っております"
+ },
+ {
+  "id": 85,
+  "en": "Please call me Ken.",
+  "ja": "ケンと呼んでください"
+ },
+ {
+  "id": 86,
+  "en": "I'm doing great!",
+  "ja": "とても元気に過ごしている"
+ },
+ {
+  "id": 87,
+  "en": "Pretty good, thanks.",
+  "ja": "かなり調子が良い"
+ },
+ {
+  "id": 88,
+  "en": "Not bad.",
+  "ja": "悪くないよ、まずまず"
+ },
+ {
+  "id": 89,
+  "en": "Same as usual.",
+  "ja": "いつも通りだよ"
+ },
+ {
+  "id": 90,
+  "en": "I've been better.",
+  "ja": "あまり調子は良くない"
+ },
+ {
+  "id": 91,
+  "en": "A bit busy, but good.",
+  "ja": "少し忙しいけれど元気"
+ },
+ {
+  "id": 92,
+  "en": "Exactly.",
+  "ja": "その通りです"
+ },
+ {
+  "id": 93,
+  "en": "Definitely.",
+  "ja": "間違いなくそうですね"
+ },
+ {
+  "id": 94,
+  "en": "I agree with you.",
+  "ja": "あなたに賛成です"
+ },
+ {
+  "id": 95,
+  "en": "No way!",
+  "ja": "まさか！信じられない！"
+ },
+ {
+  "id": 96,
+  "en": "That's awesome!",
+  "ja": "それは素晴らしいですね！"
+ },
+ {
+  "id": 97,
+  "en": "That's too bad.",
+  "ja": "それは気の毒ですね・残念ですね"
+ },
+ {
+  "id": 98,
+  "en": "I'm sorry to hear that.",
+  "ja": "お気の毒に思います"
+ },
+ {
+  "id": 99,
+  "en": "What do you do for a living?",
+  "ja": "お仕事は何をされているのですか？"
+ },
+ {
+  "id": 100,
+  "en": "Any plans for the weekend?",
+  "ja": "週末は何か予定ありますか？"
+ },
+ {
+  "id": 101,
+  "en": "How was your weekend?",
+  "ja": "週末はどうでしたか？"
+ },
+ {
+  "id": 102,
+  "en": "What do you like to do in your free time?",
+  "ja": "休みの日は何をして過ごすのが好きですか？"
+ },
+ {
+  "id": 103,
+  "en": "Where are you originally from?",
+  "ja": "ご出身はどちらですか？"
+ },
+ {
+  "id": 104,
+  "en": "What have you been up to lately?",
+  "ja": "最近はどう過ごしていましたか？"
+ },
+ {
+  "id": 105,
+  "en": "What do you think about this?",
+  "ja": "これについてどう思いますか？"
+ },
+ {
+  "id": 106,
+  "en": "Are you more of an indoor or outdoor person?",
+  "ja": "インドア派ですか、それともアウトドア派ですか？"
+ },
+ {
+  "id": 107,
+  "en": "Sorry?",
+  "ja": "すみません、何とおっしゃいましたか？"
+ },
+ {
+  "id": 108,
+  "en": "Could you speak a little slower?",
+  "ja": "もう少しゆっくり話していただけますか？"
+ },
+ {
+  "id": 109,
+  "en": "What does that mean?",
+  "ja": "それはどういう意味ですか？"
+ },
+ {
+  "id": 110,
+  "en": "Let me make sure I understand.",
+  "ja": "正しく理解できているか確認させてください"
+ },
+ {
+  "id": 111,
+  "en": "How should I put it...",
+  "ja": "何と言えばいいかな…"
+ },
+ {
+  "id": 112,
+  "en": "What I mean is...",
+  "ja": "つまり私が言いたいのは…"
+ },
+ {
+  "id": 113,
+  "en": "You know...",
+  "ja": "ほら、あれだよ…"
+ },
+ {
+  "id": 114,
+  "en": "Thank you so much for your help.",
+  "ja": "手伝ってくれて本当にありがとう"
+ },
+ {
+  "id": 115,
+  "en": "I really appreciate your support.",
+  "ja": "サポートに心から感謝しています"
+ },
+ {
+  "id": 116,
+  "en": "You're very welcome.",
+  "ja": "どういたしまして"
+ },
+ {
+  "id": 117,
+  "en": "No problem at all.",
+  "ja": "まったく問題ないですよ・どういたしまして"
+ },
+ {
+  "id": 118,
+  "en": "Anytime!",
+  "ja": "いつでも言ってね・いつでもどうぞ"
+ },
+ {
+  "id": 119,
+  "en": "My pleasure.",
+  "ja": "お役に立てて光栄です"
+ },
+ {
+  "id": 120,
+  "en": "I'm so sorry for being late.",
+  "ja": "遅れて本当に申し訳ありません"
+ },
+ {
+  "id": 121,
+  "en": "My apologies for the confusion.",
+  "ja": "混乱を招いて申し訳ありません"
+ },
+ {
+  "id": 122,
+  "en": "Don't worry about it.",
+  "ja": "心配しないでください・気にしないで"
+ },
+ {
+  "id": 123,
+  "en": "It's all right.",
+  "ja": "大丈夫ですよ"
+ },
+ {
+  "id": 124,
+  "en": "These things happen.",
+  "ja": "よくあることですよ"
+ },
+ {
+  "id": 125,
+  "en": "It was great talking with you.",
+  "ja": "お話しできてとても楽しかったです"
+ },
+ {
+  "id": 126,
+  "en": "Have a great rest of your day!",
+  "ja": "この後も良い一日をお過ごしください！"
+ },
+ {
+  "id": 127,
+  "en": "Take care!",
+  "ja": "体に気をつけてね・じゃあね"
+ },
+ {
+  "id": 128,
+  "en": "I look forward to seeing you soon.",
+  "ja": "また近いうちにお会いできるのを楽しみにしています"
+ },
+ {
+  "id": 129,
+  "en": "The pleasure is mine.",
+  "ja": "こちらこそ光栄です"
+ },
+ {
+  "id": 130,
+  "en": "I know what you mean.",
+  "ja": "お気持ちはとてもよく分かります"
+ },
+ {
+  "id": 131,
+  "en": "Thanks for understanding.",
+  "ja": "理解してくれてありがとうございます"
+ },
+ {
+  "id": 132,
+  "en": "I apologize for the delay in my response.",
+  "ja": "ご返信が遅れましたことをお詫び申し上げます"
+ },
+ {
+  "id": 133,
+  "en": "Sounds like a plan!",
+  "ja": "ぜひそうしよう！"
+ },
+ {
+  "id": 134,
+  "en": "Nice to see you again.",
+  "ja": "またお会いできて嬉しいです"
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "id": 1,
+  "en": "It would be dangerous to drive a car after drinking two bottles of whiskey.",
+  "ja": "ウィスキーのボトルを2本も空けて車を運転するのは危険だ。"
+ },
+ {
+  "id": 2,
+  "en": "It is very dangerous to cross a busy street before the light turns green.",
+  "ja": "交通量の多い通りを、信号が青に変わらないうちに横断するのはとても危険です。"
+ },
+ {
+  "id": 3,
+  "en": "It is very pleasant to take a walk early in the morning, listening to birds singing.",
+  "ja": "早朝、鳥のさえずりを聴きながら散歩するのは本当に気持ちがいい。"
+ },
+ {
+  "id": 4,
+  "en": "Some Japanese high school students go to cram schools to prepare for university entrance exams.",
+  "ja": "日本の高校生の中には、大学入試に備えるために塾に通う者もいる。"
+ },
+ {
+  "id": 5,
+  "en": "When waiting for the elevator to come or the traffic light to change, most Japanese people become irritated within only thirty seconds.",
+  "ja": "日本人は、エレベーターや信号を待っているとき、わずか30秒も経たないうちにいらいらし始める。"
+ },
+ {
+  "id": 6,
+  "en": "An elderly woman sitting next to me on the train asked me where I was going.",
+  "ja": "列車で隣に座ったおばあさんに、どこまで行くのと尋ねられた。"
+ },
+ {
+  "id": 7,
+  "en": "Sam suggested that we should rent a car to get around the city because the public transportation was inconvenient.",
+  "ja": "公共の交通機関では不便だから、レンタカーを借りてその街をあちこち見て回るのはどうだろうと、サムは言った。"
+ },
+ {
+  "id": 8,
+  "en": "Everyone should be free to decide whether to get married and whether to have children.",
+  "ja": "結婚するかどうか、子供を産むか産まないかは、各人の自由な判断によるべきだ。"
+ },
+ {
+  "id": 9,
+  "en": "It is impossible to predict where and when a major earthquake will occur.",
+  "ja": "大地震がいつどこで起こるかは予測不可能だ。"
+ },
+ {
+  "id": 10,
+  "en": "Fred insisted that everything would be all right, but I could not help feeling worried.",
+  "ja": "フレッドは万事うまくいくと言い張ったが、私は心配で仕方がなかった。"
+ },
+ {
+  "id": 11,
+  "en": "It never occurred to me that my remark might hurt her feelings.",
+  "ja": "僕の発言が彼女を傷つけるなんて思いもしなかった。"
+ },
+ {
+  "id": 12,
+  "en": "“Tom, dinner is ready.” “OK, Mom. I’m coming.”",
+  "ja": "「トム、ご飯ですよ」「わかった、ママ。すぐ行くよ」"
+ },
+ {
+  "id": 13,
+  "en": "I’ll give you a call when I get to Narita Airport.",
+  "ja": "成田空港に着いたら電話します。"
+ },
+ {
+  "id": 14,
+  "en": "If you take the train from here to Tokyo Disneyland, you have to change trains three times.",
+  "ja": "ここから東京ディズニーランドまで電車で行くなら、3回の乗り換えが必要になります。"
+ },
+ {
+  "id": 15,
+  "en": "I have decided to work abroad when I graduate from university.",
+  "ja": "大学を卒業したら海外で働くことに決めている。"
+ },
+ {
+  "id": 16,
+  "en": "This hair-dryer doesn’t work. It seems something is wrong with it.",
+  "ja": "このドライヤー、動かないわ。壊れたみたい。"
+ },
+ {
+  "id": 17,
+  "en": "The best thing about my stay with an American family was that the host parents treated me just like a daughter.",
+  "ja": "アメリカのホームステイで一番うれしかったことは、ホストファミリーの両親が私を自分の娘のように扱ってくれたことです。"
+ },
+ {
+  "id": 18,
+  "en": "When I was in my teens, I lived in Canada for three years because my father was transferred there.",
+  "ja": "10代のころ、父の仕事の関係でカナダに3年間住んだことがある。"
+ },
+ {
+  "id": 19,
+  "en": "Smartphones are now widely used, so sales of wireless earphones have been rapidly increasing over the last few years.",
+  "ja": "スマートフォンの普及とともに、ここ数年、ワイヤレスイヤホンの売り上げが急速に伸びている。"
+ },
+ {
+  "id": 20,
+  "en": "I have often heard him boast that he is very good at swimming, but I have never actually seen him swim.",
+  "ja": "彼が水泳の名人だと自慢するのをたびたび聞いたことがあるが、実際に見ているところを見たことがない。"
+ },
+ {
+  "id": 21,
+  "en": "It has been only a week since I began working part-time at a convenience store, but I am already quite used to it.",
+  "ja": "コンビニでアルバイトを始めてから一週間しか経たないが、もうすっかり仕事に慣れた。"
+ },
+ {
+  "id": 22,
+  "en": "When I got on the train this morning, I could not find an empty seat.",
+  "ja": "今朝電車に乗った時、空いた席が見つからなかった。"
+ },
+ {
+  "id": 23,
+  "en": "I’m not wearing glasses now, so I can’t make out what the sign says.",
+  "ja": "今はめがねをかけていないので、あの看板に何と書いてあるのかわかりません。"
+ },
+ {
+  "id": 24,
+  "en": "Even ten years after returning from living in France, I still find myself thinking in French.",
+  "ja": "フランスから戻って10年も経つのに、いまだに知らず知らずのうちにフランス語で考えたいる。"
+ },
+ {
+  "id": 25,
+  "en": "By the age of five or six, humans learn to express how they feel.",
+  "ja": "人間は5～6歳になる頃には、思ったことを表現できる能力を持つようになる。"
+ },
+ {
+  "id": 26,
+  "en": "Thanks to the new route you told me about the other day, I managed to drive to work in half the normal time.",
+  "ja": "先日教えていただいた新しい道順のおかげで、いつもの半分の時間で車で職場に行くことができました。"
+ },
+ {
+  "id": 27,
+  "en": "Last year, I took two weeks off, and went on a trip to Europe with my family.",
+  "ja": "昨年、2週間の休みをとり、家族でヨーロッパ旅行に行きました。"
+ },
+ {
+  "id": 28,
+  "en": "Bob had grown a beard, so when I saw him at a class reunion, I did not recognize him.",
+  "ja": "ボブはひげをはやしていたので、このまえ同窓会で会ったときに彼だとわからなかった。"
+ },
+ {
+  "id": 29,
+  "en": "When I visited my hometown for the first time in twenty years, I found that it was no longer what it used to be.",
+  "ja": "20年ぶりに訪れた故郷はすっかり変わってしまい、昔の面影をとどめていなかった。"
+ },
+ {
+  "id": 30,
+  "en": "I stayed up until four last night preparing for my math lesson, so I feel very sleepy.",
+  "ja": "昨晩は数学の予習に追われて4時まで起きていたので、とても眠い。"
+ },
+ {
+  "id": 31,
+  "en": "I’ve already finished reading the novel I borrowed from the library yesterday, so now I have nothing to do.",
+  "ja": "図書館から昨日借りてきた小説を読み終えたので、今はすることがない。"
+ },
+ {
+  "id": 32,
+  "en": "If you had taken this medicine and stayed in bed, you would probably have gotten well in two or three days.",
+  "ja": "この薬を飲んで寝ていれば、たぶん2～3日で良くなっていたのに。"
+ },
+ {
+  "id": 33,
+  "en": "The teacher says that we should wait here for a while because if we left now, we might get caught in a thunderstorm on the way down.",
+  "ja": "先生は、今出ると、下山途中で雷雨に見舞われる危険があるので、しばらくここで待ったほうがいいと言っています。"
+ },
+ {
+  "id": 34,
+  "en": "People wish they could live forever and never get older. However, if this came true, there would be too many people on the Earth.",
+  "ja": "不老不死は人間の夢である。しかし、もしこれが実現したら地球は人であふれてしまう。"
+ },
+ {
+  "id": 35,
+  "en": "Ann looks happy. Something good must've happened to her.",
+  "ja": "アンはうれしそうな顔をしているわね。何がいいことがあったに違いない。"
+ },
+ {
+  "id": 36,
+  "en": "If you have been to a historic European city, you must have been deeply impressed by how beautiful it was.",
+  "ja": "ヨーロッパの古都に行ったことがある人ならば、その美しさに感動したに違いない。"
+ },
+ {
+  "id": 37,
+  "en": "Without fossil fuels such as oil and coal, the history of the 20th century would have been completely different.",
+  "ja": "もし石油や石炭などの化石燃料がなかったら、20世紀の歴史はまったく異なったものになっていたに違いない。"
+ },
+ {
+  "id": 38,
+  "en": "That new employee is too friendly. He talks to me as if I were his friend.",
+  "ja": "あの新入社員は馴れ馴れしい。私に対してまるで友達のような口のきき方だ。"
+ },
+ {
+  "id": 39,
+  "en": "When I was a child, I often used to wish my house were a little larger.",
+  "ja": "子供の頃、もう少し家が広ければと思ったものでした。"
+ },
+ {
+  "id": 40,
+  "en": "I would like to work as a volunteer helping victims of natural disasters, such as floods or earthquakes.",
+  "ja": "洪水や地震などの被災者を手助けするボランティアとして活動したい。"
+ },
+ {
+  "id": 41,
+  "en": "Jim has a nice set of drums, so he never lets anyone play them.",
+  "ja": "ジムは素晴らしいドラムを持っていますが、誰にも使わせません。"
+ },
+ {
+  "id": 42,
+  "en": "At first I thought David was only joking, but later I realized he was serious.",
+  "ja": "最初、デイビッドは冗談を言っているだけだと思ったが、後で本気だとわかった。"
+ },
+ {
+  "id": 43,
+  "en": "Last Sunday, I tried cooking some Italian food for the first time, and it was delicious.",
+  "ja": "先週の日曜日、生まれて初めてイタリア料理に挑戦してみましたが、とってもおいしいものができました。"
+ },
+ {
+  "id": 44,
+  "en": "Some people say that they do not like summer because it is so hot that they do not feel like doing anything. However, I like the heat of summer because it is perfect for swimming in the sea.",
+  "ja": "夏は暑くて何をやる気にもなれないから嫌いだという人がいます。しかし、夏は海で泳ぐには最適なので、私はその夏の暑さが好きです。"
+ },
+ {
+  "id": 45,
+  "en": "James came to Japan eight years ago not only because he wanted to visit temples, but also because he had a Japanese girlfriend.",
+  "ja": "ジェームズが8年前日本に来たのは、お寺めぐりがしたかっただけでなく、日本人の彼女がいたからだ。"
+ },
+ {
+  "id": 46,
+  "en": "I am against human cloning. That is because it could result in evil people being cloned.",
+  "ja": "私はヒトクローンに反対します。なぜなら悪い人のクローンが作られることになるかもしれないからです。"
+ },
+ {
+  "id": 47,
+  "en": "This graph shows that in Japan the birthrate has been decreasing since 1985. This decrease is partly because it costs a lot of money to raise children.",
+  "ja": "このグラフを見ると、日本における出生率は1985年以降減少している。理由の1つは子育てにお金がかかるからだ。"
+ },
+ {
+  "id": 48,
+  "en": "Even though I apologized to Jill for being late, she did not forgive me.",
+  "ja": "私はジルに遅刻したことを謝ったが、許してくれなかった。"
+ },
+ {
+  "id": 49,
+  "en": "Three days ago, I dropped my smartphone and its screen smashed into thousands of pieces. I regretted not buying insurance for it.",
+  "ja": "3日前、スマホを落として画面が粉々に割れてしまった。保険に入っていなかったことを後悔した。"
+ },
+ {
+  "id": 50,
+  "en": "I’m so busy with the housework every day that I have no time to see a movie.",
+  "ja": "毎日、家事がとても忙しく、映画を見に行く暇がない。"
+ },
+ {
+  "id": 51,
+  "en": "This wooden desk is too heavy for me to carry upstairs by myself.",
+  "ja": "この木の机は重いので私1人では2階まで運べない。"
+ },
+ {
+  "id": 52,
+  "en": "While traveling in Europe, I got sick and tired of seeing so many Japanese tourists wherever I went.",
+  "ja": "ヨーロッパ旅行中、どこの国に行っても多くの日本人旅行者に出会うのでうんざりしました。"
+ },
+ {
+  "id": 53,
+  "en": "I was very happy when I saw my mother leaving for work wearing the earrings I had bought her.",
+  "ja": "私がプレゼントしたイヤリングをして母が会社に行くのを見て、とてもうれしかった。"
+ },
+ {
+  "id": 54,
+  "en": "If you think that schools are nothing more than places to study, then this shows that you do not understand what they are for.",
+  "ja": "学校は勉強だけを教えているところだと思うのは、学校の役割を理解していない証拠です。"
+ },
+ {
+  "id": 55,
+  "en": "During the COVID-19 pandemic, most people spent most of their time working or studying indoors.",
+  "ja": "コロナ禍では、ほとんどの人々は、大部分の時間を家の中で仕事したり勉強をしたりして過ごした。"
+ },
+ {
+  "id": 56,
+  "en": "Japanese people usually express their feelings as indirectly as possible to avoid disturbing the harmony of their group.",
+  "ja": "日本人は、和を乱さないように自分の気持ちはできるだけ間接的に表現するのがふつうだ。"
+ },
+ {
+  "id": 57,
+  "en": "Whether or not a university is truly first-rate depends not only on how intelligent its faculty and students are. It also depends on how much it contributes to society.",
+  "ja": "大学が真に一流かどうかは、教員と学生の能力だけでなく、社会への貢献度で決まる。"
+ },
+ {
+  "id": 58,
+  "en": "The increase in the amount of CO2 in the atmosphere is closely related to global warming.",
+  "ja": "大気中のCO2の増加は、地球温暖化と密接な関連がある。"
+ },
+ {
+  "id": 59,
+  "en": "The more modern civilization advances, the later we are forced to stay up at night, and the less sleep we get.",
+  "ja": "現代文明が進めば進むほど、夜型の生活を強いられて睡眠不足になる。"
+ },
+ {
+  "id": 60,
+  "en": "Doctors and teachers are alike in that both of them deal not with things but with people.",
+  "ja": "医師と教師が似ているところは、どちらも物ではなく人を扱うところである。"
+ },
+ {
+  "id": 61,
+  "en": "Musical performances are far more exciting live than they are on YouTube.",
+  "ja": "音楽の演奏はユーチューブで見るより生で見たほうがはるかにいい。"
+ },
+ {
+  "id": 62,
+  "en": "This motorcycle is about twice as expensive in the U.K. as it is in Japan.",
+  "ja": "このバイクは、イギリスでは日本のおよそ2倍の値段です。"
+ },
+ {
+  "id": 63,
+  "en": "Just because young people today read less than they used to, this does not mean that they are less eager to learn.",
+  "ja": "本を読む量が減ったからといって、今の若者の知的欲求が少なくなったということにはならない。"
+ },
+ {
+  "id": 64,
+  "en": "Frankly speaking, the entrance exams I took yesterday were far more difficult than I'd expected.",
+  "ja": "率直に言って、私が昨日受けた入学試験は思っていたよりもはるかに難しかった。"
+ },
+ {
+  "id": 65,
+  "en": "Many people have health apps on their phone, but very few of them know how to get the most out of them.",
+  "ja": "健康アプリをスマホに入れている人は多いが、十分に活用する方法を知っている人は極めて少ない。"
+ },
+ {
+  "id": 66,
+  "en": "Many visitors to Japan complain that movie tickets are too expensive.",
+  "ja": "日本に来る外国人の中には映画のチケットが高すぎると不平を言う人が多い。"
+ },
+ {
+  "id": 67,
+  "en": "In some countries a good deal of food is wasted, while in others tens of thousands of children are starving.",
+  "ja": "世界には多くの食糧が浪費されている国もあれば、何万人もの子供が餓死している国もある。"
+ },
+ {
+  "id": 68,
+  "en": "Don’t forget to turn off the air conditioner before you go to bed, or you might come down with something.",
+  "ja": "寝る前に必ずエアコンを消しなさい。さもないと体調を崩すかもしれないよ。"
+ },
+ {
+  "id": 69,
+  "en": "Smiling helps us build good relationships with those around us.",
+  "ja": "笑顔は人間関係の潤滑油だ。"
+ },
+ {
+  "id": 70,
+  "en": "On social media, we can share thoughts and ideas with people all over the world, regardless of age, gender, or nationality.",
+  "ja": "SNSでは、世界中の人々と年齢や性別や国籍の違いを超えて意見の交換ができる。"
+ },
+ {
+  "id": 71,
+  "en": "No matter how much exercise you get, you won’t lose weight unless you count your calories.",
+  "ja": "いくら運動しても、カロリー計算をしていないと減量は無理だよ。"
+ },
+ {
+  "id": 72,
+  "en": "Although you might think that you know a word, there is something new to learn if you look it up in the dictionary.",
+  "ja": "意味を知っているつもりの単語でも、辞書で調べてみると新たな発見があるものだ。"
+ },
+ {
+  "id": 73,
+  "en": "Some Japanese tourists lack common sense and carry large amounts of cash in their back pockets.",
+  "ja": "日本人観光客の中には、非常識にも多額の現金をズボンの後ろのポケットに入れて持ち歩く者がいる。"
+ },
+ {
+  "id": 74,
+  "en": "In order to stay healthy, you should have a balanced diet and get regular exercise.",
+  "ja": "健康を維持する秘訣は、バランスのとれた食事をし定期的に運動することです。"
+ },
+ {
+  "id": 75,
+  "en": "If you live in a developing country for a while, you gain an opportunity to look at Japan from a different point of view.",
+  "ja": "発展途上国でしばらく暮らしてみることは、日本を違った角度から見直す良い機会になる。"
+ },
+ {
+  "id": 76,
+  "en": "It is not until you go abroad that you realize just how many neon lights there are in big Japanese cities.",
+  "ja": "外国に行って初めて、日本の大都市のネオンの多さに気づく。"
+ },
+ {
+  "id": 77,
+  "en": "It is a pity that many Japanese people mistakenly believe that in order to become global citizens, all they need to do is speak English.",
+  "ja": "英語を話しさえすれば国際人になれると勘違いしている日本人が多いのは残念だ。"
+ },
+ {
+  "id": 78,
+  "en": "It is surprising that many Americans do not care how you pronounce English as long as they can understand what you are trying to say.",
+  "ja": "意味が通じる限り、相手の英語の発音のよしあしを気にしないアメリカ人が多いのは驚きです。"
+ },
+ {
+  "id": 79,
+  "en": "The best things we can do to protect the environment are to reduce waste and to use eco-friendly products.",
+  "ja": "環境を守るためにできることと言ったら、ゴミを減らして、できるだけ環境に優しい製品を使うことぐらいだ。"
+ },
+ {
+  "id": 80,
+  "en": "It is said that seven out of ten young Japanese people do not believe in any religion.",
+  "ja": "日本の若者の10人のうち7人は、まったく無宗教だと言われる。"
+ },
+ {
+  "id": 81,
+  "en": "Social greetings vary from country to country. In Japan, bowing is more common than shaking hands.",
+  "ja": "あいさつの仕方は国によりさまざまだが、日本では、握手よりお辞儀のほうがふつうだ。"
+ },
+ {
+  "id": 82,
+  "en": "Kanazawa is located south of the Noto Peninsula, which is famous for its beautiful scenery and delicious seafood.",
+  "ja": "金沢は、美しい景色と海産物で有名な能登半島の南にあります。"
+ },
+ {
+  "id": 83,
+  "en": "Quite a few elderly women look down on their husbands, who cannot do anything by themselves and are overdependent on their wives.",
+  "ja": "年配の女性の中には、1人で何もすることができず妻にしがみついて離れない夫を軽蔑する人も少なくない。"
+ },
+ {
+  "id": 84,
+  "en": "The movie theater is about a twenty-minute walk from here, but it takes only five minutes to get there by subway.",
+  "ja": "その映画館までは徒歩でおよそ20分ですが、地下鉄なら5分で行くことができます。"
+ },
+ {
+  "id": 85,
+  "en": "It cost me ten thousand yen to have this bike repaired.",
+  "ja": "この自転車を修理してもらうのに1万円かかりました。"
+ },
+ {
+  "id": 86,
+  "en": "There’re four people in my family and our apartment is on the fifth floor of this building.",
+  "ja": "うちは4人家族で、このマンションの5階に住んでいます。"
+ },
+ {
+  "id": 87,
+  "en": "The tendency for young people to blindly believe all printed text is nothing new.",
+  "ja": "若者が活字なら何でも鵜呑みにしてしまうという傾向は、今に始まったことではない。"
+ },
+ {
+  "id": 88,
+  "en": "When I was studying in Paris, the president of a certain company once bought me a meal at a fancy restaurant.",
+  "ja": "パリに留学していた頃、ある会社の社長に一度高級レストランでご馳走してもらった経験がある。"
+ },
+ {
+  "id": 89,
+  "en": "Armstrong finally realized his dream of becoming an astronaut, but only by sacrificing many things.",
+  "ja": "多くのものを犠牲にして、アームストロングはついに宇宙飛行士になるという夢を実現した。"
+ },
+ {
+  "id": 90,
+  "en": "If city life is giving you stress and fatigue, it is best to relax in natural surroundings in order to relieve this.",
+  "ja": "都会の生活でたまったストレスや疲れをとるためには、自然の中でのんびりするのが一番です。"
+ },
+ {
+  "id": 91,
+  "en": "In Japan, women often have difficulty returning to their jobs or getting promoted after giving birth and raising their children.",
+  "ja": "日本では、女性は出産・育児の後は復職や昇進において不利になることが多い。"
+ },
+ {
+  "id": 92,
+  "en": "In the US, it is not unusual for parents to drive their children everywhere until they are old enough to get a driver’s license.",
+  "ja": "アメリカでは、自分で運転できる年齢に達するまで、ふつう、子供はどこに行くにも親に車で送ってもらう。"
+ },
+ {
+  "id": 93,
+  "en": "“Excuse me. Could you tell me how to get to the post office?” “Go straight for two blocks, then turn left. You’ll find it on your right.”",
+  "ja": "「すみませんが、郵便局までどう行ったらいいですか？」「2筋目を左です。右にあります。」"
+ },
+ {
+  "id": 94,
+  "en": "“What do you think of our new teacher?” “There is something quite charming about her.”",
+  "ja": "「今度の先生をどう思う？」「どこか魅力的なところがあるよね」"
+ },
+ {
+  "id": 95,
+  "en": "People who do not feel guilty about taking up two seats on a crowded train really make me angry.",
+  "ja": "混雑した電車で、2人分の席を占領して平気な顔をしている人を見ると本当に腹が立つ。"
+ },
+ {
+  "id": 96,
+  "en": "Everyone is born with a talent. The question is whether they are able to find it or not.",
+  "ja": "人は誰でも生まれながらにして何らかの才能を持っているが、問題はそれを見つけられるかどうかだ。"
+ },
+ {
+  "id": 97,
+  "en": "When I was out of the office for lunch, I ran into an old friend from high school.",
+  "ja": "昼ごはんを食べに会社を出たら、高校時代の友達にばったり出会った。"
+ },
+ {
+  "id": 98,
+  "en": "This music is worth listening to several times. I highly recommend it.",
+  "ja": "この音楽は何度も繰り返して聴く価値がある。君もぜひ聴いてみたらいいよ。"
+ },
+ {
+  "id": 99,
+  "en": "Your teeth play an important part in your health. If you want to stay healthy, you must brush your teeth after every meal.",
+  "ja": "歯は健康にとって大切な役割を果たしています。健康でいたければ、毎食後に歯磨きをしなければなりません。"
+ },
+ {
+  "id": 100,
+  "en": "Always remember that as long as you have passion, you can succeed in anything.",
+  "ja": "やる気さえあれば何事においても成功できる、ということを心に留めておきなさい。"
+ }
+]

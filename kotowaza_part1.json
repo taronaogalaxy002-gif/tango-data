@@ -1,0 +1,557 @@
+[
+ {
+  "id": 1,
+  "en": "Time is money.",
+  "ja": "時は金なり"
+ },
+ {
+  "id": 2,
+  "en": "Time flies.",
+  "ja": "光陰矢のごとし"
+ },
+ {
+  "id": 3,
+  "en": "Practice makes perfect.",
+  "ja": "習うより慣れろ"
+ },
+ {
+  "id": 4,
+  "en": "Rome wasn't built in a day.",
+  "ja": "大きなことは一朝一夕にはできない"
+ },
+ {
+  "id": 5,
+  "en": "Slow and steady wins the race.",
+  "ja": "急がば回れ・継続は力なり"
+ },
+ {
+  "id": 6,
+  "en": "Haste makes waste.",
+  "ja": "急いては事を仕損じる"
+ },
+ {
+  "id": 7,
+  "en": "The early bird catches the worm.",
+  "ja": "早起きは三文の徳"
+ },
+ {
+  "id": 8,
+  "en": "Better late than never.",
+  "ja": "遅くともやらないよりはよい"
+ },
+ {
+  "id": 9,
+  "en": "No pain, no gain.",
+  "ja": "苦労なくして利益なし・骨折りなしに成果なし"
+ },
+ {
+  "id": 10,
+  "en": "Where there's a will, there's a way.",
+  "ja": "精神一到何事か成らざらん"
+ },
+ {
+  "id": 11,
+  "en": "Never put off till tomorrow what you can do today.",
+  "ja": "今日できることは今日やれ"
+ },
+ {
+  "id": 12,
+  "en": "Little by little, one goes far.",
+  "ja": "千里の道も一歩から"
+ },
+ {
+  "id": 13,
+  "en": "Strike while the iron is hot.",
+  "ja": "好機を逃すな"
+ },
+ {
+  "id": 14,
+  "en": "Make hay while the sun shines.",
+  "ja": "好機を逃さず行動せよ"
+ },
+ {
+  "id": 15,
+  "en": "It's never too late to learn.",
+  "ja": "六十の手習い"
+ },
+ {
+  "id": 16,
+  "en": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+  "ja": "エジソンの言葉。努力がすべて"
+ },
+ {
+  "id": 17,
+  "en": "When in Rome, do as the Romans do.",
+  "ja": "郷に入っては郷に従え"
+ },
+ {
+  "id": 18,
+  "en": "Birds of a feather flock together.",
+  "ja": "類は友を呼ぶ"
+ },
+ {
+  "id": 19,
+  "en": "A friend in need is a friend indeed.",
+  "ja": "まさかの時の友こそ真の友"
+ },
+ {
+  "id": 20,
+  "en": "Out of sight, out of mind.",
+  "ja": "去る者は日々に疎し"
+ },
+ {
+  "id": 21,
+  "en": "Absence makes the heart grow fonder.",
+  "ja": "会えない時間が愛を育てる"
+ },
+ {
+  "id": 22,
+  "en": "Actions speak louder than words.",
+  "ja": "不言実行・言うは易く行うは難し"
+ },
+ {
+  "id": 23,
+  "en": "Honesty is the best policy.",
+  "ja": "正直は一生の宝"
+ },
+ {
+  "id": 24,
+  "en": "Do unto others as you would have them do unto you.",
+  "ja": "己の欲する所を人に施せ（黄金律）"
+ },
+ {
+  "id": 25,
+  "en": "Two heads are better than one.",
+  "ja": "三人寄れば文殊の知恵"
+ },
+ {
+  "id": 26,
+  "en": "Too many cooks spoil the broth.",
+  "ja": "船頭多くして船山に上る"
+ },
+ {
+  "id": 27,
+  "en": "Blood is thicker than water.",
+  "ja": "血は水よりも濃し"
+ },
+ {
+  "id": 28,
+  "en": "Beauty is in the eye of the beholder.",
+  "ja": "蓼食う虫も好き好き"
+ },
+ {
+  "id": 29,
+  "en": "Don't judge a book by its cover.",
+  "ja": "人は見かけによらぬもの"
+ },
+ {
+  "id": 30,
+  "en": "Silence is golden.",
+  "ja": "沈黙は金、雄弁は銀"
+ },
+ {
+  "id": 31,
+  "en": "Speech is silver, silence is golden.",
+  "ja": "沈黙は金、雄弁は銀"
+ },
+ {
+  "id": 32,
+  "en": "The grass is always greener on the other side.",
+  "ja": "隣の芝生は青く見える"
+ },
+ {
+  "id": 33,
+  "en": "Laughter is the best medicine.",
+  "ja": "笑う門には福来る"
+ },
+ {
+  "id": 34,
+  "en": "Love is blind.",
+  "ja": "あばたもえくぼ"
+ },
+ {
+  "id": 35,
+  "en": "Where there is smoke, there is fire.",
+  "ja": "火のない所に煙は立たぬ"
+ },
+ {
+  "id": 36,
+  "en": "Easy come, easy go.",
+  "ja": "悪銭身につかず"
+ },
+ {
+  "id": 37,
+  "en": "Kill two birds with one stone.",
+  "ja": "一石二鳥"
+ },
+ {
+  "id": 38,
+  "en": "Every man has his price.",
+  "ja": "人は皆どこかで買収できる"
+ },
+ {
+  "id": 39,
+  "en": "Failure teaches success.",
+  "ja": "失敗は成功のもと"
+ },
+ {
+  "id": 40,
+  "en": "Learn from your mistakes.",
+  "ja": "失敗は成功のもと"
+ },
+ {
+  "id": 41,
+  "en": "It's no use crying over spilt milk.",
+  "ja": "覆水盆に返らず"
+ },
+ {
+  "id": 42,
+  "en": "Don't count your chickens before they hatch.",
+  "ja": "取らぬ狸の皮算用"
+ },
+ {
+  "id": 43,
+  "en": "Look before you leap.",
+  "ja": "転ばぬ先の杖"
+ },
+ {
+  "id": 44,
+  "en": "Prevention is better than cure.",
+  "ja": "転ばぬ先の杖"
+ },
+ {
+  "id": 45,
+  "en": "Better safe than sorry.",
+  "ja": "念には念を入れよ"
+ },
+ {
+  "id": 46,
+  "en": "Even Homer sometimes nods.",
+  "ja": "弘法にも筆の誤り・猿も木から落ちる"
+ },
+ {
+  "id": 47,
+  "en": "Every dog has his day.",
+  "ja": "誰にでも運の良い時はある"
+ },
+ {
+  "id": 48,
+  "en": "Every cloud has a silver lining.",
+  "ja": "どんな不幸にも良い面がある"
+ },
+ {
+  "id": 49,
+  "en": "After a storm comes a calm.",
+  "ja": "雨降って地固まる"
+ },
+ {
+  "id": 50,
+  "en": "Pride goes before a fall.",
+  "ja": "おごれる者は久しからず"
+ },
+ {
+  "id": 51,
+  "en": "A rolling stone gathers no moss.",
+  "ja": "転石苔むさず（英：落ち着きがないと成功しない／米：活動的な人は錆びつかない）"
+ },
+ {
+  "id": 52,
+  "en": "Don't put all your eggs in one basket.",
+  "ja": "分散せよ・一点集中はリスク"
+ },
+ {
+  "id": 53,
+  "en": "Curiosity killed the cat.",
+  "ja": "好奇心は身を滅ぼす"
+ },
+ {
+  "id": 54,
+  "en": "Let sleeping dogs lie.",
+  "ja": "触らぬ神に祟りなし"
+ },
+ {
+  "id": 55,
+  "en": "What's done is done.",
+  "ja": "過ぎたことは仕方ない"
+ },
+ {
+  "id": 56,
+  "en": "You reap what you sow.",
+  "ja": "自業自得・因果応報"
+ },
+ {
+  "id": 57,
+  "en": "Necessity is the mother of invention.",
+  "ja": "必要は発明の母"
+ },
+ {
+  "id": 58,
+  "en": "Experience is the best teacher.",
+  "ja": "亀の甲より年の功"
+ },
+ {
+  "id": 59,
+  "en": "Seeing is believing.",
+  "ja": "百聞は一見にしかず"
+ },
+ {
+  "id": 60,
+  "en": "There is no royal road to learning.",
+  "ja": "学問に王道なし"
+ },
+ {
+  "id": 61,
+  "en": "Money talks.",
+  "ja": "地獄の沙汰も金次第"
+ },
+ {
+  "id": 62,
+  "en": "Money doesn't grow on trees.",
+  "ja": "お金は簡単には手に入らない"
+ },
+ {
+  "id": 63,
+  "en": "A penny saved is a penny earned.",
+  "ja": "塵も積もれば山となる"
+ },
+ {
+  "id": 64,
+  "en": "The best things in life are free.",
+  "ja": "本当に大切なものはお金では買えない"
+ },
+ {
+  "id": 65,
+  "en": "Knowledge is power.",
+  "ja": "知識は力なり"
+ },
+ {
+  "id": 66,
+  "en": "An apple a day keeps the doctor away.",
+  "ja": "健康の秘訣は日々の習慣"
+ },
+ {
+  "id": 67,
+  "en": "Health is better than wealth.",
+  "ja": "健康は富に勝る"
+ },
+ {
+  "id": 68,
+  "en": "All that glitters is not gold.",
+  "ja": "見かけ倒し"
+ },
+ {
+  "id": 69,
+  "en": "A bird in the hand is worth two in the bush.",
+  "ja": "明日の百より今日の五十"
+ },
+ {
+  "id": 70,
+  "en": "All roads lead to Rome.",
+  "ja": "すべての道はローマに通ず"
+ },
+ {
+  "id": 71,
+  "en": "The pen is mightier than the sword.",
+  "ja": "ペンは剣より強し"
+ },
+ {
+  "id": 72,
+  "en": "There is no place like home.",
+  "ja": "わが家にまさる所なし"
+ },
+ {
+  "id": 73,
+  "en": "Variety is the spice of life.",
+  "ja": "変化があるから人生は楽しい"
+ },
+ {
+  "id": 74,
+  "en": "You can't have your cake and eat it too.",
+  "ja": "二兎を追う者は一兎をも得ず"
+ },
+ {
+  "id": 75,
+  "en": "Ignorance is bliss.",
+  "ja": "知らぬが仏"
+ },
+ {
+  "id": 76,
+  "en": "Fortune favors the bold.",
+  "ja": "虎穴に入らずんば虎子を得ず"
+ },
+ {
+  "id": 77,
+  "en": "Nothing ventured, nothing gained.",
+  "ja": "虎穴に入らずんば虎子を得ず"
+ },
+ {
+  "id": 78,
+  "en": "When one door closes, another opens.",
+  "ja": "捨てる神あれば拾う神あり"
+ },
+ {
+  "id": 79,
+  "en": "Tomorrow is another day.",
+  "ja": "明日は明日の風が吹く"
+ },
+ {
+  "id": 80,
+  "en": "The apple doesn't fall far from the tree.",
+  "ja": "蛙の子は蛙"
+ },
+ {
+  "id": 81,
+  "en": "Still waters run deep.",
+  "ja": "能ある鷹は爪を隠す"
+ },
+ {
+  "id": 82,
+  "en": "It takes two to tango.",
+  "ja": "けんか両成敗・どちらにも責任がある"
+ },
+ {
+  "id": 83,
+  "en": "Live and learn.",
+  "ja": "日々勉強／生きていればこそ分かることがある"
+ },
+ {
+  "id": 84,
+  "en": "Less is more.",
+  "ja": "無駄を削ぎ落とす美学／シンプルイズベスト"
+ },
+ {
+  "id": 85,
+  "en": "The squeaky wheel gets the grease.",
+  "ja": "自己主張する者が要求を通せる／物は言いよう"
+ },
+ {
+  "id": 86,
+  "en": "When pigs fly.",
+  "ja": "絶対にあり得ない／奇跡でも起きない限り無理"
+ },
+ {
+  "id": 87,
+  "en": "You can lead a horse to water, but you can't make him drink.",
+  "ja": "機会は与えられても、やる気を出させることは本人次第"
+ },
+ {
+  "id": 88,
+  "en": "A drowning man will clutch at a straw.",
+  "ja": "溺れる者は藁をもつかむ"
+ },
+ {
+  "id": 89,
+  "en": "Walls have ears.",
+  "ja": "壁に耳あり"
+ },
+ {
+  "id": 90,
+  "en": "Constant dripping wears away the stone.",
+  "ja": "雨だれ石を穿つ"
+ },
+ {
+  "id": 91,
+  "en": "Fight like cats and dogs.",
+  "ja": "犬猿の仲（激しくけんかする）"
+ },
+ {
+  "id": 92,
+  "en": "Like water off a duck's back.",
+  "ja": "蛙の面に水"
+ },
+ {
+  "id": 93,
+  "en": "Even a worm will turn.",
+  "ja": "窮鼠猫を噛む"
+ },
+ {
+  "id": 94,
+  "en": "Out of the frying pan into the fire.",
+  "ja": "一難去ってまた一難"
+ },
+ {
+  "id": 95,
+  "en": "That's the pot calling the kettle black.",
+  "ja": "目くそ鼻くそを笑う"
+ },
+ {
+  "id": 96,
+  "en": "Fight fire with fire.",
+  "ja": "毒をもって毒を制す"
+ },
+ {
+  "id": 97,
+  "en": "Don't cast pearls before swine.",
+  "ja": "猫に小判／豚に真珠"
+ },
+ {
+  "id": 98,
+  "en": "Speak of the devil.",
+  "ja": "噂をすれば影"
+ },
+ {
+  "id": 99,
+  "en": "When the cat's away, the mice will play.",
+  "ja": "鬼の居ぬ間に洗濯"
+ },
+ {
+  "id": 100,
+  "en": "Clothes make the man.",
+  "ja": "馬子にも衣装"
+ },
+ {
+  "id": 101,
+  "en": "A big fish in a small pond.",
+  "ja": "井の中の蛙"
+ },
+ {
+  "id": 102,
+  "en": "Spare the rod and spoil the child.",
+  "ja": "かわいい子には旅をさせよ"
+ },
+ {
+  "id": 103,
+  "en": "What goes around comes around.",
+  "ja": "情けは人のためならず（因果応報）"
+ },
+ {
+  "id": 104,
+  "en": "Familiarity breeds contempt.",
+  "ja": "親しき仲にも礼儀あり"
+ },
+ {
+  "id": 105,
+  "en": "Don't look a gift horse in the mouth.",
+  "ja": "もらい物にけちをつけるな"
+ },
+ {
+  "id": 106,
+  "en": "There's no such thing as a free lunch.",
+  "ja": "ただより高いものはない"
+ },
+ {
+  "id": 107,
+  "en": "Don't throw the baby out with the bathwater.",
+  "ja": "悪い所と一緒に良い所まで捨てるな"
+ },
+ {
+  "id": 108,
+  "en": "If it ain't broke, don't fix it.",
+  "ja": "うまくいっている物はいじるな"
+ },
+ {
+  "id": 109,
+  "en": "When life gives you lemons, make lemonade.",
+  "ja": "逆境を逆手に取れ"
+ },
+ {
+  "id": 110,
+  "en": "The proof of the pudding is in the eating.",
+  "ja": "論より証拠（試してみればわかる）"
+ },
+ {
+  "id": 111,
+  "en": "You can't make an omelet without breaking eggs.",
+  "ja": "何かを得るには犠牲が要る"
+ }
+]
