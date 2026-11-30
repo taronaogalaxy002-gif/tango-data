@@ -12,7 +12,7 @@
  {
   "id": 3,
   "en": "Practice makes perfect.",
-  "ja": "習うより慣れろ"
+  "ja": "練習を重ねれば上達する（習うより慣れろ）"
  },
  {
   "id": 4,
@@ -22,7 +22,7 @@
  {
   "id": 5,
   "en": "Slow and steady wins the race.",
-  "ja": "急がば回れ・継続は力なり"
+  "ja": "ゆっくり着実に進む者が勝つ（継続は力なり）"
  },
  {
   "id": 6,
@@ -37,12 +37,12 @@
  {
   "id": 8,
   "en": "Better late than never.",
-  "ja": "遅くともやらないよりはよい"
+  "ja": "遅れても、やらないよりはまし"
  },
  {
   "id": 9,
   "en": "No pain, no gain.",
-  "ja": "苦労なくして利益なし・骨折りなしに成果なし"
+  "ja": "苦労なくして得るものなし"
  },
  {
   "id": 10,
@@ -52,7 +52,7 @@
  {
   "id": 11,
   "en": "Never put off till tomorrow what you can do today.",
-  "ja": "今日できることは今日やれ"
+  "ja": "今日できることを明日に延ばすな"
  },
  {
   "id": 12,
@@ -62,12 +62,12 @@
  {
   "id": 13,
   "en": "Strike while the iron is hot.",
-  "ja": "好機を逃すな"
+  "ja": "鉄は熱いうちに打て（好機を逃すな）"
  },
  {
   "id": 14,
   "en": "Make hay while the sun shines.",
-  "ja": "好機を逃さず行動せよ"
+  "ja": "好機があるうちに行動せよ"
  },
  {
   "id": 15,
@@ -77,7 +77,7 @@
  {
   "id": 16,
   "en": "Genius is one percent inspiration and ninety-nine percent perspiration.",
-  "ja": "エジソンの言葉。努力がすべて"
+  "ja": "天才は1%のひらめきと99%の努力（エジソンの言葉）"
  },
  {
   "id": 17,
@@ -102,12 +102,12 @@
  {
   "id": 21,
   "en": "Absence makes the heart grow fonder.",
-  "ja": "会えない時間が愛を育てる"
+  "ja": "会えないでいると、いっそう恋しくなる"
  },
  {
   "id": 22,
   "en": "Actions speak louder than words.",
-  "ja": "不言実行・言うは易く行うは難し"
+  "ja": "言葉より行動が大事（言うは易く行うは難し）"
  },
  {
   "id": 23,
@@ -137,22 +137,22 @@
  {
   "id": 28,
   "en": "Beauty is in the eye of the beholder.",
-  "ja": "蓼食う虫も好き好き"
+  "ja": "美しさは見る人次第（蓼食う虫も好き好き）"
  },
  {
   "id": 29,
   "en": "Don't judge a book by its cover.",
-  "ja": "人は見かけによらぬもの"
+  "ja": "外見で判断するな（人は見かけによらぬもの）"
  },
  {
   "id": 30,
   "en": "Silence is golden.",
-  "ja": "沈黙は金、雄弁は銀"
+  "ja": "沈黙は金（黙っている方がよいこともある）"
  },
  {
   "id": 31,
   "en": "Speech is silver, silence is golden.",
-  "ja": "沈黙は金、雄弁は銀"
+  "ja": "雄弁は銀、沈黙は金"
  },
  {
   "id": 32,
@@ -162,7 +162,7 @@
  {
   "id": 33,
   "en": "Laughter is the best medicine.",
-  "ja": "笑う門には福来る"
+  "ja": "笑いは最良の薬（笑う門には福来たる）"
  },
  {
   "id": 34,
@@ -177,7 +177,7 @@
  {
   "id": 36,
   "en": "Easy come, easy go.",
-  "ja": "悪銭身につかず"
+  "ja": "簡単に得たものは簡単に失う（悪銭身につかず）"
  },
  {
   "id": 37,
@@ -187,7 +187,7 @@
  {
   "id": 38,
   "en": "Every man has his price.",
-  "ja": "人は皆どこかで買収できる"
+  "ja": "誰にでも買収できる値段がある（金で動かない人はいない）"
  },
  {
   "id": 39,
@@ -197,7 +197,7 @@
  {
   "id": 40,
   "en": "Learn from your mistakes.",
-  "ja": "失敗は成功のもと"
+  "ja": "失敗から学べ"
  },
  {
   "id": 41,
@@ -212,17 +212,17 @@
  {
   "id": 43,
   "en": "Look before you leap.",
-  "ja": "転ばぬ先の杖"
+  "ja": "転ばぬ先の杖（行動する前に用心せよ）"
  },
  {
   "id": 44,
   "en": "Prevention is better than cure.",
-  "ja": "転ばぬ先の杖"
+  "ja": "予防は治療に勝る（転ばぬ先の杖）"
  },
  {
   "id": 45,
   "en": "Better safe than sorry.",
-  "ja": "念には念を入れよ"
+  "ja": "用心に越したことはない（備えあれば憂いなし）"
  },
  {
   "id": 46,
@@ -232,17 +232,17 @@
  {
   "id": 47,
   "en": "Every dog has his day.",
-  "ja": "誰にでも運の良い時はある"
+  "ja": "誰にでも一度は良い時がある"
  },
  {
   "id": 48,
   "en": "Every cloud has a silver lining.",
-  "ja": "どんな不幸にも良い面がある"
+  "ja": "どんな不幸の中にも希望はある（雲にも銀の裏地）"
  },
  {
   "id": 49,
   "en": "After a storm comes a calm.",
-  "ja": "雨降って地固まる"
+  "ja": "嵐の後には凪が来る（悪い時はずっと続かない）"
  },
  {
   "id": 50,
@@ -252,12 +252,12 @@
  {
   "id": 51,
   "en": "A rolling stone gathers no moss.",
-  "ja": "転石苔むさず（英：落ち着きがないと成功しない／米：活動的な人は錆びつかない）"
+  "ja": "転がる石に苔は生えぬ（英：落ち着かないと実を結ばない／米：活動的で錆びつかない）"
  },
  {
   "id": 52,
   "en": "Don't put all your eggs in one basket.",
-  "ja": "分散せよ・一点集中はリスク"
+  "ja": "一つのことにすべてを賭けるな（卵を一つの籠に盛るな）"
  },
  {
   "id": 53,
@@ -287,7 +287,7 @@
  {
   "id": 58,
   "en": "Experience is the best teacher.",
-  "ja": "亀の甲より年の功"
+  "ja": "経験は最良の師（亀の甲より年の功）"
  },
  {
   "id": 59,
@@ -307,12 +307,12 @@
  {
   "id": 62,
   "en": "Money doesn't grow on trees.",
-  "ja": "お金は簡単には手に入らない"
+  "ja": "お金は木になるものではない（簡単には手に入らない）"
  },
  {
   "id": 63,
   "en": "A penny saved is a penny earned.",
-  "ja": "塵も積もれば山となる"
+  "ja": "節約した1ペニーは稼いだ1ペニー（塵も積もれば山となる）"
  },
  {
   "id": 64,
@@ -327,7 +327,7 @@
  {
   "id": 66,
   "en": "An apple a day keeps the doctor away.",
-  "ja": "健康の秘訣は日々の習慣"
+  "ja": "1日1個のりんごで医者いらず"
  },
  {
   "id": 67,
@@ -337,7 +337,7 @@
  {
   "id": 68,
   "en": "All that glitters is not gold.",
-  "ja": "見かけ倒し"
+  "ja": "光るものすべてが金ではない（見かけに惑わされるな）"
  },
  {
   "id": 69,
@@ -362,12 +362,12 @@
  {
   "id": 73,
   "en": "Variety is the spice of life.",
-  "ja": "変化があるから人生は楽しい"
+  "ja": "変化は人生の香辛料（多様性が人生を楽しくする）"
  },
  {
   "id": 74,
   "en": "You can't have your cake and eat it too.",
-  "ja": "二兎を追う者は一兎をも得ず"
+  "ja": "両方のおいしい所取りはできない（食べてしまえばケーキは残らない）"
  },
  {
   "id": 75,
@@ -377,7 +377,7 @@
  {
   "id": 76,
   "en": "Fortune favors the bold.",
-  "ja": "虎穴に入らずんば虎子を得ず"
+  "ja": "幸運は勇者に味方する"
  },
  {
   "id": 77,
@@ -407,12 +407,12 @@
  {
   "id": 82,
   "en": "It takes two to tango.",
-  "ja": "けんか両成敗・どちらにも責任がある"
+  "ja": "物事は双方に責任がある（タンゴは二人で踊るもの）"
  },
  {
   "id": 83,
   "en": "Live and learn.",
-  "ja": "日々勉強／生きていればこそ分かることがある"
+  "ja": "生きて学べ（経験から学ぶことは多い）"
  },
  {
   "id": 84,
@@ -422,7 +422,7 @@
  {
   "id": 85,
   "en": "The squeaky wheel gets the grease.",
-  "ja": "自己主張する者が要求を通せる／物は言いよう"
+  "ja": "声を上げる者が得をする（きしむ車輪は油をさしてもらえる）"
  },
  {
   "id": 86,
@@ -432,7 +432,7 @@
  {
   "id": 87,
   "en": "You can lead a horse to water, but you can't make him drink.",
-  "ja": "機会は与えられても、やる気を出させることは本人次第"
+  "ja": "馬を水辺に連れて行けても、水を飲ませることはできない（やる気は本人次第）"
  },
  {
   "id": 88,
@@ -442,7 +442,7 @@
  {
   "id": 89,
   "en": "Walls have ears.",
-  "ja": "壁に耳あり"
+  "ja": "壁に耳あり障子に目あり"
  },
  {
   "id": 90,
@@ -452,12 +452,12 @@
  {
   "id": 91,
   "en": "Fight like cats and dogs.",
-  "ja": "犬猿の仲（激しくけんかする）"
+  "ja": "犬と猫のように激しくけんかする（犬猿の仲）"
  },
  {
   "id": 92,
   "en": "Like water off a duck's back.",
-  "ja": "蛙の面に水"
+  "ja": "何を言っても効き目がない（蛙の面に水）"
  },
  {
   "id": 93,
@@ -502,22 +502,22 @@
  {
   "id": 101,
   "en": "A big fish in a small pond.",
-  "ja": "井の中の蛙"
+  "ja": "小さな池の大きな魚（狭い世界での大物）"
  },
  {
   "id": 102,
   "en": "Spare the rod and spoil the child.",
-  "ja": "かわいい子には旅をさせよ"
+  "ja": "鞭を惜しむと子を駄目にする（厳しくしつけないと甘やかしてしまう）"
  },
  {
   "id": 103,
   "en": "What goes around comes around.",
-  "ja": "情けは人のためならず（因果応報）"
+  "ja": "行いは巡って自分に返ってくる（因果応報）"
  },
  {
   "id": 104,
   "en": "Familiarity breeds contempt.",
-  "ja": "親しき仲にも礼儀あり"
+  "ja": "親しさは軽蔑を生む（近すぎるとありがたみがなくなる）"
  },
  {
   "id": 105,
@@ -542,12 +542,12 @@
  {
   "id": 109,
   "en": "When life gives you lemons, make lemonade.",
-  "ja": "逆境を逆手に取れ"
+  "ja": "レモンをもらったらレモネードを作れ（逆境を逆手に取れ）"
  },
  {
   "id": 110,
   "en": "The proof of the pudding is in the eating.",
-  "ja": "論より証拠（試してみればわかる）"
+  "ja": "論より証拠（試してみれば分かる）"
  },
  {
   "id": 111,
