@@ -1,0 +1,440 @@
+[
+  {
+    "id": 1,
+    "en": "<!DOCTYPE html>",
+    "ja": "文書がHTML5で書かれていることをブラウザに伝える宣言。HTMLファイルの先頭（1行目）に書く。終了タグはない。\n例：\n<!DOCTYPE html>\n<html lang=\"ja\">",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 2,
+    "en": "<html>",
+    "ja": "HTML文書全体を囲む最上位の要素。中に<head>と<body>をこの順で1つずつ入れる。\n例：\n<html lang=\"ja\">\n  <head>...</head>\n  <body>...</body>\n</html>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 3,
+    "en": "lang属性",
+    "ja": "文書や要素の言語を指定する属性。<html>に書くと文書全体の言語になる。日本語は\"ja\"、英語は\"en\"。読み上げや検索エンジンが利用する。\n例：\n<html lang=\"ja\">",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 4,
+    "en": "<head>",
+    "ja": "文書のメタ情報（文字コード、タイトル、CSSの読み込みなど）を入れる要素。ここに書いた内容は原則として画面に表示されない。<html>の中で<body>より前に置く。\n例：\n<head>\n  <meta charset=\"UTF-8\">\n  <title>ページの題名</title>\n</head>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 5,
+    "en": "<body>",
+    "ja": "画面に実際に表示される内容（見出し、文章、画像、リンクなど）を入れる要素。1つの文書に1つだけ置く。\n例：\n<body>\n  <h1>こんにちは</h1>\n  <p>本文です。</p>\n</body>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 6,
+    "en": "<title>",
+    "ja": "ページの題名を表す要素。<head>の中に書き、ブラウザのタブやブックマーク、検索結果の見出しに表示される。\n例：\n<title>私のホームページ</title>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 7,
+    "en": "<meta charset>",
+    "ja": "文書の文字コードを指定する空要素。<head>のなるべく先頭に書く。現在はUTF-8が標準で、文字化けを防ぐ。\n例：\n<meta charset=\"UTF-8\">",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 8,
+    "en": "<meta name=\"viewport\">",
+    "ja": "スマートフォンなどでの表示幅や拡大率を指定する空要素。<head>に書く。width=device-widthで画面幅に合わせ、initial-scale=1で初期の拡大率を1倍にする。レスポンシブ対応の基本。\n例：\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 9,
+    "en": "<link>",
+    "ja": "外部ファイルとの関係を示す空要素。主にCSSファイルの読み込みに使い、<head>の中に書く。rel属性で関係（stylesheet）、href属性でファイルの場所を指定する。\n例：\n<link rel=\"stylesheet\" href=\"style.css\">",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 10,
+    "en": "<script>",
+    "ja": "JavaScriptを書く、または外部のJavaScriptファイルを読み込む要素。src属性でファイルを指定する場合も終了タグ</script>は省略できない。\n例：\n<script src=\"main.js\"></script>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 11,
+    "en": "コメント <!-- -->",
+    "ja": "ブラウザに表示されない注釈。メモや一時的な無効化に使う。<!--で始まり-->で終わる。\n例：\n<!-- ここは見出しエリア -->\n<h1>題名</h1>",
+    "field": "文書の骨組み"
+  },
+  {
+    "id": 12,
+    "en": "<h1>〜<h6>",
+    "ja": "見出しを表す要素。h1が最も上位の見出しで、数字が大きくなるほど下位の見出しになる。文書の階層構造に合わせて順に使い、文字を大きくする目的だけで選ばない。\n例：\n<h1>大見出し</h1>\n<h2>中見出し</h2>\n<h3>小見出し</h3>",
+    "field": "テキスト"
+  },
+  {
+    "id": 13,
+    "en": "<p>",
+    "ja": "段落（paragraph）を表すブロック要素。文章のまとまりごとに使う。ブラウザでは前後に余白が付いて表示される。\n例：\n<p>これは1つ目の段落です。</p>\n<p>これは2つ目の段落です。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 14,
+    "en": "<br>",
+    "ja": "テキストの途中で改行する空要素。住所や詩など、改行自体に意味がある場合に使う。余白を作る目的では使わない。\n例：\n東京都千代田区<br>\n千代田1-1",
+    "field": "テキスト"
+  },
+  {
+    "id": 15,
+    "en": "<hr>",
+    "ja": "話題の区切り（水平線）を表す空要素。場面の転換やセクションの切れ目に使う。\n例：\n<p>前半の話です。</p>\n<hr>\n<p>後半の話です。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 16,
+    "en": "<strong>",
+    "ja": "内容が重要であることを表す要素。ブラウザでは太字で表示されるのが標準。単に見た目を太くしたいだけの場合はCSSを使う。\n例：\n<p>締切は<strong>明日</strong>です。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 17,
+    "en": "<em>",
+    "ja": "言葉を強調（emphasis）する要素。ブラウザでは斜体で表示されるのが標準。読み上げでは抑揚が付くことがある。\n例：\n<p>これは<em>とても</em>大切です。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 18,
+    "en": "<span>",
+    "ja": "テキストの一部を囲む汎用のインライン要素。それ自体に意味はなく、classやidを付けてCSSやJavaScriptで部分的に扱うために使う。\n例：\n<p>価格は<span class=\"price\">1,000円</span>です。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 19,
+    "en": "<div>",
+    "ja": "内容をまとめる汎用のブロック要素。それ自体に意味はなく、レイアウトや装飾のためにグループ化する。意味のあるまとまりには<section>や<article>などを優先する。\n例：\n<div class=\"card\">\n  <h2>題名</h2>\n  <p>説明文です。</p>\n</div>",
+    "field": "テキスト"
+  },
+  {
+    "id": 20,
+    "en": "<blockquote>",
+    "ja": "他の出典からの引用ブロックを表す要素。引用元のURLはcite属性に書ける。\n例：\n<blockquote cite=\"https://example.com/\">\n  <p>引用文です。</p>\n</blockquote>",
+    "field": "テキスト"
+  },
+  {
+    "id": 21,
+    "en": "<pre>",
+    "ja": "整形済みテキストを表す要素。空白や改行がそのまま表示され、等幅フォントになる。コードや図をそのまま見せたいときに使う。\n例：\n<pre>\n  *\n ***\n*****\n</pre>",
+    "field": "テキスト"
+  },
+  {
+    "id": 22,
+    "en": "<code>",
+    "ja": "プログラムのコード片を表すインライン要素。等幅フォントで表示される。複数行のコードは<pre>の中に入れることが多い。\n例：\n<p><code>print()</code>関数を使います。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 23,
+    "en": "<small>",
+    "ja": "著作権表示や注意事項などの細目（小さな注記）を表す要素。ブラウザでは小さめの文字で表示される。\n例：\n<p><small>© 2026 Taro</small></p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 24,
+    "en": "<mark>",
+    "ja": "文脈上注目してほしい部分をハイライトする要素。検索結果で一致した語句の強調などに使う。\n例：\n<p>検索語の<mark>HTML</mark>が見つかりました。</p>",
+    "field": "テキスト"
+  },
+  {
+    "id": 25,
+    "en": "<a>",
+    "ja": "ハイパーリンクを作る要素。href属性でリンク先を指定し、囲んだテキストや画像がクリックできるようになる。\n例：\n<a href=\"https://example.com/\">例のサイトへ</a>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 26,
+    "en": "href属性",
+    "ja": "リンク先のURLやファイルの場所を指定する属性。<a>や<link>に使う。ページ内の場所へは「#id名」、メールは「mailto:」、電話は「tel:」で指定できる。\n例：\n<a href=\"#section1\">第1章へ</a>\n<a href=\"mailto:info@example.com\">メールする</a>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 27,
+    "en": "相対パスと絶対パス",
+    "ja": "ファイルの場所の書き方。絶対パスは「https://」から始まる完全なURLや「/」から始まるルートからの場所。相対パスは現在のファイルからの位置で、「./」は同じフォルダ、「../」は1つ上のフォルダを表す。\n例：\n<a href=\"https://example.com/about.html\">絶対パス</a>\n<img src=\"images/cat.jpg\" alt=\"猫\">\n<img src=\"../cat.jpg\" alt=\"猫\">",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 28,
+    "en": "target=\"_blank\"",
+    "ja": "リンクを新しいタブ（またはウィンドウ）で開く指定。<a>のtarget属性に書く。あわせてrel=\"noopener\"を付ける書き方がよく使われる。\n例：\n<a href=\"https://example.com/\" target=\"_blank\" rel=\"noopener\">新しいタブで開く</a>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 29,
+    "en": "<img>",
+    "ja": "画像を表示する空要素。src属性で画像ファイル、alt属性で代替テキストを指定する。終了タグはない。\n例：\n<img src=\"cat.jpg\" alt=\"眠っている猫\">",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 30,
+    "en": "src属性",
+    "ja": "読み込むファイルの場所（URLやパス）を指定する属性。<img>、<script>、<iframe>、<video>、<audio>などに使う。\n例：\n<img src=\"images/cat.jpg\" alt=\"猫\">",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 31,
+    "en": "alt属性",
+    "ja": "画像の代替テキストを指定する属性。画像が表示できないときや、スクリーンリーダーでの読み上げに使われる。装飾だけの画像ではalt=\"\"と空にする。\n例：\n<img src=\"graph.png\" alt=\"2026年の売上グラフ\">",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 32,
+    "en": "<figure>と<figcaption>",
+    "ja": "図表や写真など自己完結した内容をまとめる要素が<figure>、そのキャプション（説明文）が<figcaption>。キャプションは<figure>の最初か最後に置く。\n例：\n<figure>\n  <img src=\"cat.jpg\" alt=\"猫\">\n  <figcaption>図1：眠っている猫</figcaption>\n</figure>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 33,
+    "en": "<video>",
+    "ja": "動画を埋め込む要素。src属性で動画ファイルを指定し、controls属性を付けると再生ボタンなどの操作部品が表示される。対応していないブラウザ向けの文は中に入れる。\n例：\n<video src=\"movie.mp4\" controls>\n  動画を再生できません。\n</video>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 34,
+    "en": "<audio>",
+    "ja": "音声を埋め込む要素。src属性で音声ファイルを指定し、controls属性を付けると再生ボタンなどの操作部品が表示される。\n例：\n<audio src=\"music.mp3\" controls></audio>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 35,
+    "en": "<iframe>",
+    "ja": "別のWebページをページ内に埋め込む要素。src属性で埋め込むページを指定する。内容を説明するtitle属性を付けるのが望ましい。\n例：\n<iframe src=\"https://example.com/\" title=\"例のページ\"></iframe>",
+    "field": "リンク・画像・メディア"
+  },
+  {
+    "id": 36,
+    "en": "<ul>",
+    "ja": "順序のない箇条書き（unordered list）を表す要素。中に<li>を入れる。ブラウザでは行頭に点（・）が付いて表示される。\n例：\n<ul>\n  <li>りんご</li>\n  <li>みかん</li>\n</ul>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 37,
+    "en": "<ol>",
+    "ja": "順序のある番号付きリスト（ordered list）を表す要素。中に<li>を入れ、1、2、3…と自動で番号が付く。手順など順番に意味がある場合に使う。\n例：\n<ol>\n  <li>水を沸かす</li>\n  <li>お茶を入れる</li>\n</ol>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 38,
+    "en": "<li>",
+    "ja": "リストの項目（list item）を表す要素。<ul>または<ol>の子要素として使う。\n例：\n<ul>\n  <li>項目1</li>\n  <li>項目2</li>\n</ul>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 39,
+    "en": "<table>",
+    "ja": "表（テーブル）を表す要素。中に<tr>（行）を並べ、各行の中に<th>や<td>（セル）を入れる。レイアウト目的では使わず、表形式のデータに使う。\n例：\n<table>\n  <tr><th>名前</th><th>点数</th></tr>\n  <tr><td>太郎</td><td>90</td></tr>\n</table>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 40,
+    "en": "<tr>",
+    "ja": "表の1行（table row）を表す要素。中に<th>や<td>を入れる。\n例：\n<tr>\n  <td>太郎</td>\n  <td>90</td>\n</tr>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 41,
+    "en": "<th>",
+    "ja": "表の見出しセル（table header）を表す要素。太字・中央揃えで表示されるのが標準。scope属性で列（col）か行（row）の見出しかを示せる。\n例：\n<tr>\n  <th scope=\"col\">名前</th>\n  <th scope=\"col\">点数</th>\n</tr>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 42,
+    "en": "<td>",
+    "ja": "表のデータセル（table data）を表す要素。表の通常の内容を入れる。\n例：\n<tr>\n  <td>太郎</td>\n  <td>90</td>\n</tr>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 43,
+    "en": "colspan属性",
+    "ja": "セルを横方向（列方向）に何列分つなげるかを指定する属性。<th>や<td>に書く。\n例：\n<tr>\n  <td colspan=\"2\">2列にまたがるセル</td>\n</tr>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 44,
+    "en": "rowspan属性",
+    "ja": "セルを縦方向（行方向）に何行分つなげるかを指定する属性。<th>や<td>に書く。\n例：\n<tr>\n  <td rowspan=\"2\">2行にまたがるセル</td>\n  <td>A</td>\n</tr>\n<tr>\n  <td>B</td>\n</tr>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 45,
+    "en": "<thead>と<tbody>",
+    "ja": "表の行をグループ化する要素。<thead>は見出し行のまとまり、<tbody>は本体の行のまとまりを表す。<tfoot>は脚注行のまとまり。\n例：\n<table>\n  <thead>\n    <tr><th>名前</th><th>点数</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>太郎</td><td>90</td></tr>\n  </tbody>\n</table>",
+    "field": "リスト・表"
+  },
+  {
+    "id": 46,
+    "en": "<form>",
+    "ja": "入力フォーム全体を囲む要素。action属性に送信先のURL、method属性に送信方法（getまたはpost）を書く。getはURLにデータを付けて送り、postは本文に含めて送る。\n例：\n<form action=\"/search\" method=\"get\">\n  <input type=\"text\" name=\"q\">\n  <button type=\"submit\">検索</button>\n</form>",
+    "field": "フォーム"
+  },
+  {
+    "id": 47,
+    "en": "<input>",
+    "ja": "1行の入力欄や選択部品を作る空要素。type属性で種類が決まる。終了タグはない。\n例：\n<input type=\"text\" name=\"username\">",
+    "field": "フォーム"
+  },
+  {
+    "id": 48,
+    "en": "type属性（input）",
+    "ja": "<input>の種類を指定する属性。主な値は、text（1行テキスト）、password（伏せ字）、email（メールアドレス）、number（数値）、date（日付）、checkbox（複数選択）、radio（単一選択）、submit（送信ボタン）、file（ファイル選択）、hidden（隠しデータ）など。\n例：\n<input type=\"email\" name=\"mail\">\n<input type=\"checkbox\" name=\"agree\" value=\"yes\"> 同意する",
+    "field": "フォーム"
+  },
+  {
+    "id": 49,
+    "en": "<button>",
+    "ja": "クリックできるボタンを表す要素。中にテキストや画像を入れられる。type属性はsubmit（送信、フォーム内での既定）、button（何もしない、JavaScript用）、reset（入力を初期化）のいずれか。\n例：\n<button type=\"submit\">送信する</button>",
+    "field": "フォーム"
+  },
+  {
+    "id": 50,
+    "en": "<label>",
+    "ja": "入力欄のラベル（説明文）を表す要素。for属性に<input>のidを指定して関連付けると、ラベルをクリックしても入力欄にフォーカスが移る。入力欄を<label>で囲む書き方もある。\n例：\n<label for=\"name\">名前</label>\n<input type=\"text\" id=\"name\" name=\"name\">",
+    "field": "フォーム"
+  },
+  {
+    "id": 51,
+    "en": "<select>",
+    "ja": "ドロップダウン式の選択欄を表す要素。中に<option>を並べる。\n例：\n<select name=\"grade\">\n  <option value=\"1\">1年</option>\n  <option value=\"2\">2年</option>\n</select>",
+    "field": "フォーム"
+  },
+  {
+    "id": 52,
+    "en": "<option>",
+    "ja": "<select>の中の選択肢を表す要素。value属性が送信される値で、タグの間のテキストが画面に表示される。最初から選んでおくにはselected属性を付ける。\n例：\n<option value=\"2\" selected>2年</option>",
+    "field": "フォーム"
+  },
+  {
+    "id": 53,
+    "en": "<textarea>",
+    "ja": "複数行のテキスト入力欄を表す要素。rows属性で行数、cols属性で横幅（文字数）の目安を指定する。初期値はvalue属性ではなく、タグの間に書く。\n例：\n<textarea name=\"comment\" rows=\"4\" cols=\"40\"></textarea>",
+    "field": "フォーム"
+  },
+  {
+    "id": 54,
+    "en": "placeholder属性",
+    "ja": "入力欄が空のときに薄く表示される入力例やヒントを指定する属性。入力を始めると消える。<label>の代わりにはならない。\n例：\n<input type=\"text\" name=\"name\" placeholder=\"例：山田太郎\">",
+    "field": "フォーム"
+  },
+  {
+    "id": 55,
+    "en": "name属性",
+    "ja": "フォーム送信時にデータのキー（項目名）になる属性。サーバーには「name=値」の形で送られる。radioボタンでは同じnameを付けたもの同士が1つのグループになり、1つだけ選べる。\n例：\n<input type=\"radio\" name=\"gender\" value=\"male\"> 男性\n<input type=\"radio\" name=\"gender\" value=\"female\"> 女性",
+    "field": "フォーム"
+  },
+  {
+    "id": 56,
+    "en": "value属性",
+    "ja": "入力部品の値を指定する属性。<input>では初期値や、checkbox・radioで選ばれたときに送信される値になる。<option>では送信される値になる。\n例：\n<input type=\"text\" name=\"city\" value=\"横浜\">",
+    "field": "フォーム"
+  },
+  {
+    "id": 57,
+    "en": "required属性",
+    "ja": "入力が必須であることを示す属性。空のまま送信しようとするとブラウザが警告して送信を止める。値を書かず属性名だけ書く。\n例：\n<input type=\"email\" name=\"mail\" required>",
+    "field": "フォーム"
+  },
+  {
+    "id": 58,
+    "en": "<header>",
+    "ja": "ページやセクションの冒頭部分（見出し、ロゴ、ナビゲーションなど）を表す要素。ページ全体のヘッダーだけでなく、<article>や<section>の中でも使える。\n例：\n<header>\n  <h1>サイト名</h1>\n</header>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 59,
+    "en": "<nav>",
+    "ja": "主要なナビゲーションリンクのまとまりを表す要素。サイトのメニューや目次などに使う。すべてのリンク集に付ける必要はない。\n例：\n<nav>\n  <ul>\n    <li><a href=\"index.html\">ホーム</a></li>\n    <li><a href=\"about.html\">紹介</a></li>\n  </ul>\n</nav>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 60,
+    "en": "<main>",
+    "ja": "ページの主要な内容を表す要素。ヘッダー、フッター、サイドバーなど繰り返される部分は含めない。1ページに原則として1つだけ置く。\n例：\n<main>\n  <h1>記事の題名</h1>\n  <p>本文です。</p>\n</main>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 61,
+    "en": "<article>",
+    "ja": "それだけで完結し、切り離して配布・再利用できる内容を表す要素。ブログ記事、ニュース記事、コメントなどに使う。\n例：\n<article>\n  <h2>記事の題名</h2>\n  <p>記事の本文です。</p>\n</article>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 62,
+    "en": "<section>",
+    "ja": "見出しを伴う、テーマごとにまとまったセクションを表す要素。単なる装飾やレイアウトのグループ化には<div>を使う。\n例：\n<section>\n  <h2>お知らせ</h2>\n  <p>内容です。</p>\n</section>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 63,
+    "en": "<aside>",
+    "ja": "本文と間接的に関係する補足内容を表す要素。サイドバー、関連リンク、補足説明などに使う。\n例：\n<aside>\n  <h2>関連記事</h2>\n  <ul><li><a href=\"a.html\">記事A</a></li></ul>\n</aside>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 64,
+    "en": "<footer>",
+    "ja": "ページやセクションの末尾部分（著作権表示、連絡先、関連リンクなど）を表す要素。ページ全体だけでなく、<article>や<section>の中でも使える。\n例：\n<footer>\n  <p><small>© 2026 Taro</small></p>\n</footer>",
+    "field": "セマンティック要素"
+  },
+  {
+    "id": 65,
+    "en": "class属性",
+    "ja": "要素に分類名を付ける属性。同じclassを複数の要素に付けられ、半角スペースで区切って複数指定もできる。主にCSSの装飾やJavaScriptでの取得に使う。\n例：\n<p class=\"note important\">注意書きです。</p>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 66,
+    "en": "id属性",
+    "ja": "要素に固有の識別名を付ける属性。同じ文書内で重複させてはいけない。ページ内リンク（#id名）の飛び先や、<label>のfor属性との対応、CSS・JavaScriptでの取得に使う。\n例：\n<h2 id=\"section1\">第1章</h2>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 67,
+    "en": "style属性",
+    "ja": "要素に直接CSSを書く属性。宣言を「プロパティ: 値;」の形で並べる。管理しにくいため、通常は外部CSSファイルやclassを使う。\n例：\n<p style=\"color: red; font-weight: bold;\">赤い太字です。</p>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 68,
+    "en": "title属性",
+    "ja": "要素に関する補足情報を指定する属性。多くのブラウザではマウスを重ねるとツールチップとして表示される。どの要素にも付けられる。\n例：\n<abbr title=\"HyperText Markup Language\">HTML</abbr>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 69,
+    "en": "data-*属性",
+    "ja": "独自のデータを要素に持たせるための属性。「data-」の後に任意の名前を付ける。JavaScriptから読み取って使うことが多い。\n例：\n<div data-user-id=\"123\">太郎</div>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 70,
+    "en": "文字参照",
+    "ja": "HTMLで特別な意味を持つ文字などを「&名前;」の形で表す書き方。&lt;は「<」、&gt;は「>」、&amp;は「&」、&nbsp;は改行されない空白、&copy;は「©」を表す。\n例：\n<p>&lt;p&gt;は段落を表します。</p>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 71,
+    "en": "入れ子（ネスト）のルール",
+    "ja": "要素の中に要素を入れること。開始タグと終了タグの対応が交差しないよう、内側の要素から先に閉じる。また、<p>の中に<div>などのブロック要素は入れられず、<a>の中に<a>も入れられない。\n例：\n<p>これは<strong>重要な<em>部分</em></strong>です。</p>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 72,
+    "en": "空要素",
+    "ja": "内容を持たず、終了タグを書かない要素。代表例は<br>、<img>、<input>、<meta>、<link>、<hr>。HTMLでは末尾の「/」は不要。\n例：\n<img src=\"cat.jpg\" alt=\"猫\">\n<br>\n<hr>",
+    "field": "属性・その他"
+  },
+  {
+    "id": 73,
+    "en": "ブロック要素とインライン要素",
+    "ja": "ブロック要素（<div>、<p>、<h1>など）は前後で改行され、横幅いっぱいに広がる。インライン要素（<span>、<a>、<strong>など）は文の中で改行されず、内容の幅だけを占める。見た目の振る舞いはCSSのdisplayで変更できる。\n例：\n<p>文の中の<span>一部</span>です。</p>\n<div>ブロックは新しい行から始まります。</div>",
+    "field": "属性・その他"
+  }
+]

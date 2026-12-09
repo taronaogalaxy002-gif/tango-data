@@ -1,0 +1,660 @@
+[
+ {
+  "id": 1,
+  "en": "変数と代入",
+  "ja": "「変数名 = 値」で値を入れる。=は「等しい」ではなく「右の値を左に入れる」という意味で、後から入れ直すと上書きされる。\n例：\nx = 10\nx = x + 5\nprint(x)\n→ 15",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 2,
+  "en": "print()",
+  "ja": "かっこの中身を画面に表示する。文字列は引用符で囲み、カンマで区切るとスペースを空けて並べて表示できる。表示の最後では自動で改行される。\n例：\nname = \"Taro\"\nprint(\"Hello\", name)\nprint(3 + 4)\n→ Hello Taro / 7（2行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 3,
+  "en": "コメント",
+  "ja": "#から行末までは実行されず、メモとして残せる。コードの意図を書いておくと後で読み返しやすい。\n例：\n# 合計を求める\ntotal = 100 + 200  # 行の途中からでも書ける\nprint(total)\n→ 300",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 4,
+  "en": "四則演算（+ - * /）",
+  "ja": "足し算+、引き算-、掛け算*、割り算/。/の結果は割り切れても小数（float）になる点に注意。計算の優先順位は数学と同じで、かっこが最優先。\n例：\nprint(7 + 2, 7 - 2, 7 * 2)\nprint(6 / 3)\nprint((1 + 2) * 3)\n→ 9 5 14 / 2.0 / 9（3行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 5,
+  "en": "整数除算 // と剰余 %",
+  "ja": "//は割り算の商の整数部分（切り捨て方向はマイナス側へ）、%は余り。偶数・奇数の判定や「nで割った余り」でよく使う。負数では符号に注意（-7//2=-4、-7%2=1）。\n例：\nprint(7 // 2, 7 % 2)\nprint(10 % 3)\nprint(-7 // 2, -7 % 2)\n→ 3 1 / 1 / -4 1（3行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 6,
+  "en": "べき乗 **",
+  "ja": "a ** b で「aのb乗」。2 ** 10 は1024。平方根は x ** 0.5 でも求められる。\n例：\nprint(2 ** 10)\nprint(9 ** 0.5)\n→ 1024 / 3.0（2行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 7,
+  "en": "input()で入力",
+  "ja": "キーボードから1行入力を受け取る。受け取った値は数字に見えても必ず文字列なので、計算に使うならint()などで変換する。かっこの中の文字列は入力を促す表示。\n例：\nname = input(\"名前は？\")\nprint(\"こんにちは\", name)\n→ （入力した名前が表示される）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 8,
+  "en": "int()・float()への変換",
+  "ja": "int()は整数、float()は小数に変換する。input()の結果を計算に使うときの定番。int(2.9)は四捨五入ではなく小数部分を切り捨てて2、int(-2.9)は-2になる。\n例：\ns = \"42\"\nn = int(s)\nprint(n + 1)\nprint(float(\"3.5\") * 2)\nprint(int(2.9), int(-2.9))\n→ 43 / 7.0 / 2 -2（3行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 9,
+  "en": "str()への変換",
+  "ja": "数値を文字列に変換する。文字列と数値はそのまま+でつなげないので、つなぐ前にstr()でそろえる（f文字列でも代用できる）。\n例：\nage = 18\nprint(\"年齢は\" + str(age) + \"歳\")\n→ 年齢は18歳",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 10,
+  "en": "真偽値 True / False",
+  "ja": "「正しい／正しくない」を表す値で、先頭は大文字。比較や論理演算の結果はこの真偽値になり、ifやwhileの条件として使われる。\n例：\nprint(3 > 2)\nprint(3 == 2)\n→ True / False（2行で表示）",
+  "level": "kyotsu",
+  "field": "基本"
+ },
+ {
+  "id": 11,
+  "en": "type()で型確認",
+  "ja": "値の型（int・float・str・listなど）を調べる。input()の結果が文字列であることの確認など、型が原因のエラーを探るときに便利。\n例：\nprint(type(42))\nprint(type(3.14))\nprint(type(\"abc\"))\n→ <class 'int'> / <class 'float'> / <class 'str'>（3行で表示）",
+  "level": "advanced",
+  "field": "基本"
+ },
+ {
+  "id": 12,
+  "en": "複合代入演算子（+= など）",
+  "ja": "x += 1 は x = x + 1 の省略形。-=、*=、/=、//=、%=、**= も同じ考え方。合計やカウンタの更新で頻出。\n例：\ntotal = 0\ntotal += 10\ntotal += 5\ntotal *= 2\nprint(total)\n→ 30",
+  "level": "advanced",
+  "field": "基本"
+ },
+ {
+  "id": 13,
+  "en": "import文",
+  "ja": "標準ライブラリなどのモジュールを読み込んで使えるようにする。読み込んだ後は「モジュール名.関数名()」の形で呼ぶ。from モジュール import 名前 と書くと名前だけで呼べる。\n例：\nimport math\nprint(math.sqrt(16))\nfrom math import pi\nprint(pi)\n→ 4.0 / 3.141592653589793（2行で表示）",
+  "level": "advanced",
+  "field": "基本"
+ },
+ {
+  "id": 14,
+  "en": "mathモジュール",
+  "ja": "数学関数集。sqrt()は平方根、floor()は切り下げ（2.9→2、-2.1→-3）、ceil()は切り上げ（2.1→3）、piは円周率、gcd()は最大公約数。\n例：\nimport math\nprint(math.sqrt(2))\nprint(math.floor(2.9), math.ceil(2.1))\nprint(math.gcd(12, 18))\n→ 1.4142135623730951 / 2 3 / 6（3行で表示）",
+  "level": "advanced",
+  "field": "基本"
+ },
+ {
+  "id": 15,
+  "en": "比較演算子",
+  "ja": "==（等しい）、!=（等しくない）、<（より小さい）、<=（以下）、>（より大きい）、>=（以上）。結果はTrue/False。<は境界の値を含まず、<=は含む。この違いが境界ミスの代表例。\n例：\nx = 5\nprint(x < 5, x <= 5)\nprint(x == 5, x != 5)\n→ False True / True False（2行で表示）",
+  "level": "kyotsu",
+  "field": "条件分岐"
+ },
+ {
+  "id": 16,
+  "en": "論理演算 and / or / not",
+  "ja": "andは「両方とも正しい」、orは「少なくとも一方が正しい」、notは「反転」。範囲の条件は 0 <= x < 10 のように連ねて書くこともできる（0以上10未満、10は含まない）。\n例：\nx = 7\nprint(x >= 0 and x < 10)\nprint(0 <= x < 10)\nprint(not (x == 7))\n→ True / True / False（3行で表示）",
+  "level": "kyotsu",
+  "field": "条件分岐"
+ },
+ {
+  "id": 17,
+  "en": "if文",
+  "ja": "条件が正しいときだけ、インデント（字下げ）されたブロックを実行する。条件の後ろの:（コロン）を忘れないこと。\n例：\nscore = 80\nif score >= 60:\n    print(\"合格\")\n→ 合格",
+  "level": "kyotsu",
+  "field": "条件分岐"
+ },
+ {
+  "id": 18,
+  "en": "if-else文",
+  "ja": "条件が正しければif側、そうでなければelse側を実行する。どちらか一方だけが必ず実行される。\n例：\nscore = 45\nif score >= 60:\n    print(\"合格\")\nelse:\n    print(\"不合格\")\n→ 不合格",
+  "level": "kyotsu",
+  "field": "条件分岐"
+ },
+ {
+  "id": 19,
+  "en": "if-elif-else文",
+  "ja": "条件を上から順に調べ、最初に正しくなったブロックだけを実行する。境界の値がどの区分に入るかは、>= と > の書き方で決まるので注意。\n例：\nscore = 90\nif score >= 90:\n    print(\"A\")\nelif score >= 70:\n    print(\"B\")\nelse:\n    print(\"C\")\n→ A",
+  "level": "kyotsu",
+  "field": "条件分岐"
+ },
+ {
+  "id": 20,
+  "en": "in演算子",
+  "ja": "「値 in リスト」で、その値が含まれているかを調べる。文字列に対しては部分文字列の有無、辞書に対してはキーの有無を調べる。not in で否定形。\n例：\nfruits = [\"apple\", \"banana\"]\nprint(\"apple\" in fruits)\nprint(\"grape\" not in fruits)\nprint(\"ell\" in \"hello\")\n→ True / True / True（3行で表示）",
+  "level": "advanced",
+  "field": "条件分岐"
+ },
+ {
+  "id": 21,
+  "en": "is None",
+  "ja": "値が「何もない」を表すNoneかどうかは == ではなく is で調べるのが定石。関数の戻り値がない場合や、辞書のget()で見つからなかった場合にNoneになる。\n例：\nx = None\nprint(x is None)\nprint(x is not None)\n→ True / False（2行で表示）",
+  "level": "advanced",
+  "field": "条件分岐"
+ },
+ {
+  "id": 22,
+  "en": "条件式（三項演算子）",
+  "ja": "「正しいときの値 if 条件 else そうでないときの値」と1行で書ける。短い分岐で値を決めるときに使う。\n例：\nscore = 75\nresult = \"合格\" if score >= 60 else \"不合格\"\nprint(result)\n→ 合格",
+  "level": "advanced",
+  "field": "条件分岐"
+ },
+ {
+  "id": 23,
+  "en": "for文",
+  "ja": "リストやrange()などの要素を1つずつ取り出して繰り返す。取り出した要素は指定した変数に入る。\n例：\nfor fruit in [\"apple\", \"banana\", \"grape\"]:\n    print(fruit)\n→ apple / banana / grape（3行で表示）",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 24,
+  "en": "range(終了)",
+  "ja": "range(n)は0からn-1までの整数を順に作る。終端のnは含まないので、range(5)は0,1,2,3,4の5回繰り返す。「5回繰り返したい」ならrange(5)、「1から5まで」ならrange(1, 6)。\n例：\nfor i in range(5):\n    print(i, end=\" \")\nprint()\nprint(list(range(1, 6)))\n→ 0 1 2 3 4 / [1, 2, 3, 4, 5]（2行で表示）",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 25,
+  "en": "range(開始, 終了, ステップ)",
+  "ja": "range(開始, 終了, ステップ)は開始からステップずつ増え、終了の手前で止まる（終了は含まない）。ステップを負にすると減っていく。range(10, 0, -1)は10から1までで、0は含まない。\n例：\nprint(list(range(2, 10, 3)))\nprint(list(range(10, 0, -1)))\nprint(list(range(0, 10, 2)))\n→ [2, 5, 8] / [10, 9, 8, 7, 6, 5, 4, 3, 2, 1] / [0, 2, 4, 6, 8]（3行で表示）",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 26,
+  "en": "while文",
+  "ja": "条件が正しい間、繰り返し続ける。条件を変える処理を忘れると無限ループになる。回数が決まっていない繰り返しに向く。\n例：\nn = 1\ncount = 0\nwhile n < 100:\n    n = n * 2\n    count += 1\nprint(n, count)\n→ 128 7",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 27,
+  "en": "break",
+  "ja": "繰り返しをその場で打ち切って外に出る。探し物が見つかったらすぐ終わらせる、といった使い方をする。\n例：\nfor i in range(10):\n    if i == 3:\n        break\n    print(i, end=\" \")\nprint()\n→ 0 1 2",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 28,
+  "en": "continue",
+  "ja": "その回の残りの処理を飛ばして、次の繰り返しへ進む。条件に合わないものだけ除外したいときに使う。\n例：\nfor i in range(6):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")\nprint()\n→ 1 3 5",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 29,
+  "en": "二重ループ（ネスト）",
+  "ja": "繰り返しの中に繰り返しを入れる。外側が1回進むごとに内側が全部回るので、合計の回数は掛け算になる（3×3=9回）。表や座標の全組み合わせで使う。\n例：\ncount = 0\nfor i in range(3):\n    for j in range(3):\n        count += 1\nprint(count)\n→ 9",
+  "level": "kyotsu",
+  "field": "繰り返し"
+ },
+ {
+  "id": 30,
+  "en": "enumerate()",
+  "ja": "リストを回しながら、添字（0始まり）と要素を同時に取り出す。range(len(...))と添字で回すより読みやすい。start=1とすると番号を1から始められる。\n例：\nfruits = [\"apple\", \"banana\"]\nfor i, fruit in enumerate(fruits):\n    print(i, fruit)\nfor i, fruit in enumerate(fruits, start=1):\n    print(i, fruit)\n→ 0 apple / 1 banana / 1 apple / 2 banana（4行で表示）",
+  "level": "advanced",
+  "field": "繰り返し"
+ },
+ {
+  "id": 31,
+  "en": "zip()",
+  "ja": "複数のリストを同じ位置同士で組み合わせて同時に回す。長さが違う場合は短い方に合わせて止まる（余りは無視される）点に注意。\n例：\nnames = [\"A\", \"B\", \"C\"]\nscores = [80, 90]\nfor name, score in zip(names, scores):\n    print(name, score)\n→ A 80 / B 90（2行で表示、Cは対応する点数がないので出ない）",
+  "level": "advanced",
+  "field": "繰り返し"
+ },
+ {
+  "id": 32,
+  "en": "リストの作成と添字",
+  "ja": "[ ]の中に値をカンマで並べて作る。添字（インデックス）は0始まりで、最初の要素は[0]、最後は[要素数-1]。[要素数]は範囲外でエラーになる。\n例：\nfruits = [\"apple\", \"banana\", \"grape\"]\nprint(fruits[0], fruits[2])\n→ apple grape",
+  "level": "kyotsu",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 33,
+  "en": "リストの要素の変更",
+  "ja": "リスト[添字] = 新しい値 で、その位置の要素を置き換える。存在しない添字への代入はエラーになる（追加にはappendを使う）。\n例：\nfruits = [\"apple\", \"banana\", \"grape\"]\nfruits[1] = \"melon\"\nprint(fruits)\n→ ['apple', 'melon', 'grape']",
+  "level": "kyotsu",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 34,
+  "en": "リストのappend()",
+  "ja": "リストの末尾に要素を1つ追加する。要素数は1増え、新しい要素の添字は追加前の要素数と等しくなる。\n例：\nnums = [1, 2, 3]\nnums.append(4)\nprint(nums, len(nums))\n→ [1, 2, 3, 4] 4",
+  "level": "kyotsu",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 35,
+  "en": "len()（リストの長さ）",
+  "ja": "要素の個数を返す。添字は0始まりなので、最後の要素の添字はlen()-1。空のリストでは0になる。\n例：\nfruits = [\"apple\", \"banana\", \"grape\"]\nprint(len(fruits))\nprint(fruits[len(fruits) - 1])\n→ 3 / grape（2行で表示）",
+  "level": "kyotsu",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 36,
+  "en": "負の添字",
+  "ja": "添字に負の数を使うと末尾から数える。-1が最後の要素、-2がその1つ前。範囲は-len()からlen()-1までで、それを超えるとエラー。\n例：\nfruits = [\"apple\", \"banana\", \"grape\"]\nprint(fruits[-1], fruits[-3])\n→ grape apple",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 37,
+  "en": "リストのスライス（基本）",
+  "ja": "リスト[開始:終了]で部分を取り出す。終了の位置は含まない（rangeと同じ考え方）。開始を省略すると先頭から、終了を省略すると末尾まで。元のリストは変わらない。\n例：\nnums = [10, 20, 30, 40, 50]\nprint(nums[1:3])\nprint(nums[:2], nums[3:])\n→ [20, 30] / [10, 20] [40, 50]（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 38,
+  "en": "スライス応用（ステップ・逆順）",
+  "ja": "リスト[開始:終了:ステップ]で飛ばしながら取り出す。[::-1]は逆順のコピーを作る定番。[::2]は0番目から1つおき。終了位置を含まないルールはステップ付きでも同じ。\n例：\nnums = [10, 20, 30, 40, 50]\nprint(nums[::2])\nprint(nums[::-1])\n→ [10, 30, 50] / [50, 40, 30, 20, 10]（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 39,
+  "en": "リストの連結と繰り返し",
+  "ja": "+で2つのリストをつないだ新しいリスト、*で繰り返した新しいリストを作る。元のリストは変わらない。*で作った初期化リスト[0] * n は頻出。\n例：\nprint([1, 2] + [3, 4])\nprint([0] * 5)\n→ [1, 2, 3, 4] / [0, 0, 0, 0, 0]（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 40,
+  "en": "リストのpop()・remove()",
+  "ja": "pop()は末尾の要素を取り除いてその値を返し、pop(添字)は指定位置を取り除く。remove(値)は最初に見つかったその値を取り除く（なければエラー）。\n例：\nnums = [10, 20, 30, 20]\nprint(nums.pop())\nnums.remove(20)\nprint(nums)\n→ 20 / [10, 30]（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 41,
+  "en": "sorted()とsort()",
+  "ja": "sorted(リスト)は並べ替えた新しいリストを返し、元のリストは変わらない。リスト.sort()は元のリスト自体を並べ替え、戻り値はNone。reverse=Trueで降順になる。\n例：\nnums = [30, 10, 20]\nprint(sorted(nums))\nprint(nums)\nnums.sort(reverse=True)\nprint(nums)\n→ [10, 20, 30] / [30, 10, 20] / [30, 20, 10]（3行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 42,
+  "en": "sum()・max()・min()",
+  "ja": "リストの合計・最大値・最小値を返す。空のリストにmax()やmin()を使うとエラーになる点に注意。平均は sum() / len() で求める。\n例：\nnums = [10, 30, 20]\nprint(sum(nums), max(nums), min(nums))\nprint(sum(nums) / len(nums))\n→ 60 30 10 / 20.0（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 43,
+  "en": "内包表記",
+  "ja": "[式 for 変数 in リスト]で、変換しながら新しいリストを1行で作る。ifを付けると条件に合うものだけ残せる。for文でappendする書き方の省略形。\n例：\nsquares = [x * x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x % 2 == 0]\nprint(evens)\n→ [0, 1, 4, 9, 16] / [0, 2, 4, 6, 8]（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 44,
+  "en": "辞書の作成と参照",
+  "ja": "{キー: 値}の組でデータを管理する。辞書[キー]で値を取り出すが、存在しないキーを指定するとエラーになる。キーは文字列や数値が使える。\n例：\nscores = {\"math\": 80, \"english\": 90}\nprint(scores[\"math\"])\nprint(len(scores))\n→ 80 / 2（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 45,
+  "en": "辞書の追加・更新とget()",
+  "ja": "辞書[キー] = 値 で、キーがなければ追加、あれば上書き。get(キー)は存在しないキーでもエラーにならずNone（または指定した初期値）を返すので安全。\n例：\nscores = {\"math\": 80}\nscores[\"english\"] = 90\nscores[\"math\"] = 85\nprint(scores)\nprint(scores.get(\"science\"), scores.get(\"science\", 0))\n→ {'math': 85, 'english': 90} / None 0（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 46,
+  "en": "辞書のkeys()・values()・items()",
+  "ja": "keys()はキー一覧、values()は値一覧、items()は(キー, 値)の組一覧。for文でitems()を回すとキーと値を同時に取り出せる。\n例：\nscores = {\"math\": 80, \"english\": 90}\nfor subject, score in scores.items():\n    print(subject, score)\nprint(list(scores.keys()))\n→ math 80 / english 90 / ['math', 'english']（3行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 47,
+  "en": "タプル",
+  "ja": "( )で作る、後から要素を変更できないリストのようなもの。座標や、関数の戻り値を複数まとめる用途で使う。要素が1つだけのときは (値,) とカンマが必要。\n例：\npoint = (3, 5)\nprint(point[0], point[1])\nx, y = point\nprint(x + y)\n→ 3 5 / 8（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 48,
+  "en": "集合 set",
+  "ja": "{ }で作る、重複のない値の集まり。set(リスト)で重複を取り除ける。順序は保証されないので、並びに意味があるデータには使わない。inでの存在確認が速い。\n例：\nnums = [1, 2, 2, 3, 3, 3]\nunique = set(nums)\nprint(len(unique))\nprint(2 in unique, 5 in unique)\n→ 3 / True False（2行で表示）",
+  "level": "advanced",
+  "field": "リスト・辞書"
+ },
+ {
+  "id": 49,
+  "en": "関数の定義 def",
+  "ja": "def 関数名(): で処理に名前を付け、関数名()で何度でも呼び出せる。定義しただけでは実行されず、呼び出したときに中の処理が動く。\n例：\ndef greet():\n    print(\"Hello\")\n\ngreet()\ngreet()\n→ Hello / Hello（2行で表示）",
+  "level": "kyotsu",
+  "field": "関数"
+ },
+ {
+  "id": 50,
+  "en": "引数",
+  "ja": "関数に渡す値。def側のかっこに受け取る変数名を書き、呼び出すときに値を渡す。引数の個数が合わないとエラーになる。\n例：\ndef greet(name):\n    print(\"Hello\", name)\n\ngreet(\"Taro\")\ngreet(\"Hanako\")\n→ Hello Taro / Hello Hanako（2行で表示）",
+  "level": "kyotsu",
+  "field": "関数"
+ },
+ {
+  "id": 51,
+  "en": "戻り値 return",
+  "ja": "returnで関数の結果を呼び出し元へ返す。returnが実行された時点で関数は終了する。returnがない関数の戻り値はNone。\n例：\ndef add(a, b):\n    return a + b\n\nresult = add(3, 5)\nprint(result)\n→ 8",
+  "level": "kyotsu",
+  "field": "関数"
+ },
+ {
+  "id": 52,
+  "en": "デフォルト引数",
+  "ja": "引数に初期値を設定しておくと、呼び出し時に省略できる。省略しなかった場合は渡した値が使われる。\n例：\ndef greet(name=\"Guest\"):\n    print(\"Hello\", name)\n\ngreet()\ngreet(\"Taro\")\n→ Hello Guest / Hello Taro（2行で表示）",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 53,
+  "en": "キーワード引数",
+  "ja": "呼び出し時に「引数名=値」と書くと、順番を気にせず指定できる。print()のend=やsorted()のreverse=もこの仕組み。\n例：\ndef show(name, score):\n    print(name, score)\n\nshow(score=90, name=\"Taro\")\n→ Taro 90",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 54,
+  "en": "可変長引数 *args",
+  "ja": "引数名の前に*を付けると、任意の個数の引数をタプルとしてまとめて受け取れる。sum()のように個数が決まらない関数を作るときに使う。\n例：\ndef total(*args):\n    return sum(args)\n\nprint(total(1, 2, 3))\nprint(total(10, 20))\n→ 6 / 30（2行で表示）",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 55,
+  "en": "abs()",
+  "ja": "絶対値を返す。abs(-5)は5。2つの値の差の大きさを求めるときに abs(a - b) の形でよく使う。\n例：\nprint(abs(-5), abs(5), abs(0))\nprint(abs(3 - 10))\n→ 5 5 0 / 7（2行で表示）",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 56,
+  "en": "round()",
+  "ja": "丸め（四捨五入に近いが完全には同じでない）。round(値, 桁数)で小数第何位まで残すか指定できる。ちょうど半分のときは偶数側に寄せる「銀行丸め」で、round(2.5)=2、round(3.5)=4になる。\n例：\nprint(round(2.5), round(3.5))\nprint(round(3.14159, 2))\nprint(round(123.456, 1))\n→ 2 4 / 3.14 / 123.5（3行で表示）",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 57,
+  "en": "lambda（ラムダ式）",
+  "ja": "名前のない小さな関数を1行で作る。sorted()のkey=など、関数をその場で渡すときに使う。\n例：\ndouble = lambda x: x * 2\nprint(double(5))\nwords = [\"banana\", \"kiwi\", \"apple\"]\nprint(sorted(words, key=lambda w: len(w)))\n→ 10 / ['kiwi', 'apple', 'banana']（2行で表示）",
+  "level": "advanced",
+  "field": "関数"
+ },
+ {
+  "id": 58,
+  "en": "文字列の添字",
+  "ja": "文字列にも添字が使え、0始まりで1文字を取り出せる。最後の文字は[len()-1]、または[-1]。ただし文字列の文字は後から書き換えられない。\n例：\ns = \"Python\"\nprint(s[0], s[5], s[-1])\n→ P n n",
+  "level": "kyotsu",
+  "field": "文字列"
+ },
+ {
+  "id": 59,
+  "en": "文字列の連結と繰り返し",
+  "ja": "+で文字列同士をつなぎ、*で繰り返す。数値とはそのままつなげないので、str()で変換するかf文字列を使う。\n例：\nprint(\"Py\" + \"thon\")\nprint(\"ab\" * 3)\n→ Python / ababab（2行で表示）",
+  "level": "kyotsu",
+  "field": "文字列"
+ },
+ {
+  "id": 60,
+  "en": "len()（文字列の長さ）",
+  "ja": "文字の個数を返す。空文字列では0。添字の範囲は0からlen()-1まで。\n例：\ns = \"Python\"\nprint(len(s))\nprint(len(\"\"))\n→ 6 / 0（2行で表示）",
+  "level": "kyotsu",
+  "field": "文字列"
+ },
+ {
+  "id": 61,
+  "en": "f文字列",
+  "ja": "文字列の前にfを付け、{ }の中に変数や式を書くと値が埋め込まれる。数値もそのまま入れられる。{値:.2f}で小数第2位まで、などの書式指定もできる。\n例：\nname = \"Taro\"\nscore = 87.456\nprint(f\"{name}の点数は{score:.1f}点\")\nprint(f\"合計は{10 + 20}\")\n→ Taroの点数は87.5点 / 合計は30（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 62,
+  "en": "format()",
+  "ja": "文字列の中の{ }を、後ろに渡した値で置き換える。f文字列が主流だが、既存コードでよく見かける。{:.2f}などの書式指定はf文字列と共通。\n例：\nprint(\"{}の点数は{}点\".format(\"Taro\", 90))\nprint(\"{:.2f}\".format(3.14159))\n→ Taroの点数は90点 / 3.14（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 63,
+  "en": "split()",
+  "ja": "文字列を区切り文字で分けてリストにする。引数を省略すると空白で分け、連続する空白や前後の空白は無視される。入力を空白区切りで受け取る定番。\n例：\nprint(\"apple,banana,grape\".split(\",\"))\nprint(\"10 20 30\".split())\n→ ['apple', 'banana', 'grape'] / ['10', '20', '30']（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 64,
+  "en": "join()",
+  "ja": "「区切り文字.join(リスト)」で、文字列のリストを1つの文字列につなぐ。split()の逆の操作。リストの中身が数値だとエラーになるので、先にstr()でそろえる。\n例：\nwords = [\"apple\", \"banana\", \"grape\"]\nprint(\",\".join(words))\nprint(\"-\".join([\"2026\", \"12\", \"10\"]))\n→ apple,banana,grape / 2026-12-10（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 65,
+  "en": "strip()",
+  "ja": "文字列の前後にある空白や改行を取り除く。途中の空白は消えない。入力やファイルから読んだ行の整形で使う。\n例：\ns = \"  hello  \"\nprint(\"[\" + s.strip() + \"]\")\n→ [hello]",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 66,
+  "en": "replace()",
+  "ja": "文字列.replace(古い, 新しい)で、一致する部分をすべて置き換えた新しい文字列を返す。元の文字列は変わらない。\n例：\ns = \"banana\"\nprint(s.replace(\"a\", \"o\"))\nprint(s)\n→ bonono / banana（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 67,
+  "en": "find()",
+  "ja": "部分文字列が最初に現れる位置（0始まりの添字）を返す。見つからないときは-1を返す点が境界の注意点。存在確認だけなら in の方が読みやすい。\n例：\ns = \"hello\"\nprint(s.find(\"ll\"))\nprint(s.find(\"z\"))\n→ 2 / -1（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 68,
+  "en": "upper()・lower()",
+  "ja": "upper()はすべて大文字、lower()はすべて小文字にした新しい文字列を返す。大文字・小文字を区別せずに比較したいときは、両方をlower()してから比べる。\n例：\nprint(\"Python\".upper())\nprint(\"Python\".lower())\n→ PYTHON / python（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 69,
+  "en": "startswith()・endswith()",
+  "ja": "文字列が指定した文字列で始まるか・終わるかをTrue/Falseで返す。ファイル名の拡張子チェックなどで使う。\n例：\nname = \"report.pdf\"\nprint(name.startswith(\"report\"))\nprint(name.endswith(\".pdf\"))\n→ True / True（2行で表示）",
+  "level": "advanced",
+  "field": "文字列"
+ },
+ {
+  "id": 70,
+  "en": "random.randint()",
+  "ja": "randint(a, b)はa以上b以下の整数をランダムに返す。両端のaもbも含むのが最重要ポイント。サイコロならrandint(1, 6)で、1も6も出る。使う前にimport randomが必要。\n例：\nimport random\ndice = random.randint(1, 6)\nprint(dice)\n→ 1以上6以下の整数のどれか（1と6も含む。実行ごとに変わる）",
+  "level": "kyotsu",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 71,
+  "en": "random.randrange()",
+  "ja": "randrange(a, b)はa以上b未満の整数を返す。終端のbは含まない（rangeと同じ考え方）。randrange(1, 7)で1〜6、randrange(6)で0〜5。randintとの違いは終端を含むかどうか。\n例：\nimport random\nprint(random.randrange(1, 7))\nprint(random.randrange(0, 10, 2))\n→ 1以上6以下の整数のどれか / 0,2,4,6,8のどれか（実行ごとに変わる）",
+  "level": "kyotsu",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 72,
+  "en": "random.choice()",
+  "ja": "リスト（や文字列）から要素を1つランダムに選ぶ。添字は0からlen()-1の範囲で選ばれるので、範囲外になることはない。\n例：\nimport random\nfruits = [\"apple\", \"banana\", \"grape\"]\nprint(random.choice(fruits))\n→ apple / banana / grape のどれか（実行ごとに変わる）",
+  "level": "kyotsu",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 73,
+  "en": "random.random()",
+  "ja": "0以上1未満の小数を返す。0は出ることがあるが、1は決して出ない。確率の判定（例：30%の確率なら random.random() < 0.3）や、範囲を広げる計算の元に使う。\n例：\nimport random\nprint(random.random())\n→ 0以上1未満の小数のどれか（1は出ない。実行ごとに変わる）",
+  "level": "advanced",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 74,
+  "en": "random.shuffle()",
+  "ja": "リストの要素の並びをその場でランダムに混ぜる。元のリスト自体が書き換わり、戻り値はNone。トランプを切るような用途。\n例：\nimport random\ncards = [1, 2, 3, 4, 5]\nrandom.shuffle(cards)\nprint(cards)\n→ 1〜5がランダムな順に並んだリスト（実行ごとに変わる）",
+  "level": "advanced",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 75,
+  "en": "random.sample()",
+  "ja": "リストから重複なしで指定した個数をランダムに選ぶ。選ぶ個数が要素数を超えるとエラー。重複を許して複数回選ぶならchoice()を繰り返す。\n例：\nimport random\nprint(random.sample([1, 2, 3, 4, 5], 3))\n→ 1〜5から重複なしで選んだ3個のリスト（実行ごとに変わる）",
+  "level": "advanced",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 76,
+  "en": "random.seed()",
+  "ja": "乱数の種（シード）を固定すると、その後の乱数の並びが毎回同じになる。テストや再現実験で使う。seedを指定しなければ実行ごとに違う結果になる。\n例：\nimport random\nrandom.seed(0)\nprint(random.randint(1, 6))\n→ 4（seed(0)なら毎回同じ）",
+  "level": "advanced",
+  "field": "乱数（random）"
+ },
+ {
+  "id": 77,
+  "en": "合計を求める（累積変数）",
+  "ja": "合計用の変数を0で初期化し、for文で1つずつ足し込む定番パターン。初期値を0にするのがポイント（掛け算の積なら1で初期化）。\n例：\nnums = [10, 20, 30]\ntotal = 0\nfor n in nums:\n    total += n\nprint(total)\n→ 60",
+  "level": "kyotsu",
+  "field": "応用"
+ },
+ {
+  "id": 78,
+  "en": "条件に合う個数を数える",
+  "ja": "カウンタを0で初期化し、条件に合ったときだけ1増やす。境界の条件（>=か>か）で数え方が変わるので、問題文の「以上／より大きい」を正確に読む。\n例：\nscores = [45, 60, 75, 59, 90]\ncount = 0\nfor s in scores:\n    if s >= 60:\n        count += 1\nprint(count)\n→ 3（60点ちょうども含む）",
+  "level": "kyotsu",
+  "field": "応用"
+ },
+ {
+  "id": 79,
+  "en": "最大値を探すループ",
+  "ja": "最初の要素を仮の最大値として、残りと比べて大きいものがあれば更新する。初期値を0にすると、全要素が負のときに間違うので注意。\n例：\nnums = [10, 30, 20, 25]\nmax_value = nums[0]\nfor n in nums:\n    if n > max_value:\n        max_value = n\nprint(max_value)\n→ 30",
+  "level": "kyotsu",
+  "field": "応用"
+ },
+ {
+  "id": 80,
+  "en": "ファイルの読み込み（with open）",
+  "ja": "with open(ファイル名, encoding='utf-8') as f: でファイルを開き、ブロックを抜けると自動で閉じられる。read()は全体を1つの文字列で、1行ずつならfor文で回す（行末の改行はstrip()で除く）。\n例：\nwith open(\"memo.txt\", encoding=\"utf-8\") as f:\n    text = f.read()\nprint(text)\n→ （memo.txtの中身が表示される）",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 81,
+  "en": "ファイルの書き込み（with open）",
+  "ja": "モードに'w'を指定すると書き込み用に開く。既存ファイルは中身が消えて上書きされる点に注意。追記したいときは'a'を使う。改行は自分で'\\n'を付ける。\n例：\nwith open(\"memo.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"hello\\n\")\n    f.write(\"world\\n\")\n→ （memo.txtに2行書き込まれる）",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 82,
+  "en": "例外処理 try / except",
+  "ja": "エラーが起きるかもしれない処理をtryに書き、起きた場合の処理をexceptに書く。数値変換の失敗（ValueError）や、0での割り算（ZeroDivisionError）などで使う。\n例：\ns = \"abc\"\ntry:\n    n = int(s)\n    print(n)\nexcept ValueError:\n    print(\"数値に変換できません\")\n→ 数値に変換できません",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 83,
+  "en": "クラス基礎（class・__init__）",
+  "ja": "classでデータと処理をまとめた設計図を作る。__init__はインスタンスを作ったときに自動で呼ばれ、self.名前 の形でデータを保持する。\n例：\nclass Student:\n    def __init__(self, name, score):\n        self.name = name\n        self.score = score\n\ns = Student(\"Taro\", 90)\nprint(s.name, s.score)\n→ Taro 90",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 84,
+  "en": "インスタンスとメソッド",
+  "ja": "クラスの中に定義した関数をメソッドと呼び、インスタンス.メソッド名()で呼ぶ。第1引数のselfにはインスタンス自身が自動で渡る。\n例：\nclass Student:\n    def __init__(self, name, score):\n        self.name = name\n        self.score = score\n\n    def is_pass(self):\n        return self.score >= 60\n\ns = Student(\"Taro\", 90)\nprint(s.is_pass())\n→ True",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 85,
+  "en": "再帰関数",
+  "ja": "関数が自分自身を呼び出す書き方。必ず「これ以上呼ばない条件（基底ケース）」を用意し、呼び出すたびに問題を小さくしていく。階乗やフィボナッチ数列で有名。\n例：\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(5))\n→ 120",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 86,
+  "en": "sorted()のkey引数",
+  "ja": "key=に関数を渡すと、その関数の結果で並べ替える。文字列を長さ順、タプルを2番目の要素順、などができる。reverse=Trueと組み合わせも可能。\n例：\nwords = [\"banana\", \"kiwi\", \"apple\"]\nprint(sorted(words, key=len))\npairs = [(\"A\", 80), (\"B\", 95), (\"C\", 70)]\nprint(sorted(pairs, key=lambda p: p[1], reverse=True))\n→ ['kiwi', 'apple', 'banana'] / [('B', 95), ('A', 80), ('C', 70)]（2行で表示）",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 87,
+  "en": "collections.Counter",
+  "ja": "要素の出現回数を数えて辞書のような形で返す。文字や単語の頻度集計の定番。most_common(n)で多い順に取り出せる。\n例：\nfrom collections import Counter\ncounts = Counter(\"banana\")\nprint(counts[\"a\"], counts[\"n\"])\nprint(counts.most_common(1))\n→ 3 2 / [('a', 3)]（2行で表示）",
+  "level": "advanced",
+  "field": "応用"
+ },
+ {
+  "id": 88,
+  "en": "randintとrandrangeの違い",
+  "ja": "randint(a, b)はa以上b以下で、両端を含む。randrange(a, b)はa以上b未満で、終端のbを含まない（rangeと同じ）。1〜6ならrandint(1, 6)かrandrange(1, 7)。ここを取り違えるのが境界ミスの代表。\n例：\nimport random\nprint(random.randint(1, 6))\nprint(random.randrange(1, 7))\n→ どちらも1以上6以下の整数のどれか（実行ごとに変わる）",
+  "level": "kyotsu",
+  "field": "境界・注意"
+ },
+ {
+  "id": 89,
+  "en": "rangeとスライスは終端を含まない",
+  "ja": "range(開始, 終了)もリスト[開始:終了]も、終了の値は含まない。range(0, 3)は0,1,2で3個、リスト[0:3]は添字0,1,2の3個。「個数=終了-開始」と数えると間違えにくい。\n例：\nnums = [10, 20, 30, 40]\nprint(list(range(0, 3)))\nprint(nums[0:3])\nprint(len(nums[0:3]))\n→ [0, 1, 2] / [10, 20, 30] / 3（3行で表示）",
+  "level": "kyotsu",
+  "field": "境界・注意"
+ },
+ {
+  "id": 90,
+  "en": "添字の境界まとめ",
+  "ja": "添字は0始まり。要素数がnなら使える添字は0からn-1までで、nは範囲外。負の添字は-1が最後、-nが最初。最後の要素はリスト[-1]かリスト[len()-1]で取る。\n例：\nfruits = [\"apple\", \"banana\", \"grape\"]\nprint(fruits[0], fruits[2], fruits[-1], fruits[-3])\n→ apple grape grape apple",
+  "level": "kyotsu",
+  "field": "境界・注意"
+ },
+ {
+  "id": 91,
+  "en": "round()とint()の違い",
+  "ja": "int()は小数部分を切り捨てる（int(2.9)=2、int(-2.9)=-2）。round()は丸めで、ちょうど半分のときは偶数側に寄せる銀行丸め（round(2.5)=2、round(3.5)=4、round(-2.5)=-2）。四捨五入とは半分の扱いが違う。\n例：\nprint(int(2.9), int(-2.9))\nprint(round(2.5), round(3.5), round(-2.5))\n→ 2 -2 / 2 4 -2（2行で表示）",
+  "level": "advanced",
+  "field": "境界・注意"
+ },
+ {
+  "id": 92,
+  "en": "負数の // と %",
+  "ja": "//は「マイナス方向への切り捨て」なので、-7 // 2 は-3ではなく-4。%の結果の符号は割る数（右側）に合わせるので、-7 % 2 は1、7 % -2 は-1。a == (a // b) * b + a % b が常に成り立つ。\n例：\nprint(-7 // 2, -7 % 2)\nprint(7 // -2, 7 % -2)\n→ -4 1 / -4 -1（2行で表示）",
+  "level": "advanced",
+  "field": "境界・注意"
+ },
+ {
+  "id": 93,
+  "en": "浮動小数点数の誤差",
+  "ja": "小数は2進数で正確に表せないことがあり、0.1 + 0.2 は0.3ちょうどにならない。そのため小数の等しさを==で直接比べるのは危険で、abs(a - b) < 0.000001 のように差が十分小さいかで判定する。\n例：\nprint(0.1 + 0.2)\nprint(0.1 + 0.2 == 0.3)\nprint(abs((0.1 + 0.2) - 0.3) < 0.000001)\n→ 0.30000000000000004 / False / True（3行で表示）",
+  "level": "advanced",
+  "field": "境界・注意"
+ },
+ {
+  "id": 94,
+  "en": "リストの代入は参照（コピーとの違い）",
+  "ja": "b = a と代入してもリストはコピーされず、同じリストを指すだけなので、bを変更するとaも変わる。独立したコピーが欲しいときは a.copy() や a[:] を使う。\n例：\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)\nc = a.copy()\nc.append(5)\nprint(a, c)\n→ [1, 2, 3, 4] / [1, 2, 3, 4] [1, 2, 3, 4, 5]（2行で表示）",
+  "level": "advanced",
+  "field": "境界・注意"
+ }
+]
