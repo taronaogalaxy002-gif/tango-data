@@ -1,0 +1,638 @@
+[
+  {
+    "id": 1,
+    "en": "\\documentclass[オプション]{クラス}",
+    "ja": "文書の種類（クラス）を宣言する。ファイルの最初に書く。article=論文・レポート、report=報告書、book=書籍、jsarticle等=日本語用。オプション例: 11pt（文字サイズ）、a4paper（用紙）、twocolumn（2段組）。\n例：\\documentclass[11pt,a4paper]{article}\n→ A4・11ptの論文形式になる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 2,
+    "en": "\\usepackage{パッケージ名}",
+    "ja": "追加機能のパッケージを読み込む。プリアンブル（\\begin{document}より前）に書く。amsmath=数式強化、graphicx=画像、hyperref=リンク、xcolor=色。\n例：\\usepackage{amsmath,graphicx}\n→ 数式環境と画像挿入が使えるようになる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 3,
+    "en": "\\begin{document} 〜 \\end{document}",
+    "ja": "本文の範囲。本文はこの中だけに書く。これより前（プリアンブル）は設定専用で、本文を書くとエラーになる。\n例：\\begin{document}\n本文をここに書く。\n\\end{document}\n→ 「本文をここに書く。」と出力される",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 4,
+    "en": "\\section{見出し}",
+    "ja": "節の見出し。番号が自動で付く。下位は\\subsection、\\subsubsection。番号を付けたくないときは\\section*{見出し}。\n例：\\section{はじめに}\n→ 「1 はじめに」と大きな見出しになる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 5,
+    "en": "\\chapter{見出し}",
+    "ja": "章の見出し。book・reportクラスで使える（articleでは使えない）。節（\\section）の上位。\n例：\\chapter{序論}\n→ 「第1章 序論」のような章見出しになる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 6,
+    "en": "\\title{} \\author{} \\date{} \\maketitle",
+    "ja": "題名・著者・日付をプリアンブルで設定し、本文冒頭の\\maketitleでまとめて出力する。\\date{}を空にすると日付なし、\\date{\\today}で今日の日付。\n例：\\title{レポート}\n\\author{なおたろー}\n\\date{\\today}\n\\maketitle\n→ 題名・著者・日付が中央に並ぶ",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 7,
+    "en": "\\footnote{注釈}",
+    "ja": "脚注を付ける。書いた位置に番号が付き、注釈はページ下部に出る。\n例：LaTeX\\footnote{文書作成システム}を使う\n→ LaTeX¹ と表示され、ページ下に注釈が出る",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 8,
+    "en": "\\input{ファイル} / \\include{ファイル}",
+    "ja": "別ファイルを読み込む。\\inputはその場に展開、\\includeは前後で改ページして章単位の分割向き（プリアンブルでは使えない）。拡張子.texは省略可。\n例：\\input{chapter1}\n→ chapter1.texの内容がその位置に入る",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 9,
+    "en": "\\pagestyle{形式}",
+    "ja": "ページ番号やヘッダの形式。plain=下中央に番号、empty=番号なし、headings=見出しと番号を上部に。1ページだけ変えるなら\\thispagestyle。\n例：\\pagestyle{empty}\n→ ページ番号が表示されなくなる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 10,
+    "en": "\\verb|文字列| / verbatim環境",
+    "ja": "そのまま表示する。コマンドとして解釈されず、等幅フォントで出る。\\verbは区切り文字（|など）で挟む短い用、複数行はverbatim環境。\n例：\\verb|\\frac{1}{2}|\n→ \\frac{1}{2} とそのまま表示される",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 11,
+    "en": "\\href{URL}{表示文字} / \\url{URL}",
+    "ja": "リンクを張る（hyperrefパッケージが必要）。\\urlはURL自体を表示し、特殊文字もそのまま書ける。\n例：\\href{https://example.com}{公式サイト}\n→ 「公式サイト」がクリックできるリンクになる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 12,
+    "en": "\\appendix",
+    "ja": "以降の章・節番号を付録形式（A、B…）に切り替える。引数はない。\n例：\\appendix\n\\section{証明の詳細}\n→ 「A 証明の詳細」と付録の見出しになる",
+    "field": "基本・文書構造"
+  },
+  {
+    "id": 13,
+    "en": "\\textbf{文字列}",
+    "ja": "太字にする。数式中では使わず、数式の太字は\\mathbfや\\boldsymbolを使う。\n例：\\textbf{重要}\n→ 重要（太字）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 14,
+    "en": "\\textit{文字列} / \\emph{文字列}",
+    "ja": "\\textitはイタリック体、\\emphは強調（通常はイタリック、イタリック中では直立に戻る）。意味的には\\emphが推奨。\n例：\\emph{emphasis}\n→ emphasis（斜体）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 15,
+    "en": "\\underline{文字列}",
+    "ja": "下線を引く。数式中でも使えるが、数式の下線は\\underline{式}の形。長い文章への下線は行分割できない点に注意。\n例：\\underline{下線}\n→ 下線（下に線付き）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 16,
+    "en": "\\texttt{文字列}",
+    "ja": "等幅（タイプライタ）フォントにする。コードやファイル名の表示に使う。\n例：\\texttt{main.py}\n→ main.py（等幅）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 17,
+    "en": "\\large \\small などのサイズ変更",
+    "ja": "文字サイズを切り替える宣言。小さい順に\\tiny、\\scriptsize、\\footnotesize、\\small、\\normalsize、\\large、\\Large、\\LARGE、\\huge、\\Huge。範囲を限定するには{\\large 文字列}と波括弧で囲む。\n例：{\\large 大きい文字}\n→ 大きい文字（大きめ）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 18,
+    "en": "\\textcolor{色}{文字列}",
+    "ja": "文字に色を付ける（xcolorパッケージが必要）。red、blue、greenなど基本色名が使える。\n例：\\textcolor{red}{赤い文字}\n→ 赤い文字（赤色）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 19,
+    "en": "\\mathbf{} / \\boldsymbol{}",
+    "ja": "数式中の太字。\\mathbfは英字・数字用（ギリシャ文字は太くならない）、\\boldsymbolはギリシャ文字や記号も太くできる（amsmathが必要）。ベクトルの表記によく使う。\n例：$\\mathbf{v}$, $\\boldsymbol{\\alpha}$\n→ 太字の v と α",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 20,
+    "en": "\\mathrm{文字列}",
+    "ja": "数式中で直立体（ローマン体）にする。単位や添字の言葉に使う。数式中の通常の英字はイタリックになる。\n例：$v = 3\\ \\mathrm{m/s}$\n→ v = 3 m/s（単位が直立体）",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 21,
+    "en": "\\mathbb{文字}",
+    "ja": "黒板太字（二重線の文字）。実数全体R、整数Z、自然数Nなどの集合表記に使う（amssymbパッケージが必要）。大文字のみ。\n例：$x \\in \\mathbb{R}$\n→ x ∈ ℝ",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 22,
+    "en": "\\mathcal{文字}",
+    "ja": "カリグラフィ体（花文字）。集合族や作用素の表記に使う。大文字のみ。\n例：$\\mathcal{F}$\n→ ℱ のような花文字",
+    "field": "文字装飾・フォント"
+  },
+  {
+    "id": 23,
+    "en": "$ 〜 $（インライン数式）",
+    "ja": "文章中に数式を入れる。$で挟んだ中だけ数式モードになり、英字はイタリック、空白は無視される。\n例：半径$r$の円の面積は$\\pi r^2$である。\n→ 半径rの円の面積はπr²である。",
+    "field": "数式の基本"
+  },
+  {
+    "id": 24,
+    "en": "\\[ 〜 \\]（別行立て数式）",
+    "ja": "数式を独立した行に大きく表示する。番号は付かない。$$〜$$も同じだが、LaTeXでは\\[〜\\]が推奨される。\n例：\\[ E = mc^2 \\]\n→ E = mc² が中央に大きく表示される",
+    "field": "数式の基本"
+  },
+  {
+    "id": 25,
+    "en": "\\frac{分子}{分母}",
+    "ja": "分数を作る。数式モード必須。分子・分母が1文字でも波括弧を付けるのが安全。\n例：$\\frac{1}{2} + \\frac{x+1}{x-1}$\n→ ½ + (x+1)/(x−1) の分数表示",
+    "field": "数式の基本"
+  },
+  {
+    "id": 26,
+    "en": "\\dfrac{}{} / \\tfrac{}{}",
+    "ja": "\\dfracは常に大きく（別行立てサイズ）、\\tfracは常に小さく（インラインサイズ）分数を表示する（amsmathが必要）。\n例：$\\dfrac{1}{2}$\n→ 文章中でも大きな分数になる",
+    "field": "数式の基本"
+  },
+  {
+    "id": 27,
+    "en": "\\sqrt{中身} / \\sqrt[n]{中身}",
+    "ja": "根号（ルート）。[n]を付けるとn乗根になる。数式モード必須。\n例：$\\sqrt{2}$, $\\sqrt[3]{8} = 2$\n→ √2、∛8 = 2",
+    "field": "数式の基本"
+  },
+  {
+    "id": 28,
+    "en": "^（上付き）/ _（下付き）",
+    "ja": "上付き・下付き文字。数式モード必須。2文字以上は波括弧で囲む（x^{10}）。付け忘れると最初の1文字だけが上下付きになる。\n例：$x^2$, $a_{n+1}$, $e^{-x}$\n→ x²、aₙ₊₁、e⁻ˣ",
+    "field": "数式の基本"
+  },
+  {
+    "id": 29,
+    "en": "\\binom{n}{k}",
+    "ja": "二項係数（組み合わせ）。分数の横線がない括弧付き表示（amsmathが必要）。\n例：$\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$\n→ (nからk個選ぶ組み合わせ) の形に表示される",
+    "field": "数式の基本"
+  },
+  {
+    "id": 30,
+    "en": "\\overline{式} / \\underline{式}",
+    "ja": "式の上・下に横線を引く。複素共役や平均、集合の補集合などに使う。\n例：$\\overline{z}$, $\\overline{AB}$\n→ zの上に線、ABの上に線",
+    "field": "数式の基本"
+  },
+  {
+    "id": 31,
+    "en": "\\hat{} / \\vec{} / \\dot{}",
+    "ja": "文字の上に記号を付けるアクセント。\\hat=山型、\\vec=矢印、\\dot=点（時間微分）、\\ddot=点2つ、\\bar=横棒、\\tilde=波線。\n例：$\\hat{x}$, $\\vec{v}$, $\\dot{x}$\n→ x̂、v⃗、ẋ",
+    "field": "数式の基本"
+  },
+  {
+    "id": 32,
+    "en": "\\displaystyle",
+    "ja": "インライン数式でも別行立てサイズで表示する宣言。分数や総和記号が大きくなる。\n例：$\\displaystyle \\sum_{k=1}^{n} k$\n→ 文章中でも大きなΣと上下の添字になる",
+    "field": "数式の基本"
+  },
+  {
+    "id": 33,
+    "en": "\\text{文字列}",
+    "ja": "数式の中に通常の文章を入れる（amsmathが必要）。空白もそのまま出る。\n例：$x > 0 \\text{ のとき}$\n→ x > 0 のとき",
+    "field": "数式の基本"
+  },
+  {
+    "id": 34,
+    "en": "\\operatorname{名前}",
+    "ja": "自前の関数名を直立体で作る（amsmathが必要）。\\sinなどと同じ扱いになり、前後の空白も適切になる。\n例：$\\operatorname{rank} A$\n→ rank A（rankが直立体）",
+    "field": "数式の基本"
+  },
+  {
+    "id": 35,
+    "en": "\\sin \\cos \\tan \\log \\ln \\exp",
+    "ja": "三角関数・対数などの関数名。直立体で表示され、後ろに適切な空白が入る。\\sinと書かずsinと書くと s·i·n の積に見える。\n例：$\\sin x + \\log_{10} x$\n→ sin x + log₁₀ x",
+    "field": "数式の基本"
+  },
+  {
+    "id": 36,
+    "en": "\\lim_{x \\to a}",
+    "ja": "極限。別行立てでは添字が真下に、インラインでは右下に付く。\\max、\\min、\\sup、\\infも同様。\n例：\\[ \\lim_{x \\to 0} \\frac{\\sin x}{x} = 1 \\]\n→ lim（x→0）の下に添字が付いて表示される",
+    "field": "数式の基本"
+  },
+  {
+    "id": 37,
+    "en": "\\alpha \\beta \\gamma \\delta \\epsilon",
+    "ja": "ギリシャ文字（小文字）。数式モード必須。\\theta、\\lambda、\\mu、\\pi、\\rho、\\sigma、\\tau、\\phi、\\omegaなど。\n例：$\\alpha + \\beta = \\gamma$\n→ α + β = γ",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 38,
+    "en": "\\varepsilon \\varphi などの変種",
+    "ja": "ギリシャ文字の変種形。\\epsilon（ϵ）に対して\\varepsilon（ε）、\\phi（φ）に対して\\varphi（ϕ）、\\thetaに対して\\vartheta。論文では\\varepsilonがよく使われる。\n例：$\\varepsilon > 0$\n→ ε > 0",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 39,
+    "en": "\\Gamma \\Delta \\Theta \\Lambda \\Sigma \\Omega",
+    "ja": "ギリシャ文字（大文字）。\\Pi、\\Phi、\\Psiなど。αの大文字Aのようにラテン文字と同じ形のものはコマンドがない（そのままAと書く）。\n例：$\\Delta x$, $\\Omega$\n→ Δx、Ω",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 40,
+    "en": "\\infty \\partial \\nabla",
+    "ja": "\\infty=無限大、\\partial=偏微分の記号、\\nabla=ナブラ（勾配）。数式モード必須。\n例：$\\frac{\\partial f}{\\partial x}$\n→ ∂f/∂x",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 41,
+    "en": "\\pm \\mp \\times \\cdot \\div",
+    "ja": "演算記号。\\pm=±、\\mp=∓、\\times=×、\\cdot=・（内積や掛け算）、\\div=÷。\n例：$a \\pm b$, $\\vec{a} \\cdot \\vec{b}$\n→ a ± b、a⃗・b⃗",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 42,
+    "en": "\\ast \\star \\circ",
+    "ja": "\\ast=＊（アスタリスク演算）、\\star=☆、\\circ=∘（合成）。関数合成 f∘g に\\circを使う。\n例：$f \\circ g$\n→ f ∘ g",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 43,
+    "en": "\\oplus \\otimes",
+    "ja": "\\oplus=⊕（直和）、\\otimes=⊗（テンソル積）。線形代数で使う。\n例：$V \\oplus W$, $V \\otimes W$\n→ V ⊕ W、V ⊗ W",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 44,
+    "en": "\\emptyset",
+    "ja": "空集合 ∅。\\varnothing（amssymb）という斜線入りの形もある。\n例：$A \\cap B = \\emptyset$\n→ A ∩ B = ∅",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 45,
+    "en": "\\forall \\exists",
+    "ja": "\\forall=∀（すべての）、\\exists=∃（存在する）。論理式で使う。\n例：$\\forall x \\in \\mathbb{R},\\ x^2 \\geq 0$\n→ ∀x ∈ ℝ, x² ≥ 0",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 46,
+    "en": "\\neg \\land \\lor",
+    "ja": "論理記号。\\neg=¬（否定）、\\land=∧（かつ）、\\lor=∨（または）。\n例：$P \\land Q$, $\\neg P$\n→ P ∧ Q、¬P",
+    "field": "ギリシャ文字・記号"
+  },
+  {
+    "id": 47,
+    "en": "\\sum_{下}^{上}",
+    "ja": "総和記号 Σ。別行立てでは上下に、インラインでは右下・右上に添字が付く。\n例：\\[ \\sum_{k=1}^{n} k = \\frac{n(n+1)}{2} \\]\n→ Σ（k=1からnまで）の表示",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 48,
+    "en": "\\prod_{下}^{上}",
+    "ja": "総乗記号 Π。使い方は\\sumと同じ。\n例：$\\prod_{k=1}^{n} a_k$\n→ Π aₖ（k=1からnまで）",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 49,
+    "en": "\\int_{下}^{上}",
+    "ja": "積分記号 ∫。微分記号の前に空白を入れるため \\,dx と書くことが多い。\n例：\\[ \\int_0^1 x^2 \\,dx = \\frac{1}{3} \\]\n→ ∫₀¹ x² dx = 1/3",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 50,
+    "en": "\\oint / \\iint",
+    "ja": "\\oint=周回積分 ∮、\\iint=二重積分（amsmathが必要）。\\iiintは三重積分。\n例：$\\iint_D f(x,y) \\,dxdy$\n→ ∬_D f(x,y) dxdy",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 51,
+    "en": "\\leq \\geq",
+    "ja": "不等号。\\leq=≦（以下）、\\geq=≧（以上）。< と > はそのまま書ける。\n例：$0 \\leq x \\leq 1$\n→ 0 ≦ x ≦ 1",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 52,
+    "en": "\\neq",
+    "ja": "等しくない ≠。\n例：$x \\neq 0$\n→ x ≠ 0",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 53,
+    "en": "\\approx \\equiv",
+    "ja": "\\approx=≈（ほぼ等しい）、\\equiv=≡（恒等・合同）。\n例：$\\pi \\approx 3.14$, $a \\equiv b \\pmod{n}$\n→ π ≈ 3.14、a ≡ b (mod n)",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 54,
+    "en": "\\sim \\simeq \\cong \\propto",
+    "ja": "\\sim=∼（同値・分布）、\\simeq=≃、\\cong=≅（合同・同型）、\\propto=∝（比例）。\n例：$y \\propto x$\n→ y ∝ x",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 55,
+    "en": "\\in \\notin",
+    "ja": "\\in=∈（属する）、\\notin=∉（属さない）。\n例：$x \\in A$, $y \\notin A$\n→ x ∈ A、y ∉ A",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 56,
+    "en": "\\subset \\subseteq",
+    "ja": "\\subset=⊂（真部分集合）、\\subseteq=⊆（部分集合）。向きを逆にする\\supset、\\supseteqもある。\n例：$A \\subseteq B$\n→ A ⊆ B",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 57,
+    "en": "\\cup \\cap",
+    "ja": "\\cup=∪（和集合）、\\cap=∩（共通部分）。大きな和・共通部分は\\bigcup、\\bigcap。\n例：$A \\cup B$, $A \\cap B$\n→ A ∪ B、A ∩ B",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 58,
+    "en": "\\to \\Rightarrow \\Leftrightarrow \\mapsto",
+    "ja": "矢印。\\to=→、\\Rightarrow=⇒（ならば）、\\Leftrightarrow=⇔（同値）、\\mapsto=↦（写像）、\\implies=⟹（amsmath）。\n例：$x \\to \\infty$, $P \\Rightarrow Q$\n→ x → ∞、P ⇒ Q",
+    "field": "演算子・関係記号"
+  },
+  {
+    "id": 59,
+    "en": "\\left( 〜 \\right)",
+    "ja": "中身の高さに合わせて括弧の大きさを自動調整する。\\left[ \\right]、\\left\\{ \\right\\}など全ての括弧で使える。左右は必ずペアで書く。\n例：$\\left( \\frac{a}{b} \\right)^2$\n→ 分数の高さに合った大きな括弧になる",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 60,
+    "en": "\\big( \\Big( \\bigg( \\Bigg(",
+    "ja": "括弧の大きさを手動で指定する。小さい順に\\big、\\Big、\\bigg、\\Bigg。左用\\bigl、右用\\bigr、関係用\\bigmもある。\n例：$\\Bigl( x + y \\Bigr)$\n→ 少し大きな括弧になる",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 61,
+    "en": "\\{ \\}",
+    "ja": "波括弧そのものを表示する。{ }は引数の区切りなので、表示するには\\{ \\}とエスケープが必要。集合の表記で使う。\n例：$\\{1, 2, 3\\}$\n→ {1, 2, 3}",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 62,
+    "en": "\\langle \\rangle",
+    "ja": "山括弧 ⟨ ⟩。内積の表記に使う。< >（不等号）とは別物。\n例：$\\langle \\vec{a}, \\vec{b} \\rangle$\n→ ⟨a⃗, b⃗⟩",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 63,
+    "en": "\\lfloor \\rfloor \\lceil \\rceil",
+    "ja": "床関数 ⌊ ⌋ と天井関数 ⌈ ⌉。\n例：$\\lfloor x \\rfloor$, $\\lceil x \\rceil$\n→ ⌊x⌋、⌈x⌉",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 64,
+    "en": "\\| / \\lVert \\rVert",
+    "ja": "ノルムの二重縦棒。\\|で書ける。amsmathの\\lVert \\rVertは左右の間隔が正しくなる。絶対値は| |、集合の条件は\\midを使う。\n例：$\\lVert \\vec{v} \\rVert$\n→ ‖v⃗‖",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 65,
+    "en": "\\left. 〜 \\right| （片側だけ）",
+    "ja": "片側の括弧を消すときは、消す側にピリオドを書く（\\left. や \\right.）。微分の代入表示などに使う。\n例：$\\left. \\frac{df}{dx} \\right|_{x=0}$\n→ df/dx の右に縦棒と x=0 が付く",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 66,
+    "en": "\\overbrace{式}^{説明} / \\underbrace",
+    "ja": "式の上・下に波括弧と説明を付ける。\n例：$\\underbrace{a + a + \\cdots + a}_{n\\text{個}}$\n→ a+a+…+a の下に波括弧と「n個」",
+    "field": "括弧・デリミタ"
+  },
+  {
+    "id": 67,
+    "en": "pmatrix環境",
+    "ja": "丸括弧付き行列（amsmathが必要）。要素は&で区切り、行末は\\\\。数式モードの中で使う。\n例：\\[ \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\]\n→ (a b / c d) の行列表示",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 68,
+    "en": "bmatrix / vmatrix / Bmatrix環境",
+    "ja": "括弧の種類違いの行列（amsmathが必要）。bmatrix=角括弧[ ]、vmatrix=縦棒| |（行列式）、Bmatrix=波括弧{ }、matrix=括弧なし。\n例：\\[ \\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix} \\]\n→ |a b / c d| の行列式表示",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 69,
+    "en": "cases環境",
+    "ja": "場合分け（amsmathが必要）。条件は\\text{}や&の後ろに書く。\n例：\\[ f(x) = \\begin{cases} x & (x \\geq 0) \\\\ -x & (x < 0) \\end{cases} \\]\n→ 左に波括弧の付いた場合分け表示",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 70,
+    "en": "aligned環境",
+    "ja": "数式の中で複数行を揃える（amsmathが必要）。&の位置で揃い、行末は\\\\。\\[ \\]やequation環境の中で使う。\n例：\\[ \\begin{aligned} y &= (x+1)^2 \\\\ &= x^2 + 2x + 1 \\end{aligned} \\]\n→ =の位置で揃った2行の式",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 71,
+    "en": "align環境",
+    "ja": "番号付きで複数行の数式を揃える（amsmathが必要）。各行に式番号が付く。番号なしはalign*、特定の行だけ消すなら\\nonumber。\n例：\\begin{align}\ny &= x^2 \\\\\nz &= x^3\n\\end{align}\n→ 番号(1)(2)付きの2行の式",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 72,
+    "en": "equation環境",
+    "ja": "番号付きの別行立て数式。\\labelを付けると\\eqrefで参照できる。番号なしはequation*（amsmath）や\\[ \\]。\n例：\\begin{equation}\nE = mc^2\n\\end{equation}\n→ E = mc² (1) と番号付きで表示",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 73,
+    "en": "gather環境",
+    "ja": "揃えずに複数行の数式を中央に並べる（amsmathが必要）。各行に番号が付く。\n例：\\begin{gather}\na + b = c \\\\\nx + y = z\n\\end{gather}\n→ 中央揃えの2行の式（番号付き）",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 74,
+    "en": "array環境",
+    "ja": "表形式の配置を数式中で作る。列指定は{c}=中央、{l}=左、{r}=右、|=縦線。行列や連立方程式の自作に使う。\n例：\\[ \\left( \\begin{array}{cc} a & b \\\\ c & d \\end{array} \\right) \\]\n→ 括弧付きの2×2配置",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 75,
+    "en": "split環境",
+    "ja": "1つの式を複数行に分けて、全体で1つの番号を付ける（amsmathが必要）。equation環境の中で使う。\n例：\\begin{equation}\n\\begin{split}\ny &= (x+1)^2 \\\\\n&= x^2 + 2x + 1\n\\end{split}\n\\end{equation}\n→ 2行で番号1つの式",
+    "field": "行列・整列環境"
+  },
+  {
+    "id": 76,
+    "en": "itemize環境",
+    "ja": "箇条書き（・付き）。各項目は\\itemで始める。入れ子にすると記号が変わる。\n例：\\begin{itemize}\n\\item りんご\n\\item みかん\n\\end{itemize}\n→ ・りんご ・みかん の箇条書き",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 77,
+    "en": "enumerate環境",
+    "ja": "番号付き箇条書き（1. 2. 3.…）。各項目は\\item。\n例：\\begin{enumerate}\n\\item 手順1\n\\item 手順2\n\\end{enumerate}\n→ 1. 手順1 2. 手順2",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 78,
+    "en": "description環境",
+    "ja": "用語と説明の箇条書き。\\item[用語] 説明 の形で書く。\n例：\\begin{description}\n\\item[LaTeX] 文書作成システム\n\\end{description}\n→ LaTeX（太字）文書作成システム",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 79,
+    "en": "tabular環境",
+    "ja": "表を作る。列指定は{l}=左、{c}=中央、{r}=右、|=縦線。セルは&、行末は\\\\で区切る。\n例：\\begin{tabular}{|l|c|}\n\\hline\n名前 & 点数 \\\\\n\\hline\n太郎 & 90 \\\\\n\\hline\n\\end{tabular}\n→ 罫線付きの2列の表",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 80,
+    "en": "\\hline",
+    "ja": "表の横罫線。tabular環境の中で行と行の間に書く。一部だけ引くなら\\cline{開始列-終了列}。\n例：\\hline\n→ 表の幅いっぱいの横線",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 81,
+    "en": "\\multicolumn{列数}{揃え}{内容}",
+    "ja": "表のセルを横に結合する。見出し行などで使う。\n例：\\multicolumn{2}{|c|}{合計} \\\\\n→ 2列分にまたがる中央揃えセル",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 82,
+    "en": "table環境 + \\caption{}",
+    "ja": "表をフロート（自動配置）にして題名と番号を付ける。配置指定は[htbp]（h=ここ、t=上、b=下、p=専用ページ）。\\captionは通常、表の下に書く。\n例：\\begin{table}[htbp]\n\\centering\n\\begin{tabular}{cc} a & b \\\\ \\end{tabular}\n\\caption{結果}\n\\end{table}\n→ 「表1 結果」の題名付きで配置される",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 83,
+    "en": "figure環境 + \\includegraphics{}",
+    "ja": "図をフロートにして題名と番号を付ける。画像挿入はgraphicxパッケージが必要。width=0.8\\textwidthのように幅を指定できる。\n例：\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=0.8\\textwidth]{graph.png}\n\\caption{グラフ}\n\\end{figure}\n→ 「図1 グラフ」の題名付きで画像が入る",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 84,
+    "en": "center環境 / \\centering",
+    "ja": "中央揃え。center環境は上下に余白が入る。表・図の中では余白のない\\centering宣言がよく使われる。左揃えはflushleft、右揃えはflushright。\n例：\\begin{center}\n中央の行\n\\end{center}\n→ 中央に表示される",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 85,
+    "en": "quote環境",
+    "ja": "引用文を左右に余白を入れて表示する。段落の区切りを字下げで示す場合はquotation環境。\n例：\\begin{quote}\n引用文をここに書く。\n\\end{quote}\n→ 左右に余白のある引用ブロック",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 86,
+    "en": "minipage環境",
+    "ja": "ページ内に小さな独立した領域を作る。図や表を横に並べるときに使う。幅は\\textwidthに対する割合で指定することが多い。\n例：\\begin{minipage}{0.45\\textwidth}\n左の内容\n\\end{minipage}\n→ ページ幅の45%の箱になる",
+    "field": "表・図・箇条書き"
+  },
+  {
+    "id": 87,
+    "en": "\\label{名前}",
+    "ja": "図・表・式・節にラベル（名前）を付ける。\\captionや見出しの直後に書く。名前は英字とコロン等で分かりやすく（fig:graph、eq:energy）。\n例：\\caption{結果}\\label{tab:result}\n→ この表に tab:result という名前が付く",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 88,
+    "en": "\\ref{名前}",
+    "ja": "ラベルの番号を参照する。番号が変わっても自動で追随する。反映にはコンパイルが2回必要なことがある。\n例：表\\ref{tab:result}に示す\n→ 表1に示す（番号が自動で入る）",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 89,
+    "en": "\\eqref{名前} / \\pageref{名前}",
+    "ja": "\\eqrefは式番号を括弧付きで参照する（amsmathが必要）。\\pagerefはラベルのあるページ番号を参照する。\n例：式\\eqref{eq:energy}より、\\pageref{eq:energy}ページ参照\n→ 式(1)より、3ページ参照 のように出る",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 90,
+    "en": "\\cite{キー}",
+    "ja": "文献を引用する。キーはthebibliography環境やBibTeXの.bibファイルで定義した名前。表示は[1]のような番号になる。\n例：先行研究\\cite{tanaka2020}では\n→ 先行研究[1]では",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 91,
+    "en": "thebibliography環境 / \\bibitem{}",
+    "ja": "参考文献リストを手書きする環境。\\bibitem{キー} 文献情報 の形で並べ、\\citeで引用する。引数は最大ラベル幅の目安（{99}など）。\n例：\\begin{thebibliography}{99}\n\\bibitem{tanaka2020} 田中, 2020.\n\\end{thebibliography}\n→ [1] 田中, 2020. の文献リスト",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 92,
+    "en": "\\tableofcontents",
+    "ja": "目次を自動生成する。\\sectionなどの見出しから作られる。反映にはコンパイルが2回必要なことがある。\n例：\\tableofcontents\n→ 見出しとページ番号の一覧が出る",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 93,
+    "en": "\\listoffigures / \\listoftables",
+    "ja": "図目次・表目次を自動生成する。\\captionの題名が一覧になる。\n例：\\listoffigures\n→ 図1、図2…の一覧が出る",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 94,
+    "en": "\\autoref{名前}",
+    "ja": "「図1」「表2」のように種類名付きで参照する（hyperrefパッケージが必要）。リンクにもなる。\n例：\\autoref{fig:graph}に示す\n→ 図1に示す（リンク付き）",
+    "field": "参照・ラベル・目次"
+  },
+  {
+    "id": 95,
+    "en": "\\\\（改行）",
+    "ja": "強制改行。表・行列・align環境では行の区切り。段落を分けるなら空行を入れる（\\\\で段落分けするのは非推奨）。\\\\[長さ]で改行後の空きも指定できる。\n例：1行目\\\\\n2行目\n→ 1行目と2行目が別行になる",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 96,
+    "en": "\\newpage / \\clearpage",
+    "ja": "\\newpageは改ページ、\\clearpageは改ページに加えて溜まった図・表もすべて出力する。章の前などでは\\clearpageが確実。\n例：\\clearpage\n→ 次のページから始まる（図表も出し切る）",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 97,
+    "en": "\\hspace{長さ} / \\vspace{長さ}",
+    "ja": "横・縦の空白を入れる。長さの単位はcm、mm、pt、emなど。\\hspace*{長さ}は行頭でも効く。\n例：左\\hspace{2cm}右\n→ 左と右の間に2cmの空白",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 98,
+    "en": "\\quad / \\qquad",
+    "ja": "数式中の空白。\\quadは1文字分（1em）、\\qquadはその2倍。条件の区切りなどに使う。\n例：$x > 0 \\quad (x \\in \\mathbb{R})$\n→ x > 0　(x ∈ ℝ) と空白が入る",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 99,
+    "en": "\\, \\; \\!（細かい空白）",
+    "ja": "数式中の微調整空白。\\,=細い空白、\\;=中くらいの空白、\\!=負の空白（詰める）。積分の\\,dxによく使う。\n例：$\\int f(x) \\,dx$\n→ ∫ f(x) dx（dxの前に細い空白）",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 100,
+    "en": "\\noindent / \\indent",
+    "ja": "\\noindentはその段落の字下げを消す、\\indentは字下げを入れる。日本語文書では段落冒頭の字下げが標準。\n例：\\noindent 字下げなしの段落\n→ 行頭からそのまま始まる",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 101,
+    "en": "\\centering / \\raggedright",
+    "ja": "以降を中央揃え・左揃え（右端不揃え）にする宣言。範囲は環境や波括弧で限定する。右揃えは\\raggedleft。\n例：{\\centering 中央の行\\par}\n→ 中央揃えになる",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 102,
+    "en": "\\newcommand{\\名前}[引数数]{定義}",
+    "ja": "新しいコマンドを定義する（マクロ）。#1、#2が引数の置き場所。プリアンブルに書くのが基本。\n例：\\newcommand{\\R}{\\mathbb{R}}\n$\\R$と書ける\n→ ℝ と表示される",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 103,
+    "en": "\\renewcommand{\\名前}{定義}",
+    "ja": "既存のコマンドを再定義する。\\newcommandで既存名を定義するとエラーになるので、その場合はこちらを使う。\n例：\\renewcommand{\\figurename}{図}\n→ 図の題名の「Figure」が「図」になる",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 104,
+    "en": "\\newenvironment{名前}{開始時}{終了時}",
+    "ja": "新しい環境を定義する。\\begin{名前}で開始時の処理、\\end{名前}で終了時の処理が実行される。\n例：\\newenvironment{note}{\\begin{quote}\\textbf{注:}}{\\end{quote}}\n→ note環境が使えるようになる",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 105,
+    "en": "\\newtheorem{環境名}{表示名}",
+    "ja": "定理環境を定義する。番号が自動で付く。\\newtheorem{lemma}{補題}[section]とすると節ごとに番号がリセットされる。\n例：\\newtheorem{theorem}{定理}\n\\begin{theorem}本文\\end{theorem}\n→ 定理1 本文 と表示される",
+    "field": "スペース・改行・マクロ"
+  },
+  {
+    "id": 106,
+    "en": "\\% \\& \\$ \\# \\_ \\{ \\}（特殊文字）",
+    "ja": "特殊文字を表示するにはバックスラッシュでエスケープする。%はコメント、&は表の区切り、$は数式の開始、#はマクロ引数、_は下付き、{ }は引数の区切り。バックスラッシュ自体は\\textbackslash。\n例：100\\%、A \\& B、\\$5\n→ 100%、A & B、$5 と表示される",
+    "field": "スペース・改行・マクロ"
+  }
+]
